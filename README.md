@@ -9,7 +9,7 @@
 | --- | --- |
 | `index.html` | 사이트 본체. `data/` 폴더의 JSON을 읽어 화면을 그립니다. |
 | `data/games.json` | 세일 일정, 할인 목록, 신작, 기대작, 추천 이유. **내용을 고칠 땐 이 파일만 수정하면 됩니다.** |
-| `data/steam.json` | Steam 공식 API에서 받은 이미지 주소·한국 가격. 스크립트가 자동으로 만듭니다. |
+| `data/steam.json` | Steam 공식 API에서 받은 이미지 주소, 한국 가격, 게임 정보(장르·개발사·한국어 지원 등), 사용자 평가, 한국어 리뷰 발췌, 스크린샷 주소. 스크립트가 자동으로 만듭니다. |
 | `scripts/fetch-steam.mjs` | Steam 공식 스토어 API(appdetails)를 호출해 `data/steam.json`을 갱신합니다. |
 | `.github/workflows/update-steam.yml` | GitHub Actions로 매일 아침 `steam.json`을 자동 갱신합니다. |
 
@@ -23,6 +23,14 @@
 - 모든 이미지에 'Steam' 출처 표시와 Steam 스토어 링크가 붙고, 푸터에 권리 고지가 있습니다.
 
 > Steam 스토어 API는 브라우저에서 직접 호출할 수 없어서(CORS 차단) 빌드 스크립트에서 호출합니다. 이미지 자체는 `<img>`로 불러오므로 브라우저에서 바로 표시됩니다.
+
+## 게임 정보·사용자 평가
+
+- 게임 정보와 스크린샷 주소: `store.steampowered.com/api/appdetails`
+- 사용자 평가와 한국어 리뷰: `api.steampowered.com/IUserReviewsService/GetAppReviews/v1/` (키 불필요)
+  - 예전 `store.steampowered.com/appreviews/<appid>?json=1`은 2026년 10월 22일에 폐지되어 이 API로 바꿨습니다.
+- 평가 요약은 모든 언어 기준, 리뷰 발췌는 '도움이 됨' 순 한국어 리뷰 최대 3개(앞 220자)이며 작성자 정보는 저장하지 않습니다.
+- Steam에서 팔지 않는 게임은 상세 창에 "Steam에서 판매하지 않는 게임"이라고 표시합니다.
 
 ## 로컬에서 미리 보기
 

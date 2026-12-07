@@ -64,7 +64,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offse
 <section class="band hero" id="top"><div class="wrap">
   <div>
     <h1>이번 겨울, 어디서 얼마나 싸게 살까</h1>
-    <p>스팀·에픽·PS 스토어 연말 세일 일정과 지금 할인 중인 게임, 12월 신작, 기대작을 한 페이지에 모았습니다. 게임을 누르면 추천 이유가 열려요.</p>
+    <p>스팀·에픽·PS 스토어 연말 세일 일정과 지금 할인 중인 게임, 12월 신작, 기대작을 한 페이지에 모았습니다. 게임을 누르면 추천 이유와 게임 정보, Steam 사용자 평가, 스크린샷이 열려요.</p>
   </div>
   <div class="cd" aria-live="polite">
     <b id="cdLabel">스팀 겨울 세일 시작까지</b>
@@ -122,6 +122,11 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offse
 .why{font-weight:700;color:var(--blue);white-space:nowrap}
 .hit{position:absolute;inset:0;z-index:1;background:transparent;border:0;border-radius:14px}
 .sample{font-size:13px;color:var(--mute);margin:16px 0 0}
+.rate{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;line-height:1.2;padding:3px 9px;border-radius:6px;width:fit-content;white-space:nowrap;background:color-mix(in srgb,var(--rc) 14%,transparent);color:var(--rc)}
+.rate i{width:8px;height:8px;border-radius:50%;background:var(--rc)}
+.pos{--rc:light-dark(#1a6fd1,#66b3ff)}.mix{--rc:light-dark(#a86a00,#f0b440)}.neg{--rc:light-dark(#c42b20,#ff6a5f)}
+.gm.hot .rate{background:rgba(255,255,255,.18);color:#fff}.gm.hot .rate i{background:#fff}
+.rel .rate{margin-top:4px}
 </style>
 <section class="band deals" id="deals"><div class="wrap">
   <div class="top">
@@ -236,6 +241,35 @@ dialog.md::backdrop{background:rgba(20,17,15,.62)}
 .md .fit{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:14px;font-size:15px}
 .md .steam{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:15px}
 .md .steam a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;background:#1b2838;color:#fff;font-weight:700;text-decoration:none}
+.md .rhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:-6px 0 4px}
+.sec{border-top:1px solid var(--line);margin-top:22px;padding-top:4px}
+.sec h4{font-size:17px;font-weight:900;margin:14px 0 10px}
+.info{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;margin:0;font-size:15px}
+.info dt{color:var(--mute);font-weight:700}
+.info dd{margin:0}
+.about{margin:12px 0 0;font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;font-weight:700;padding:2px 9px;border-radius:6px;background:var(--soft)}
+.shots{position:relative}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:6px}
+.strip a{flex:0 0 min(78%,420px);scroll-snap-align:start;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:var(--soft)}
+.strip img{width:100%;height:100%;object-fit:cover;display:block;font-size:0;color:transparent}
+.nav2{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.nav2 button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:18px}
+.meter{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center}
+.meter .bar2{height:12px;border-radius:99px;background:light-dark(#f1c9c5,#4a2522);overflow:hidden}
+.meter .bar2 b{display:block;height:100%;background:var(--rc);border-radius:99px}
+.meter .num{font-family:"Black Han Sans",sans-serif;font-size:28px;line-height:1;color:var(--rc);white-space:nowrap}
+.meter small{grid-column:1/-1;color:var(--mute);font-size:14px}
+.revs{display:grid;gap:10px;margin-top:14px}
+.rv{background:var(--soft);border-radius:12px;padding:12px 14px}
+.rv .h{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:13px;color:var(--mute);margin-bottom:6px}
+.rv .h b{display:inline-flex;align-items:center;gap:5px;font-size:14px}
+.rv .h b.up{color:light-dark(#1a6fd1,#66b3ff)}.rv .h b.dn{color:light-dark(#c42b20,#ff6a5f)}
+.rv .h svg{width:16px;height:16px}
+.rv p{margin:0;font-size:15px;overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--mute);margin:10px 0 0}
+.empty{color:var(--mute);font-size:15px;margin:0}
 </style>
 <dialog class="md" id="md" aria-labelledby="mdTitle">
   <div class="pic" id="mdPic"></div>
@@ -243,10 +277,12 @@ dialog.md::backdrop{background:rgba(20,17,15,.62)}
   <div class="in">
     <div class="meta" id="mdMeta"></div>
     <h3 id="mdTitle"></h3>
+    <div class="rhead" id="mdRate"></div>
     <div class="lbl">추천 이유</div>
     <p class="reason" id="mdReason"></p>
     <ul class="pts" id="mdPts"></ul>
     <div class="fit" id="mdFit"></div>
+    <div id="mdMore"></div>
     <div class="steam" id="mdSteam"></div>
   </div>
 </dialog>
@@ -312,6 +348,25 @@ document.addEventListener('error',e=>{const im=e.target;if(!(im instanceof HTMLI
 const krw=id=>{const p=STEAM[id]&&STEAM[id].price;if(!p||typeof p.final!=='number')return'';
  const won=Math.round(p.final/100).toLocaleString('ko-KR');return `Steam 한국 ₩${won}${p.discount_percent?` (-${p.discount_percent}%)`:''}`};
 const storeUrl=id=>`https://store.steampowered.com/app/${id}/`;
+const safe=u=>typeof u==='string'&&/^https:\/\//.test(u)?u:'';
+const rcls=s=>s>=6?'pos':s===5?'mix':'neg';
+const rateBadge=(id,short)=>{const r=STEAM[id]&&STEAM[id].reviews;if(!r)return'';return `<span class="rate ${rcls(r.score)}"><i></i>${esc(r.label)}${r.score?` ${r.pct}%`:''}${short?'':` · ${r.total.toLocaleString('ko-KR')}개`}</span>`};
+const KO={voice:'한국어 음성·자막',text:'한국어 자막',none:'한국어 미지원'};
+const thumb=up=>up?'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2zM8 21h9.3a2 2 0 0 0 2-1.6l1.6-7.4A2 2 0 0 0 19 9.6h-5.4l.8-4a1.6 1.6 0 0 0-2.9-1.2L8 10z" fill="currentColor"/></svg>':'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h4v11H2zM8 3h9.3a2 2 0 0 1 2 1.6l1.6 7.4a2 2 0 0 1-1.9 2.4h-5.4l.8 4a1.6 1.6 0 0 1-2.9 1.2L8 14z" fill="currentColor"/></svg>';
+const moreHtml=id=>{const s=id&&STEAM[id];
+ if(!s)return id?'':`<div class="sec"><h4>게임 정보</h4><p class="empty">Steam에서 판매하지 않는 게임이라 상세 정보와 사용자 평가가 없어요.</p></div>`;
+ const rows=[['장르',s.genres&&s.genres.length?`<span class="tags">${s.genres.map(g=>`<span>${esc(g)}</span>`).join('')}</span>`:''],['개발',esc((s.developers||[]).join(', '))],['배급',esc((s.publishers||[]).join(', '))],['출시',esc(s.release_date||'')+(s.coming_soon?' (출시 예정)':'')],['언어',s.korean?esc(KO[s.korean]||''):''],['플레이',esc((s.modes||[]).join(' · '))],['메타크리틱',s.metacritic?`${s.metacritic}점`:'']].filter(r=>r[1]);
+ let h=`<div class="sec"><h4>게임 정보</h4><dl class="info">${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>${s.about?`<p class="about">${esc(s.about)}</p>`:''}</div>`;
+ const shots=(s.screenshots||[]).filter(x=>safe(x.thumb));
+ if(shots.length)h+=`<div class="sec shots"><h4>스크린샷</h4><div class="strip" tabindex="0" aria-label="스크린샷 목록, 좌우 화살표로 이동">${shots.map((x,i)=>`<a href="${esc(safe(x.full)||safe(x.thumb))}" target="_blank" rel="noopener" aria-label="스크린샷 ${i+1} 크게 보기"><img src="${esc(x.thumb)}" alt="${esc(s.name)} 스크린샷 ${i+1}" loading="lazy" referrerpolicy="no-referrer"></a>`).join('')}</div><div class="nav2"><button type="button" data-s="-1" aria-label="이전 스크린샷">‹</button><button type="button" data-s="1" aria-label="다음 스크린샷">›</button></div></div>`;
+ const r=s.reviews,ks=s.ko_summary,kr=s.ko_reviews||[];
+ h+=`<div class="sec"><h4>Steam 사용자 평가</h4>`;
+ if(!r)h+=`<p class="empty">${s.coming_soon?'아직 출시 전이라 사용자 평가가 없어요.':'아직 사용자 평가가 없어요.'}</p>`;
+ else h+=`<div class="meter ${rcls(r.score)}"><div class="bar2" role="img" aria-label="긍정 ${r.pct}%"><b style="width:${r.pct}%"></b></div><span class="num">${r.pct}%</span><small><b>${esc(r.label)}</b> · 전체 리뷰 ${r.total.toLocaleString('ko-KR')}개 중 ${r.positive.toLocaleString('ko-KR')}개가 추천${ks?` · 한국어 리뷰 ${ks.total.toLocaleString('ko-KR')}개는 ${esc(ks.label)} (${ks.pct}%)`:''}</small></div>`;
+ if(kr.length)h+=`<div class="revs">${kr.map(v=>`<article class="rv"><div class="h"><b class="${v.up?'up':'dn'}">${thumb(v.up)}${v.up?'추천':'비추천'}</b><span>플레이 ${v.hours.toLocaleString('ko-KR')}시간</span><span>도움됨 ${v.helpful.toLocaleString('ko-KR')}</span>${v.date?`<span>${esc(v.date)}</span>`:''}</div><p>${esc(v.text)}</p></article>`).join('')}</div><p class="note">Steam 한국어 리뷰 중 '도움이 됨' 순으로 골라 앞부분만 보여 줘요. 작성자 정보는 표시하지 않아요.</p>`;
+ else if(r)h+=`<p class="note">한국어 리뷰는 아직 없어요.</p>`;
+ if(r||kr.length)h+=`<p class="note"><a href="${storeUrl(id)}#app_reviews_hash" target="_blank" rel="noopener">Steam에서 리뷰 전체 보기 ↗</a></p>`;
+ return h+'</div>'};
 
 const boot=async()=>{
  let D;
@@ -353,12 +408,18 @@ const boot=async()=>{
   document.getElementById('mdReason').textContent=g.r;
   document.getElementById('mdPts').innerHTML=g.pts.map(p=>`<li>${esc(p)}</li>`).join('');
   document.getElementById('mdFit').innerHTML=`<b>이런 분께 추천</b> · ${esc(g.fit)}`;
+  document.getElementById('mdRate').innerHTML=id?rateBadge(id):'';
+  document.getElementById('mdMore').innerHTML=moreHtml(id);
   const k=id?krw(id):'';
   document.getElementById('mdSteam').innerHTML=id?`<a href="${storeUrl(id)}" target="_blank" rel="noopener">Steam 스토어에서 보기 ↗</a>${k?`<span>${esc(k)}</span>`:''}`:'<span class="krw">Steam에서 판매하지 않는 게임이에요.</span>';
   if(md.showModal)md.showModal();else md.setAttribute('open','')};
  const close=()=>{md.close?md.close():md.removeAttribute('open')};
  document.getElementById('mdX').addEventListener('click',close);
- md.addEventListener('click',e=>{if(e.target===md)close()});
+ md.addEventListener('click',e=>{if(e.target===md){close();return}
+  const nb=e.target.closest('[data-s]');if(!nb)return;const st=md.querySelector('.strip');if(!st)return;
+  const w=(st.querySelector('a')||st).getBoundingClientRect().width+10;st.scrollBy({left:w*+nb.dataset.s,behavior:'smooth'})});
+ md.addEventListener('keydown',e=>{const st=e.target.closest&&e.target.closest('.strip');if(!st||(e.key!=='ArrowLeft'&&e.key!=='ArrowRight'))return;e.preventDefault();
+  const w=(st.querySelector('a')||st).getBoundingClientRect().width+10;st.scrollBy({left:e.key==='ArrowRight'?w:-w,behavior:'smooth'})});
 
  /* 할인 */
  const usd=v=>'$'+v.toFixed(2);
@@ -375,7 +436,7 @@ const boot=async()=>{
    const free=x.s===0;const left=(x.e-t)/864e5;const pending=x.from&&x.from>t;
    const when=pending?`${fmtK(x.from)} 시작 예정`:`${fmtK(x.e)}까지`+(left<4?` · ${Math.max(1,Math.ceil(left))}일 남음`:'');
    const k=krw(x.appid);
-   return `<article class="tag"><div class="stk${free?' free':''}">${free?'FREE':'-'+x.d+'%'}</div><div class="pic">${pic(x,x.appid)}</div><div class="body"><div class="store">${esc(x.st)} · ${esc(x.g)}</div><h3>${esc(x.n)}</h3><div class="price">${x.o?`<s>${usd(x.o)}</s>`:''}<b>${salePrice(x)}${pending&&!free?'<span style="font-size:14px;font-family:Noto Sans KR"> 예정</span>':''}</b></div>${k?`<div class="krw">${esc(k)}</div>`:''}<div class="ends${left<4&&!pending?' soon':''}"><span class="t">${when}</span><span class="why">추천 이유 →</span></div></div><button class="hit" data-d="${x.i}" aria-label="${esc(x.n)} 추천 이유 보기"></button></article>`}).join(''):'<p>이 조건에 해당하는 진행 중 할인이 없어요.</p>';
+   return `<article class="tag"><div class="stk${free?' free':''}">${free?'FREE':'-'+x.d+'%'}</div><div class="pic">${pic(x,x.appid)}</div><div class="body"><div class="store">${esc(x.st)} · ${esc(x.g)}</div><h3>${esc(x.n)}</h3>${rateBadge(x.appid,1)}<div class="price">${x.o?`<s>${usd(x.o)}</s>`:''}<b>${salePrice(x)}${pending&&!free?'<span style="font-size:14px;font-family:Noto Sans KR"> 예정</span>':''}</b></div>${k?`<div class="krw">${esc(k)}</div>`:''}<div class="ends${left<4&&!pending?' soon':''}"><span class="t">${when}</span><span class="why">추천 이유 →</span></div></div><button class="hit" data-d="${x.i}" aria-label="${esc(x.n)} 추천 이유 보기"></button></article>`}).join(''):'<p>이 조건에 해당하는 진행 중 할인이 없어요.</p>';
  };
  dealChips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;dealF=b.dataset.f;drawDeals()});
  dealGrid.addEventListener('click',e=>{const b=e.target.closest('.hit');if(!b)return;const x=deals[+b.dataset.d];open(x,x.appid,dealMeta(x))});
@@ -388,7 +449,7 @@ const boot=async()=>{
  spot.querySelector('.hit').addEventListener('click',()=>open(sp,sp.appid,sp.meta));
  const rels=D.releases;const relList=document.getElementById('relList');
  relList.innerHTML=rels.map((r,i)=>{const dt=new Date(2026,r.m-1,r.d);const out=dt<=td;const g={n:r.n,m:r.mo,c:r.c};
-  return `<li><div class="d">${r.m}.${r.d}<small>${WD[dt.getDay()]}요일</small></div><div class="th pic">${pic(g,r.appid)}</div><div><h3>${esc(r.n)}</h3><p>${esc(r.p)} · ${esc(r.x)}</p></div><span class="st8 ${out?'out':'new'}">${out?'출시됨':'출시 예정'}</span><button class="hit" data-r="${i}" aria-label="${esc(r.n)} 추천 이유 보기"></button></li>`}).join('');
+  return `<li><div class="d">${r.m}.${r.d}<small>${WD[dt.getDay()]}요일</small></div><div class="th pic">${pic(g,r.appid)}</div><div><h3>${esc(r.n)}</h3><p>${esc(r.p)} · ${esc(r.x)}</p>${rateBadge(r.appid,1)}</div><span class="st8 ${out?'out':'new'}">${out?'출시됨':'출시 예정'}</span><button class="hit" data-r="${i}" aria-label="${esc(r.n)} 추천 이유 보기"></button></li>`}).join('');
  relList.addEventListener('click',e=>{const b=e.target.closest('.hit');if(!b)return;const r=rels[+b.dataset.r];open({...r,m:r.mo},r.appid,`2026년 ${r.m}월 ${r.d}일 출시 · ${r.p} · ${r.g}`)});
 
  /* 기대작 */
@@ -403,7 +464,7 @@ const boot=async()=>{
   upChips.innerHTML=uOpts.map(o=>`<button class="chip" aria-pressed="${o===upF}" data-f="${o}">${o}</button>`).join('');
   const list=ups.map((x,i)=>({...x,i})).filter(x=>upF==='전체'||(upF==='찜한 게임'?wl[x.n]:x.p.includes(upF)));
   board.innerHTML=list.length?list.map(x=>{const {dd,ds}=upInfo(x);const g={n:x.n,m:x.mo,c:x.c};
-   return `<article class="gm${x.hot?' hot':''}"><div class="pic">${pic(g,x.appid)}<span class="dday">${dd}</span></div><div class="body"><span class="date">${esc(ds)}</span><h3>${esc(x.n)}</h3><p>${esc(x.x)}</p><div class="dev">${esc(x.dev)} · <span class="why">추천 이유 →</span></div><div class="plat">${x.p.map(p=>`<span>${esc(p)}</span>`).join('')}</div></div><button class="hit" data-u="${x.i}" aria-label="${esc(x.n)} 추천 이유 보기"></button><button class="wish" aria-pressed="${!!wl[x.n]}" aria-label="${esc(x.n)} 찜하기" data-g="${esc(x.n)}">${star}</button></article>`}).join(''):'<p>아직 찜한 게임이 없어요. 카드의 별을 눌러 보세요.</p>';
+   return `<article class="gm${x.hot?' hot':''}"><div class="pic">${pic(g,x.appid)}<span class="dday">${dd}</span></div><div class="body"><span class="date">${esc(ds)}</span><h3>${esc(x.n)}</h3>${rateBadge(x.appid,1)}<p>${esc(x.x)}</p><div class="dev">${esc(x.dev)} · <span class="why">추천 이유 →</span></div><div class="plat">${x.p.map(p=>`<span>${esc(p)}</span>`).join('')}</div></div><button class="hit" data-u="${x.i}" aria-label="${esc(x.n)} 추천 이유 보기"></button><button class="wish" aria-pressed="${!!wl[x.n]}" aria-label="${esc(x.n)} 찜하기" data-g="${esc(x.n)}">${star}</button></article>`}).join(''):'<p>아직 찜한 게임이 없어요. 카드의 별을 눌러 보세요.</p>';
   const k=Object.keys(wl).filter(g=>wl[g]).length;wc.textContent=k?`찜한 게임 ${k}개 · 이 브라우저에 저장돼요.`:'찜 목록은 이 브라우저에만 저장됩니다.';
  };
  upChips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;upF=b.dataset.f;drawUp()});
