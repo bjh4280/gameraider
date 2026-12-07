@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T06:25:22.985Z",
+  "updated": "2026-12-07T12:09:01.660Z",
   "cc": "kr",
   "apps": {
     "335670": {
@@ -16,7 +16,87 @@
         "final": 2855000,
         "discount_percent": 0,
         "final_formatted": "₩ 28,550"
-      }
+      },
+      "about": "The miserable journey of a broken man...",
+      "genres": [
+        "어드벤처",
+        "인디",
+        "RPG"
+      ],
+      "developers": [
+        "Dingaling Productions"
+      ],
+      "publishers": [
+        "Serenity Forge"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": 77,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_35434b67f64960426ed2b04b7ef836c99465bc0c.600x338.jpg?t=1756162720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_35434b67f64960426ed2b04b7ef836c99465bc0c.1920x1080.jpg?t=1756162720"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_a79a8037d0cf59b11150428751aae7a80befdcba.600x338.jpg?t=1756162720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_a79a8037d0cf59b11150428751aae7a80befdcba.1920x1080.jpg?t=1756162720"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_5ffe78863e50f968260ae09e46a6e64b6622881a.600x338.jpg?t=1756162720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_5ffe78863e50f968260ae09e46a6e64b6622881a.1920x1080.jpg?t=1756162720"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_8e9e7306707df666298cfd4ec558dad7056998f2.600x338.jpg?t=1756162720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_8e9e7306707df666298cfd4ec558dad7056998f2.1920x1080.jpg?t=1756162720"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_60a45864a16314e515774ba646731b9b87efc3a1.600x338.jpg?t=1756162720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_60a45864a16314e515774ba646731b9b87efc3a1.1920x1080.jpg?t=1756162720"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_75c8eafcec9c186b05b968a6ea74d9e875de8ab0.600x338.jpg?t=1756162720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/ss_75c8eafcec9c186b05b968a6ea74d9e875de8ab0.1920x1080.jpg?t=1756162720"
+        }
+      ],
+      "reviews": {
+        "score": 9,
+        "label": "압도적으로 긍정적",
+        "total": 15315,
+        "positive": 14608,
+        "pct": 95
+      },
+      "ko_summary": {
+        "score": 8,
+        "label": "매우 긍정적",
+        "total": 269,
+        "positive": 244,
+        "pct": 91
+      },
+      "ko_reviews": [
+        {
+          "up": true,
+          "text": "'The miserable journey of a broken man...' 상점 페이지의 짧은 문구가 이 게임의 모든 것을 이미 말해주고 있습니다. 세기말 남자밖에 남지 않은 황폐한 세계 속에 갑자기 툭 떨어진 여자 아기. 어린 시절 아버지에게 학대당한 경험을 가지고 있는 약물중독자 브래드는 친구들의 반대에도 불구하고 그녀를 몰래 키우기로 합니다. 그러나 몇 년이 채 지나지 않아 비밀이…",
+          "hours": 14,
+          "helpful": 211,
+          "date": "2015-06-20"
+        },
+        {
+          "up": true,
+          "text": "인류의 반은 여자다. 그 '반'을 한 순간에 잃어버린 세계에, 한 남자가 있다. 남자들만이 득실거리는 세계에서의 한 남자. 누가 봐도 특별할 것 없는 존재다. 그게 마약 중독자라면 더욱 더. 여자와 섹스하고 싶어하는 놈, 그럴 수 없어서 화내고 슬퍼하는 놈, 남자를 겁탈하려는 놈, 심지어 스스로 여자가 되려는 놈까지··· 이런 뒤틀린 세계에서 '여자 아이'란 어떤 의미를 가지는지 상상이나…",
+          "hours": 61,
+          "helpful": 88,
+          "date": "2018-05-27"
+        },
+        {
+          "up": true,
+          "text": "이 사람이 보이나? 네가 좋아하는 사람인가? ...혹시 사랑하는 사람인가? 스팀에 아저씨 취향의 유저를 대상으로 하는 비주얼 노벨 게임이 있는지는 잘 모르겠지만 RPG라면 확실히 있습니다. 물론 이 LISA 말입니다. 30명이라는 방대한 볼륨의 플레이어블 아저씨들이 존재하는 것 부터가 범상치 않은데, 어떤 취향이라도 다 만족시킬 정도로 캐릭터의 폭이 넓습니다. 츤데레는 기본, 수다스러운 스…",
+          "hours": 20,
+          "helpful": 43,
+          "date": "2015-09-03"
+        }
+      ]
     },
     "1018010": {
       "name": "Castlevania Anniversary Collection",
@@ -32,7 +112,89 @@
         "final": 904000,
         "discount_percent": 60,
         "final_formatted": "₩ 9,040"
-      }
+      },
+      "about": "Konami's Castlevania Anniversary Collection traces the origins of the historic vampire franchise. Included is a unique eBook with details provided by developers, artists and others inspired by the Castlevania legacy which sheds a fresh light into the world of Castlevania.",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "레이싱",
+        "RPG"
+      ],
+      "developers": [
+        "KONAMI"
+      ],
+      "publishers": [
+        "KONAMI"
+      ],
+      "korean": "none",
+      "modes": [
+        "싱글",
+        "멀티"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_04ffa7185912dfadaf17319ddd7188060a4ee1d2.600x338.jpg?t=1734546103",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_04ffa7185912dfadaf17319ddd7188060a4ee1d2.1920x1080.jpg?t=1734546103"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_b693c12d9fe7618c64d322ebf5ca2c53b0a6c82b.600x338.jpg?t=1734546103",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_b693c12d9fe7618c64d322ebf5ca2c53b0a6c82b.1920x1080.jpg?t=1734546103"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_91ae0bd6b3eddd6193b55e5a6164bdade09803d0.600x338.jpg?t=1734546103",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_91ae0bd6b3eddd6193b55e5a6164bdade09803d0.1920x1080.jpg?t=1734546103"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_5d316c91e8f501352c580faadce526bf170036c5.600x338.jpg?t=1734546103",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_5d316c91e8f501352c580faadce526bf170036c5.1920x1080.jpg?t=1734546103"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_dec01e05550446f2681aba4d5e9846f849e3cfe8.600x338.jpg?t=1734546103",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_dec01e05550446f2681aba4d5e9846f849e3cfe8.1920x1080.jpg?t=1734546103"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_e4102f0090f6a245f82c1dbca00c35b3149eae0e.600x338.jpg?t=1734546103",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/ss_e4102f0090f6a245f82c1dbca00c35b3149eae0e.1920x1080.jpg?t=1734546103"
+        }
+      ],
+      "reviews": {
+        "score": 8,
+        "label": "매우 긍정적",
+        "total": 2422,
+        "positive": 1983,
+        "pct": 82
+      },
+      "ko_summary": {
+        "score": 5,
+        "label": "복합적",
+        "total": 45,
+        "positive": 30,
+        "pct": 67
+      },
+      "ko_reviews": [
+        {
+          "up": false,
+          "text": "* 코나미도 PC 스팀유저를 개호구로 보는것인가? PC 판도 출시해주니 옛다 닥치고 그냥 즐겨라? 옛날 레트로 버전을 되팔이할꺼면 제대로 만들고 출시를 하던지.. 게임 첫 실행 후 계속 창모드가 걸려서 전체화면 모드로 바꾸기위해 옵션을 찾았는데 옵션메뉴는 메인 화면에서 찾을 수 없었고 각 게임으로 들어간 후 엑박패드의 LT 버튼을 눌러야 옵션 메뉴를 볼 수 있었다. 그곳에서도 전체화면 모드…",
+          "hours": 0,
+          "helpful": 12,
+          "date": "2021-10-03"
+        },
+        {
+          "up": false,
+          "text": "아니 이샛기들아.. 컬렉션인데 컬렉션 요소도 없고 아케이드판은 건너뛰고 fc sfc gb md 플랫폼용만..그나마도 sfc판 XX나 gb판 드라큐라군 같은건 미수록 전체화면 튕김 이슈가 있음에도 2019년 발패 이후 2022년까지 패치내역 없음..역시 그회사",
+          "hours": 0,
+          "helpful": 11,
+          "date": "2022-01-19"
+        },
+        {
+          "up": true,
+          "text": "이전에 닌텐도 DS로 악마성 드라큘라 시리즈(창월의 십자가, 미궁의 화랑)를 깼던 것이 생각나서, 한번 구작도 해볼까 해서 구입하고 해봤습니다만...생각보다 꽤 어렵군요. 마치 다크소울3를 깬 후 다크소울1을 해봤을 때의 느낌이랑 비슷하군요. 그리고 세이브/로드 기능은 꽤나 요긴하게 쓰이게 되는군요. 물론 옛날같은 불편함을 체험하고 싶다면(?) 패스워드 시스템을 잘 사용해야 합니다. 악마성…",
+          "hours": 6,
+          "helpful": 22,
+          "date": "2019-05-23"
+        }
+      ]
     },
     "1643320": {
       "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
@@ -48,7 +210,88 @@
         "final": 3894000,
         "discount_percent": 40,
         "final_formatted": "₩ 38,940"
-      }
+      },
+      "about": "이상 현상, 돌연변이, 라이벌 세력이 길을 막는 방대한 오픈 월드, 초르노빌 이상 현상 구역에 뛰어드세요. 탐험하고, 자원을 수집하고, 가혹하면서도 위험한 땅에서 생존하세요. 업데이트마다 진화를 거듭한 끝에 대대적 개편을 거친 2.0 업데이트를 출시합니다.",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "developers": [
+        "GSC Game World"
+      ],
+      "publishers": [
+        "GSC Game World (worldwide)",
+        "SEGA (Japan)"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6467b08ef0929424e016dc9ac613656f2119f9a0/ss_6467b08ef0929424e016dc9ac613656f2119f9a0.600x338.jpg?t=1793009305",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6467b08ef0929424e016dc9ac613656f2119f9a0/ss_6467b08ef0929424e016dc9ac613656f2119f9a0.1920x1080.jpg?t=1793009305"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/dc84227622e39f7af2595cddcab10f131b3640c3/ss_dc84227622e39f7af2595cddcab10f131b3640c3.600x338.jpg?t=1793009305",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/dc84227622e39f7af2595cddcab10f131b3640c3/ss_dc84227622e39f7af2595cddcab10f131b3640c3.1920x1080.jpg?t=1793009305"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/343b6833c0c0e565c92db8d73a4863ceece7d450/ss_343b6833c0c0e565c92db8d73a4863ceece7d450.600x338.jpg?t=1793009305",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/343b6833c0c0e565c92db8d73a4863ceece7d450/ss_343b6833c0c0e565c92db8d73a4863ceece7d450.1920x1080.jpg?t=1793009305"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5/ss_17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5.600x338.jpg?t=1793009305",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5/ss_17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5.1920x1080.jpg?t=1793009305"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/f3c2e3184bce5e28d930f4a02df37065c4094d1a/ss_f3c2e3184bce5e28d930f4a02df37065c4094d1a.600x338.jpg?t=1793009305",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/f3c2e3184bce5e28d930f4a02df37065c4094d1a/ss_f3c2e3184bce5e28d930f4a02df37065c4094d1a.1920x1080.jpg?t=1793009305"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6c2eb259419a9c1c07fcfa80fc92b89545d919e8/ss_6c2eb259419a9c1c07fcfa80fc92b89545d919e8.600x338.jpg?t=1793009305",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6c2eb259419a9c1c07fcfa80fc92b89545d919e8/ss_6c2eb259419a9c1c07fcfa80fc92b89545d919e8.1920x1080.jpg?t=1793009305"
+        }
+      ],
+      "reviews": {
+        "score": 8,
+        "label": "매우 긍정적",
+        "total": 146171,
+        "positive": 117485,
+        "pct": 80
+      },
+      "ko_summary": {
+        "score": 5,
+        "label": "복합적",
+        "total": 1961,
+        "positive": 1223,
+        "pct": 62
+      },
+      "ko_reviews": [
+        {
+          "up": true,
+          "text": "스토리가 재밌는가? = 최소 기본기는 한다고 봄. 문제는 제작진들이 이전 3부작을 하지 않아도 된다고 했는데, 안하고 보면 반쯤은 얘는 누구고 전작에서 뭘하던 녀석인지를 모르기때문에 몰입도가 많이 내려감. 유튜브 에디션이나 나무위키로라도 최소한 정독을 하는게 좋음. 특히 등장인물 외에도 온갖 지명이나 고유명사가 나옴 그래픽은 어떤가? = 밖에서 보는 경치, 건물 사이사이를 돌아다니며 느끼는…",
+          "hours": 106,
+          "helpful": 56,
+          "date": "2024-12-04"
+        },
+        {
+          "up": false,
+          "text": "게임에 대한 평가보다 우크라이나를 응원하는 위로와 동정의 평가가 더 많은 느낌 완성되지 못한 채 출시된 건 이해할 수는 있지만 출시 전, 많은 루머들과 만점 거짓 리뷰들 때문에 추천하기 꺼려짐 전쟁의 비극을 지나치게 상업적으로 이용하는 것 처럼 느껴져 진정성이 떨어짐 + 체르노빌을 탐험하는 여정을 그리지만 그 속에는 전쟁 속 피난과 폭격 등 생존을 위한 끔찍한 상황을 견뎌낸 개발자의 정신이…",
+          "hours": 42,
+          "helpful": 222,
+          "date": "2024-11-21"
+        },
+        {
+          "up": true,
+          "text": "이 게임의 장점:버그가 많음 머리좋은놈들은 이쯤에서 대충 눈치까고 1년 묵힐 각오로 환불받거나 라이브러리에서 숨기기 버튼 누른다 이 게임의 단점:재밌음 나같은 멍청한 새끼들은 재밌다고 퍼먹다가 버그걸려서 마우스 집어던지고 궁시렁대다가 또 켜고 통수처맞고를 반복한다.",
+          "hours": 52,
+          "helpful": 60,
+          "date": "2024-11-30"
+        }
+      ]
     },
     "1927720": {
       "name": "Monument Valley",
@@ -64,7 +307,88 @@
         "final": 860000,
         "discount_percent": 0,
         "final_formatted": "₩ 8,600"
-      }
+      },
+      "about": "불가능한 환경과 환상적인 퍼즐의 세계에서 침묵의 공주 아이다와 함께 용서를 구하는 여행을 떠나세요. 모뉴먼트를 움직여 새롭고 환상적인 신비한 세계를 탐험하는 길을 만들어가며 몽환적이고 고요한 퍼즐의 세계를 경험하세요.",
+      "genres": [
+        "어드벤처",
+        "캐주얼",
+        "인디",
+        "전략"
+      ],
+      "developers": [
+        "ustwo games"
+      ],
+      "publishers": [
+        "ustwo games"
+      ],
+      "korean": "voice",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_319b7a1b2d7f915948b39f5a3a122ac7511215b5.600x338.jpg?t=1762967584",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_319b7a1b2d7f915948b39f5a3a122ac7511215b5.1920x1080.jpg?t=1762967584"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_0474efd930abd8f71baca1dd9536102c6d81df70.600x338.jpg?t=1762967584",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_0474efd930abd8f71baca1dd9536102c6d81df70.1920x1080.jpg?t=1762967584"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_c3c31892e894f72d70f2d3ad02018678ba817093.600x338.jpg?t=1762967584",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_c3c31892e894f72d70f2d3ad02018678ba817093.1920x1080.jpg?t=1762967584"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_ec78324ecc18d1cce20735d686aa0f5625211a20.600x338.jpg?t=1762967584",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_ec78324ecc18d1cce20735d686aa0f5625211a20.1920x1080.jpg?t=1762967584"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_747754e9b8f75a23edaef78ac878ef484e80e0a0.600x338.jpg?t=1762967584",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_747754e9b8f75a23edaef78ac878ef484e80e0a0.1920x1080.jpg?t=1762967584"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_e65bb12ed5a23d5ef5289bec6b852a88d50b2c2e.600x338.jpg?t=1762967584",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/ss_e65bb12ed5a23d5ef5289bec6b852a88d50b2c2e.1920x1080.jpg?t=1762967584"
+        }
+      ],
+      "reviews": {
+        "score": 9,
+        "label": "압도적으로 긍정적",
+        "total": 9122,
+        "positive": 8953,
+        "pct": 98
+      },
+      "ko_summary": {
+        "score": 8,
+        "label": "매우 긍정적",
+        "total": 222,
+        "positive": 219,
+        "pct": 99
+      },
+      "ko_reviews": [
+        {
+          "up": true,
+          "text": "\"명작은 그 전개와 결말을 알고서도 다시 찾게 만든다\" 약 8년 전에 모바일로 출시되었던 퍼즐 게임인 Monument Valley 가 파노라믹 에디션으로 스팀에 출시되었다. 파노라믹 에디션이라고 하니 뭔가 엄청난 게 추가된 것 같지만, 사실 비주얼이 PC 의 화면에 맞춰지고 자연스럽게 보이도록 조절된 점, 그리고 이 때문에 울트라 와이드 디스플레이 지원을 제공한다는 점 말고는 크게 달라진…",
+          "hours": 4,
+          "helpful": 66,
+          "date": "2022-07-13"
+        },
+        {
+          "up": true,
+          "text": "최고의 모바일게임중 하나가 PC로 출시! 살짝 비싼 감은 있지만 충분히 가격을 지불하게 만들 정도로 매력적인 게임. PC로 해도 여전히 재밌음.",
+          "hours": 2,
+          "helpful": 10,
+          "date": "2022-07-12"
+        },
+        {
+          "up": true,
+          "text": "Monument Valley 릴렉싱 퍼즐 어드벤쳐 파스텔톤의 플랫 정제된 디자인. 이런 시각적 요소는 퍼즐과의 유기적인 연결 속에서 플레이어에게 꾸준한 몰입을 유도한다. 착시를 활용한 정교한 퍼즐 디자인을 통하고 다양한 새로운 패턴을 통해 반복 없이 꾸준한 신선함을 제공한다. 다만 모호한 스토리 텔링 때문에 스토리는 없는 수준이라고 생각함. 창의적인 착시 퍼즐, 감성적인 분위기 때문에 상당…",
+          "hours": 29,
+          "helpful": 9,
+          "date": "2025-09-04"
+        }
+      ]
     },
     "2144740": {
       "name": "고스트러너 2 (Ghostrunner 2)",
@@ -80,12 +404,92 @@
         "final": 4200000,
         "discount_percent": 0,
         "final_formatted": "₩ 42,000"
-      }
+      },
+      "about": "질주의 피가 흐른다. 고스트러너 2는 종말 이후의 사이버펑크 미래를 배경으로 하는 하드코어 FPP 슬래셔입니다. 궁극의 사이버 닌자가 되어 극강의 보스 전투, 향상된 스킬, 몰입감 넘치는 스토리, 새로운 게임 모드 및 매혹적인 신스웨이브 사운드 트랙을 즐겨보세요.",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "전략"
+      ],
+      "developers": [
+        "One More Level"
+      ],
+      "publishers": [
+        "505 Games"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": 81,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_3b9cb9c059cafa7a5bb17baff503ae78b9966e9e.600x338.jpg?t=1793370527",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_3b9cb9c059cafa7a5bb17baff503ae78b9966e9e.1920x1080.jpg?t=1793370527"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_d0e6f74cfa9705bb401d412b1647f6773cc25071.600x338.jpg?t=1793370527",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_d0e6f74cfa9705bb401d412b1647f6773cc25071.1920x1080.jpg?t=1793370527"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_bee54966d012fe23982392fe102e23958860e4fe.600x338.jpg?t=1793370527",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_bee54966d012fe23982392fe102e23958860e4fe.1920x1080.jpg?t=1793370527"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_f76c84f32e92841ddc88b16a8ccf28060db6d1bd.600x338.jpg?t=1793370527",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_f76c84f32e92841ddc88b16a8ccf28060db6d1bd.1920x1080.jpg?t=1793370527"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_1af728cb3dc46a7081affeecbdae01001b27ccb4.600x338.jpg?t=1793370527",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_1af728cb3dc46a7081affeecbdae01001b27ccb4.1920x1080.jpg?t=1793370527"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_63f7781ec47bf7d475f2914fd9095b82b233d7fc.600x338.jpg?t=1793370527",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_63f7781ec47bf7d475f2914fd9095b82b233d7fc.1920x1080.jpg?t=1793370527"
+        }
+      ],
+      "reviews": {
+        "score": 6,
+        "label": "대체로 긍정적",
+        "total": 11862,
+        "positive": 9453,
+        "pct": 80
+      },
+      "ko_summary": {
+        "score": 6,
+        "label": "대체로 긍정적",
+        "total": 157,
+        "positive": 124,
+        "pct": 79
+      },
+      "ko_reviews": [
+        {
+          "up": true,
+          "text": "고스트러너 1을 경험해본 플레이어로서 평가해보겠습니다. 일단 게임성에 있어서 고스트러너 1과 비교를 하자면... 오묘하네요. 객관적인 면에 있어서는 업그레이드는 맞지만 게임을 플레이할때는 이상하게 고스트러너 1에서 스킬창만 바뀐 옆그레이드라고 생각이 들더군요. 오히려 전투의 다양성에서는 전작보다 못해진거 같습니다. 고스트러너1은 스킬 4개에 공격과 방어 둘다 왼클릭으로 가능했지만 2에서는…",
+          "hours": 14,
+          "helpful": 19,
+          "date": "2023-10-27"
+        },
+        {
+          "up": true,
+          "text": "전작을 재밌게 했다면 여전히 재밌는건 맞긴한데 진짜 큰 감점요소 주고싶은 부분이 몇개 있음. 바이크 파트 부분은 진짜 최악이라고 생각함. 바이크 조작감부터 진짜 좆박았는데 (GTA5에서 오토바이를 평균시속 180KM/H로 모는데 1인칭으로 밖에 안된다고 생각해보자) 바이크 파트는 하필이면 '오픈월드 비스무리'하게 만들어놔서 길찾기도 짜증날뿐만 아니라 텅빈 공간에서 뭔재미를 느껴야하는지 모르…",
+          "hours": 17,
+          "helpful": 8,
+          "date": "2024-08-05"
+        },
+        {
+          "up": true,
+          "text": "조작감은 1편과 거의 똑같다고 보면 됩니다. 하지만 전작에서 사기적인 성능을 보여줬던 탬패스트가 씨게 너프먹었고 블링크는 마스터이 알파 처럼 바껴서 타겟팅 후 바로 발동하는 스피디한 플레이를 할 수 없으며 발동 연출 또한 매우 구립니다.. 그렇다고 다른 스킬들을 사용하자니 다른건 더 타격감이 구립니다. (2가지 스킬은 타격감이 아예 없는 수준) 보스전은 확실히 발전한 느낌입니다. 이전작에서…",
+          "hours": 6,
+          "helpful": 6,
+          "date": "2024-10-30"
+        }
+      ]
     },
     "2272360": {
       "name": "Warhammer 40,000: Dawn of War IV",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796418993",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/58655009cee15d3af27c68a064a7a351853fea0b/capsule_231x87.jpg?t=1796418993",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796637319",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/58655009cee15d3af27c68a064a7a351853fea0b/capsule_231x87.jpg?t=1796637319",
       "url": "https://store.steampowered.com/app/2272360/",
       "release_date": "2026년 12월 3일",
       "coming_soon": false,
@@ -96,7 +500,91 @@
         "final": 6770000,
         "discount_percent": 0,
         "final_formatted": "₩ 67,700"
-      }
+      },
+      "about": "한층 더 깊은 만족감을 주는 전략 게임플레이로 RTS 시리즈의 근본으로 회귀합니다. 시리즈 최초로 등장하는 아뎁투스 메카니쿠스를 포함한 Warhammer 40,000의 네 가지 개성 넘치는 진영을 지휘해 보세요! 70개 이상의 장대한 캠페인 임무를 완수하고, 여러 번 다시 플레이하고 싶게 만드는 라스트 스탠드, 스커미시, 멀티플레이어 모드에서 전투를 벌이세요.",
+      "genres": [
+        "액션",
+        "전략"
+      ],
+      "developers": [
+        "KING Art"
+      ],
+      "publishers": [
+        "Deep Silver"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글",
+        "멀티",
+        "PvP",
+        "온라인 PvP",
+        "협동",
+        "온라인 협동"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/19b41acb35fbb7365edd1f2d79517e60d3bcd1b3/ss_19b41acb35fbb7365edd1f2d79517e60d3bcd1b3.600x338.jpg?t=1796637319",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/19b41acb35fbb7365edd1f2d79517e60d3bcd1b3/ss_19b41acb35fbb7365edd1f2d79517e60d3bcd1b3.1920x1080.jpg?t=1796637319"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d/ss_8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d.600x338.jpg?t=1796637319",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d/ss_8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d.1920x1080.jpg?t=1796637319"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/935069245797da032a0bd1e73a934fbfadd8c5d3/ss_935069245797da032a0bd1e73a934fbfadd8c5d3.600x338.jpg?t=1796637319",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/935069245797da032a0bd1e73a934fbfadd8c5d3/ss_935069245797da032a0bd1e73a934fbfadd8c5d3.1920x1080.jpg?t=1796637319"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d/ss_42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d.600x338.jpg?t=1796637319",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d/ss_42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d.1920x1080.jpg?t=1796637319"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/cde5b1e03f763e0e6d4aeb3a30a7a092907444ba/ss_cde5b1e03f763e0e6d4aeb3a30a7a092907444ba.600x338.jpg?t=1796637319",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/cde5b1e03f763e0e6d4aeb3a30a7a092907444ba/ss_cde5b1e03f763e0e6d4aeb3a30a7a092907444ba.1920x1080.jpg?t=1796637319"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7/ss_dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7.600x338.jpg?t=1796637319",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7/ss_dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7.1920x1080.jpg?t=1796637319"
+        }
+      ],
+      "reviews": {
+        "score": 6,
+        "label": "대체로 긍정적",
+        "total": 11863,
+        "positive": 9467,
+        "pct": 80
+      },
+      "ko_summary": {
+        "score": 5,
+        "label": "복합적",
+        "total": 257,
+        "positive": 144,
+        "pct": 56
+      },
+      "ko_reviews": [
+        {
+          "up": false,
+          "text": "굉장히 캐주얼합니다. 플레이 내내 스타2나 컴오히와 자꾸 비교하게 됩니다. 해당 게임들을 해봤다면요. 요약하면 장점은 캐주얼함이고 단점이 그 씨발 캐주얼함입니다. 회사 내부에서 캐주얼 입김 존나 넣은 시발새끼가 하나 제일 윗선에 있을겁니다. 그새끼가 범인입니다. 1. 캠페인 특히 캠페인은 그냥 각 종족에 대한 체험의 연속으로 이루어진 짧은 구성입니다. 마치... '체험, 삶의 현장.(크순도…",
+          "hours": 14,
+          "helpful": 132,
+          "date": "2026-12-03"
+        },
+        {
+          "up": false,
+          "text": "재미는 있는데... 게임이 덜만들어졌는데? 한국어 폰트깨지는건 그렇다 치는데 캐릭터가 움직이는데 모션이 없거나 자꾸 어디론가 가거나 조금 기다렸다가 업데이트 되면 하는게 나아보임",
+          "hours": 25,
+          "helpful": 26,
+          "date": "2026-12-01"
+        },
+        {
+          "up": false,
+          "text": "10년만에 산 겜인데 요즘 개(발)새끼들은 초기 겜을 이따위로 내놓는게 용서가 안된다. 당연히 있어야할 게 없다. UI, 리플레이 기능 등, RTS라면 가장 필요한 유닛 수 최적화도 걍 좆박았다. 종족 자체 유닛 밸런스도 개좆박아서, 특정 빌드에 의존해야 운영을 할 수 있던가 하는 제약 조건이 너무 심해도 너무 심하다. 이게 6만까지 주고 살 만한가? 절 대 아 님 씨발새끼들아 게임 제대로…",
+          "hours": 15,
+          "helpful": 20,
+          "date": "2026-12-05"
+        }
+      ]
     },
     "2590240": {
       "name": "메트로 2039",
@@ -112,7 +600,52 @@
         "final": 7900000,
         "discount_percent": 0,
         "final_formatted": "₩ 79,000"
-      }
+      },
+      "about": "METRO 2039는 호평에 빛나는 스토리텔링을 선사하는 4A Games의 차기 대표 FPS입니다. 메트로의 혼을 두고 벌이는 싸움에서 포스트 아포칼립스 시대 모스크바의 칠흑 같은 중심부로 떠나세요.",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [
+        "4A Games"
+      ],
+      "publishers": [
+        "Deep Silver"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/876b7a38dd916f1a62585d87fd9900c47980f8b6/ss_876b7a38dd916f1a62585d87fd9900c47980f8b6.600x338.jpg?t=1792741532",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/876b7a38dd916f1a62585d87fd9900c47980f8b6/ss_876b7a38dd916f1a62585d87fd9900c47980f8b6.1920x1080.jpg?t=1792741532"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/eef2fac55ec7087353b5a4226ed77f9583166d86/ss_eef2fac55ec7087353b5a4226ed77f9583166d86.600x338.jpg?t=1792741532",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/eef2fac55ec7087353b5a4226ed77f9583166d86/ss_eef2fac55ec7087353b5a4226ed77f9583166d86.1920x1080.jpg?t=1792741532"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/fe629cf78a78fa48a050f4f9b4f5ea53c96a18cb/ss_fe629cf78a78fa48a050f4f9b4f5ea53c96a18cb.600x338.jpg?t=1792741532",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/fe629cf78a78fa48a050f4f9b4f5ea53c96a18cb/ss_fe629cf78a78fa48a050f4f9b4f5ea53c96a18cb.1920x1080.jpg?t=1792741532"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/779084824fbb03cf4497c01cf2e648bd646bce97/ss_779084824fbb03cf4497c01cf2e648bd646bce97.600x338.jpg?t=1792741532",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/779084824fbb03cf4497c01cf2e648bd646bce97/ss_779084824fbb03cf4497c01cf2e648bd646bce97.1920x1080.jpg?t=1792741532"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/6256d792823fdce4bc1bc842465e9787474669cc/ss_6256d792823fdce4bc1bc842465e9787474669cc.600x338.jpg?t=1792741532",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/6256d792823fdce4bc1bc842465e9787474669cc/ss_6256d792823fdce4bc1bc842465e9787474669cc.1920x1080.jpg?t=1792741532"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/da29947e3dfd89871abb0524022eafc7850cce4f/ss_da29947e3dfd89871abb0524022eafc7850cce4f.600x338.jpg?t=1792741532",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/da29947e3dfd89871abb0524022eafc7850cce4f/ss_da29947e3dfd89871abb0524022eafc7850cce4f.1920x1080.jpg?t=1792741532"
+        }
+      ],
+      "reviews": null,
+      "ko_summary": null,
+      "ko_reviews": []
     },
     "2769570": {
       "name": "Fable",
@@ -128,7 +661,53 @@
         "final": 7980000,
         "discount_percent": 0,
         "final_formatted": "₩ 79,800"
-      }
+      },
+      "about": "선택이 여정을 좌우하고, 평판이 모든 것을 결정하며, 동화 같은 결말은 절대 보장되지 않는 몰입형 오픈 월드 액션 RPG에서 원하는 영웅이 되어 보세요.",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "developers": [
+        "Playground Games"
+      ],
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "korean": "none",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/6f4dc2bfc34f503b0cdd5f768c28970e7443956e/ss_6f4dc2bfc34f503b0cdd5f768c28970e7443956e.600x338.jpg?t=1796070095",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/6f4dc2bfc34f503b0cdd5f768c28970e7443956e/ss_6f4dc2bfc34f503b0cdd5f768c28970e7443956e.1920x1080.jpg?t=1796070095"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/8716ec59301f92bb96c6e26ceb665c3330d8166a/ss_8716ec59301f92bb96c6e26ceb665c3330d8166a.600x338.jpg?t=1796070095",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/8716ec59301f92bb96c6e26ceb665c3330d8166a/ss_8716ec59301f92bb96c6e26ceb665c3330d8166a.1920x1080.jpg?t=1796070095"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/ce5d833dac14d307e5843e6f136ee28fe4e01980/ss_ce5d833dac14d307e5843e6f136ee28fe4e01980.600x338.jpg?t=1796070095",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/ce5d833dac14d307e5843e6f136ee28fe4e01980/ss_ce5d833dac14d307e5843e6f136ee28fe4e01980.1920x1080.jpg?t=1796070095"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/65abd1454b56df19a52dcdbb61f7c1b80affc3ab/ss_65abd1454b56df19a52dcdbb61f7c1b80affc3ab.600x338.jpg?t=1796070095",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/65abd1454b56df19a52dcdbb61f7c1b80affc3ab/ss_65abd1454b56df19a52dcdbb61f7c1b80affc3ab.1920x1080.jpg?t=1796070095"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/1242837b9d4792b157d481d38f5d9ef1e83ddf26/ss_1242837b9d4792b157d481d38f5d9ef1e83ddf26.600x338.jpg?t=1796070095",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/1242837b9d4792b157d481d38f5d9ef1e83ddf26/ss_1242837b9d4792b157d481d38f5d9ef1e83ddf26.1920x1080.jpg?t=1796070095"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/dc00eb83ab27094eaf52ea88f417965f50a9435b/ss_dc00eb83ab27094eaf52ea88f417965f50a9435b.600x338.jpg?t=1796070095",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/dc00eb83ab27094eaf52ea88f417965f50a9435b/ss_dc00eb83ab27094eaf52ea88f417965f50a9435b.1920x1080.jpg?t=1796070095"
+        }
+      ],
+      "reviews": null,
+      "ko_summary": null,
+      "ko_reviews": []
     },
     "2885870": {
       "name": "Strange Antiquities",
@@ -144,7 +723,88 @@
         "final": 1950000,
         "discount_percent": 0,
         "final_formatted": "₩ 19,500"
-      }
+      },
+      "about": "오컬트 골동품을 취급하는 상점의 관리인이 되어 보세요. 기묘한 사건과 어두운 미스터리로 가득한 음침한 마을인 언더미어를 탐험해 보세요. 신비한 유물을 찾아 감별하고 수집한 물건으로 마을 사람들의 기이한 문제를 해결해 주세요. 고양이를 쓰다듬는 것도 잊지 마시고요!",
+      "genres": [
+        "어드벤처",
+        "캐주얼",
+        "인디",
+        "시뮬레이션"
+      ],
+      "developers": [
+        "Bad Viking"
+      ],
+      "publishers": [
+        "Iceberg Interactive"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": 81,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/97e01678e90e067e1442528b7b70b195f7e7ce6e/ss_97e01678e90e067e1442528b7b70b195f7e7ce6e.600x338.jpg?t=1794848784",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/97e01678e90e067e1442528b7b70b195f7e7ce6e/ss_97e01678e90e067e1442528b7b70b195f7e7ce6e.1920x1080.jpg?t=1794848784"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/0e89db18159274f4d70932d1d4e4e1d58b2b939f/ss_0e89db18159274f4d70932d1d4e4e1d58b2b939f.600x338.jpg?t=1794848784",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/0e89db18159274f4d70932d1d4e4e1d58b2b939f/ss_0e89db18159274f4d70932d1d4e4e1d58b2b939f.1920x1080.jpg?t=1794848784"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/f684bad67cfc690369e1fcbda76e4698e5f014c2/ss_f684bad67cfc690369e1fcbda76e4698e5f014c2.600x338.jpg?t=1794848784",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/f684bad67cfc690369e1fcbda76e4698e5f014c2/ss_f684bad67cfc690369e1fcbda76e4698e5f014c2.1920x1080.jpg?t=1794848784"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/8ffa1b93046d65532c6f379011d77fb7b23cf813/ss_8ffa1b93046d65532c6f379011d77fb7b23cf813.600x338.jpg?t=1794848784",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/8ffa1b93046d65532c6f379011d77fb7b23cf813/ss_8ffa1b93046d65532c6f379011d77fb7b23cf813.1920x1080.jpg?t=1794848784"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/41f384d200fdffeff3e4166e0deadb8aba1ffe66/ss_41f384d200fdffeff3e4166e0deadb8aba1ffe66.600x338.jpg?t=1794848784",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/41f384d200fdffeff3e4166e0deadb8aba1ffe66/ss_41f384d200fdffeff3e4166e0deadb8aba1ffe66.1920x1080.jpg?t=1794848784"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded/ss_54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded.600x338.jpg?t=1794848784",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded/ss_54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded.1920x1080.jpg?t=1794848784"
+        }
+      ],
+      "reviews": {
+        "score": 9,
+        "label": "압도적으로 긍정적",
+        "total": 3722,
+        "positive": 3538,
+        "pct": 95
+      },
+      "ko_summary": {
+        "score": 8,
+        "label": "매우 긍정적",
+        "total": 87,
+        "positive": 74,
+        "pct": 85
+      },
+      "ko_reviews": [
+        {
+          "up": true,
+          "text": "무언가 심상치 않은 동네에서 매우 수상한 골동품들을 알맞게 분류하고, 더 수상한 물건들을 수집하면 되는 퍼즐 + 탐험 게임. Strange Antiquities 는 Strange Horticulture 의 후속작으로, 해당 작품과 커다란 게임플레이 틀은 비슷하지만 세부적인 디테일 및 게임의 핵심 소재가 다르며, 만약 전작을 해 봤다면 게임의 흐름에 바로 익숙하게 뛰어들 수 있지만 직접 하다…",
+          "hours": 8,
+          "helpful": 32,
+          "date": "2025-09-24"
+        },
+        {
+          "up": true,
+          "text": "전작의 마을에서 다른 고양이와 함께 다른 가게에서 진행되는 미스터리 퍼즐 어드벤처. 사람들의 요구사항과 도감 및 기호 안내서를 참고해, 요리조리 살펴 본 오컬트 골동품을 내어주면 됩니다. 식물 대신 골동품으로 바뀐 걸 제외하면 기본적인 틀은 진행 방식과 분위기, 다중 엔딩까지 거의 동일합니다. 전작은 꽃이었다 보니 실내를 꾸미는 묘미도 있었는데, 이번에도 기이한 물건들로 마찬가지의 행동을…",
+          "hours": 7,
+          "helpful": 12,
+          "date": "2025-09-19"
+        },
+        {
+          "up": true,
+          "text": "골동품으로 바뀐 편의점 담배 종류 스무고개 수수께끼 하..씨 그거 있잖아요 그 뭐였더라 이번에 신상으로 나온 줘봐요",
+          "hours": 18,
+          "helpful": 9,
+          "date": "2025-11-17"
+        }
+      ]
     },
     "2916700": {
       "name": "진격의거인３",
@@ -160,7 +820,85 @@
         "final": 7980000,
         "discount_percent": 0,
         "final_formatted": "₩ 79,800"
-      }
+      },
+      "about": "이야기의 시작부터 끝까지 모두 체험 가능한 「진격의 거인」 시리즈의 집대성. 진화한 입체기동 을 통해 시리즈 최상급의 상쾌한 액션을 즐겨보세요.",
+      "genres": [
+        "액션"
+      ],
+      "developers": [
+        "KOEI TECMO GAMES CO., LTD."
+      ],
+      "publishers": [
+        "KOEI TECMO GAMES CO., LTD."
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/871933580aa87f0a97a389df3f81d9cd4b734fa2/ss_871933580aa87f0a97a389df3f81d9cd4b734fa2.600x338.jpg?t=1796086815",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/871933580aa87f0a97a389df3f81d9cd4b734fa2/ss_871933580aa87f0a97a389df3f81d9cd4b734fa2.1920x1080.jpg?t=1796086815"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/73f0e21e129840eadfd5011743d79f146d6a0b77/ss_73f0e21e129840eadfd5011743d79f146d6a0b77.600x338.jpg?t=1796086815",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/73f0e21e129840eadfd5011743d79f146d6a0b77/ss_73f0e21e129840eadfd5011743d79f146d6a0b77.1920x1080.jpg?t=1796086815"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/23f16e50fa96175b9d8065feb5ecc965f6b56438/ss_23f16e50fa96175b9d8065feb5ecc965f6b56438.600x338.jpg?t=1796086815",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/23f16e50fa96175b9d8065feb5ecc965f6b56438/ss_23f16e50fa96175b9d8065feb5ecc965f6b56438.1920x1080.jpg?t=1796086815"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/e88098d7d6944a5c8d61068d87445ade1a4c2f5b/ss_e88098d7d6944a5c8d61068d87445ade1a4c2f5b.600x338.jpg?t=1796086815",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/e88098d7d6944a5c8d61068d87445ade1a4c2f5b/ss_e88098d7d6944a5c8d61068d87445ade1a4c2f5b.1920x1080.jpg?t=1796086815"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/fcbdef85455dd95e725e8c3381558bf61f9df8db/ss_fcbdef85455dd95e725e8c3381558bf61f9df8db.600x338.jpg?t=1796086815",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/fcbdef85455dd95e725e8c3381558bf61f9df8db/ss_fcbdef85455dd95e725e8c3381558bf61f9df8db.1920x1080.jpg?t=1796086815"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/6b89028c6592cd95ecb9c63f8e3f1ea53371fa7f/ss_6b89028c6592cd95ecb9c63f8e3f1ea53371fa7f.600x338.jpg?t=1796086815",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/6b89028c6592cd95ecb9c63f8e3f1ea53371fa7f/ss_6b89028c6592cd95ecb9c63f8e3f1ea53371fa7f.1920x1080.jpg?t=1796086815"
+        }
+      ],
+      "reviews": {
+        "score": 6,
+        "label": "대체로 긍정적",
+        "total": 126,
+        "positive": 99,
+        "pct": 79
+      },
+      "ko_summary": {
+        "score": 0,
+        "label": "사용자 평가 9개",
+        "total": 9,
+        "positive": 9,
+        "pct": 100
+      },
+      "ko_reviews": [
+        {
+          "up": true,
+          "text": "조작타입 TPS 형식으로 바꿔야함. \"옵션-조작-조작 버튼 배치 -타입1(트리거 : 릴리스)\" (집중모드 데드존은 기본 10으로 고정.) 이렇게 설정하면 끝임. 전작은 무지성 무쌍 게임이었는데 이번작은 리바이 시뮬레이터로 장르 변환했음. [데모판 조작감 구린 이유.] 1.조작 타입 TPS로 방식으로 바꾸면 조작감 구린거 해결됨. 2.데모판에는 추가된 액션 조작법을 안 알려줌. 3. 위에 두…",
+          "hours": 5,
+          "helpful": 17,
+          "date": "2026-12-07"
+        },
+        {
+          "up": true,
+          "text": "자신이 진격의거인을 좋아한다. 인류에 심장을 바칠 준비가 된 자. 구매해라. 사라. 해라. 앞으로 진격해라!",
+          "hours": 10,
+          "helpful": 1,
+          "date": "2026-12-07"
+        },
+        {
+          "up": true,
+          "text": "매우 만족 중 데모 해보고 실망감이 좀 컸지만 해보고 돈 안 아깝다는 생각 하는 중 데모를 초반 훈련 부분을 조금 있었으면 사람들이 실망하는 일도 없었을 것 같다고 생각 중",
+          "hours": 3,
+          "helpful": 0,
+          "date": "2026-12-07"
+        }
+      ]
     },
     "2963950": {
       "name": "페르소나4 리바이벌",
@@ -176,7 +914,52 @@
         "final": 7980000,
         "discount_percent": 0,
         "final_formatted": "₩ 79,800"
-      }
+      },
+      "about": "심야 텔레비전이라고 알아?' 청춘×오컬트×괴사건이 어우러진, 소중한 1년이 당신을 기다리고 있다! 시골 마을을 덮친 살인 사건과 기묘한 괴담. 마음의 힘 '페르소나'에 각성한 동료들과 함께 사건을 저지하고, 진실을 추구하는 여행을 떠나보자!",
+      "genres": [
+        "어드벤처",
+        "RPG"
+      ],
+      "developers": [
+        "ATLUS"
+      ],
+      "publishers": [
+        "SEGA"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/1a2103393ff9f370ba9c95affa6713a8436f9f29/ss_1a2103393ff9f370ba9c95affa6713a8436f9f29.600x338.jpg?t=1796608394",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/1a2103393ff9f370ba9c95affa6713a8436f9f29/ss_1a2103393ff9f370ba9c95affa6713a8436f9f29.1920x1080.jpg?t=1796608394"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/b1067b2b3050db914ec8ec3d83fd6287edbe912c/ss_b1067b2b3050db914ec8ec3d83fd6287edbe912c.600x338.jpg?t=1796608394",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/b1067b2b3050db914ec8ec3d83fd6287edbe912c/ss_b1067b2b3050db914ec8ec3d83fd6287edbe912c.1920x1080.jpg?t=1796608394"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/8a7ca2c4bcee42c742d4435d43bb965dea1a3b33/ss_8a7ca2c4bcee42c742d4435d43bb965dea1a3b33.600x338.jpg?t=1796608394",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/8a7ca2c4bcee42c742d4435d43bb965dea1a3b33/ss_8a7ca2c4bcee42c742d4435d43bb965dea1a3b33.1920x1080.jpg?t=1796608394"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/7b521c7e2ac7b823b1295d6af8c238553811218a/ss_7b521c7e2ac7b823b1295d6af8c238553811218a.600x338.jpg?t=1796608394",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/7b521c7e2ac7b823b1295d6af8c238553811218a/ss_7b521c7e2ac7b823b1295d6af8c238553811218a.1920x1080.jpg?t=1796608394"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/ec30bb3d1c237eaf9676d37f06193aea2dfd6aa2/ss_ec30bb3d1c237eaf9676d37f06193aea2dfd6aa2.600x338.jpg?t=1796608394",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/ec30bb3d1c237eaf9676d37f06193aea2dfd6aa2/ss_ec30bb3d1c237eaf9676d37f06193aea2dfd6aa2.1920x1080.jpg?t=1796608394"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/873c7deb977bbeb4c561ea7a638820602ac7852a/ss_873c7deb977bbeb4c561ea7a638820602ac7852a.600x338.jpg?t=1796608394",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/873c7deb977bbeb4c561ea7a638820602ac7852a/ss_873c7deb977bbeb4c561ea7a638820602ac7852a.1920x1080.jpg?t=1796608394"
+        }
+      ],
+      "reviews": null,
+      "ko_summary": null,
+      "ko_reviews": []
     },
     "3216600": {
       "name": "KINGDOM HEARTS IV",
@@ -186,7 +969,49 @@
       "release_date": "2027년",
       "coming_soon": true,
       "is_free": false,
-      "price": null
+      "price": null,
+      "about": "25주년을 맞는 「KINGDOM HEARTS」 최신작. 다이내믹한 액션 배틀을 즐기자.",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "developers": [
+        "Square Enix"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/349b1a66c53303705d2271c44c8c91644ad6be58/ss_349b1a66c53303705d2271c44c8c91644ad6be58.600x338.jpg?t=1788158325",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/349b1a66c53303705d2271c44c8c91644ad6be58/ss_349b1a66c53303705d2271c44c8c91644ad6be58.1920x1080.jpg?t=1788158325"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/d77650ae452c636110b10e219d5a685708275684/ss_d77650ae452c636110b10e219d5a685708275684.600x338.jpg?t=1788158325",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/d77650ae452c636110b10e219d5a685708275684/ss_d77650ae452c636110b10e219d5a685708275684.1920x1080.jpg?t=1788158325"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/adad9fcf84c5c994cce24b77f5d0fa81acc027e3/ss_adad9fcf84c5c994cce24b77f5d0fa81acc027e3.600x338.jpg?t=1788158325",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/adad9fcf84c5c994cce24b77f5d0fa81acc027e3/ss_adad9fcf84c5c994cce24b77f5d0fa81acc027e3.1920x1080.jpg?t=1788158325"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/6df16611db7ccedf1b73a9d520f1109390f089a8/ss_6df16611db7ccedf1b73a9d520f1109390f089a8.600x338.jpg?t=1788158325",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/6df16611db7ccedf1b73a9d520f1109390f089a8/ss_6df16611db7ccedf1b73a9d520f1109390f089a8.1920x1080.jpg?t=1788158325"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/bd3ddc36372c7698fbe33ca187c88f5d3cbc346c/ss_bd3ddc36372c7698fbe33ca187c88f5d3cbc346c.600x338.jpg?t=1788158325",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/bd3ddc36372c7698fbe33ca187c88f5d3cbc346c/ss_bd3ddc36372c7698fbe33ca187c88f5d3cbc346c.1920x1080.jpg?t=1788158325"
+        }
+      ],
+      "reviews": null,
+      "ko_summary": null,
+      "ko_reviews": []
     },
     "3240220": {
       "name": "Grand Theft Auto V 인핸스드",
@@ -202,7 +1027,92 @@
         "final": 2420000,
         "discount_percent": 56,
         "final_formatted": "₩ 24,200"
-      }
+      },
+      "about": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "레이싱"
+      ],
+      "developers": [
+        "Rockstar North"
+      ],
+      "publishers": [
+        "Rockstar Games"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글",
+        "멀티",
+        "PvP",
+        "온라인 PvP",
+        "협동",
+        "온라인 협동"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.1920x1080.jpg?t=1781187782"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.600x338.jpg?t=1781187782",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.1920x1080.jpg?t=1781187782"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/6959cc5d64cce82cb68a27457cfa46fb4d50f897/ss_6959cc5d64cce82cb68a27457cfa46fb4d50f897.600x338.jpg?t=1781187782",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/6959cc5d64cce82cb68a27457cfa46fb4d50f897/ss_6959cc5d64cce82cb68a27457cfa46fb4d50f897.1920x1080.jpg?t=1781187782"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/0231bf16835cd4f6d83523d76aa8d91cb2dfef9b/ss_0231bf16835cd4f6d83523d76aa8d91cb2dfef9b.600x338.jpg?t=1781187782",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/0231bf16835cd4f6d83523d76aa8d91cb2dfef9b/ss_0231bf16835cd4f6d83523d76aa8d91cb2dfef9b.1920x1080.jpg?t=1781187782"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/60690d0fdbd022ab1527ba6d080d42c1812a0f39/ss_60690d0fdbd022ab1527ba6d080d42c1812a0f39.600x338.jpg?t=1781187782",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/60690d0fdbd022ab1527ba6d080d42c1812a0f39/ss_60690d0fdbd022ab1527ba6d080d42c1812a0f39.1920x1080.jpg?t=1781187782"
+        }
+      ],
+      "reviews": {
+        "score": 8,
+        "label": "매우 긍정적",
+        "total": 259809,
+        "positive": 219931,
+        "pct": 85
+      },
+      "ko_summary": {
+        "score": 8,
+        "label": "매우 긍정적",
+        "total": 4580,
+        "positive": 3864,
+        "pct": 84
+      },
+      "ko_reviews": [
+        {
+          "up": true,
+          "text": "중학생 시절 GTA5를 시작했고 고등학생 돼서 여전히 GTA5 했었고 대학생 돼서 여전히 GTA5 했었고 군대 휴가 나와서 여전히 GTA5 했었고 직장인 돼서 GTA5 하고 있다. 내 인생 대부분의 챕터에 마이클, 프랭클린, 트레버가 있었다. 아직도 GTA6가 나오려면 한참을 기다려야 하는구나.",
+          "hours": 100,
+          "helpful": 72,
+          "date": "2026-01-02"
+        },
+        {
+          "up": false,
+          "text": "이 rockstar games 계정 과 연동 된 gta 온라인 프로필 은 전송할 수 없습니다.이 rockstar games 계정 과 연동 된 gta 온라인 프로필 은 전송할 수 없습니다.이 rockstar games 계정 과 연동 된 gta 온라인 프로필 은 전송할 수 없습니다.이 rockstar games 계정 과 연동 된 gta 온라인 프로필 은 전송할 수 없습니다.이 rockstar…",
+          "hours": 35,
+          "helpful": 70,
+          "date": "2025-03-05"
+        },
+        {
+          "up": true,
+          "text": "외로운 미국 유학 생활 속에서 미국인들의 문화와 가치를 이해하기 위해 플레이 해 보았습니다. 차량 털이, 청부 살인, 마약 등 미국인들의 문화와 정서를 깊게 이해할 수 있는 좋은 게임이었습니다.",
+          "hours": 33,
+          "helpful": 39,
+          "date": "2026-06-23"
+        }
+      ]
     },
     "3384600": {
       "name": "레이튼 교수와 증기의 신세계",
@@ -218,7 +1128,51 @@
         "final": 8339000,
         "discount_percent": 0,
         "final_formatted": "₩ 83,390"
-      }
+      },
+      "about": "시리즈 누적 판매량 2,000만 장을 돌파한 수수께끼 판타지 어드벤처, 레이튼 시리즈의 새로운 이야기. 증기 기관을 이용해 급격한 기술 혁신을 이룬 발명의 도시 「스팀 바이슨」. 이곳에서 벌어진 불가사의한 사건을 계기로 레이튼 교수와 루크의 새 모험이 시작됩니다.",
+      "genres": [
+        "어드벤처"
+      ],
+      "developers": [
+        "LEVEL5 Inc."
+      ],
+      "publishers": [
+        "LEVEL5 Inc."
+      ],
+      "korean": "voice",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4d875cc9a5a5c3587df638025f5e235ba9043e06/ss_4d875cc9a5a5c3587df638025f5e235ba9043e06.600x338.jpg?t=1796208543",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4d875cc9a5a5c3587df638025f5e235ba9043e06/ss_4d875cc9a5a5c3587df638025f5e235ba9043e06.1920x1080.jpg?t=1796208543"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf/ss_7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf.600x338.jpg?t=1796208543",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf/ss_7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf.1920x1080.jpg?t=1796208543"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/6285416c0e8375f39aa161fed7c77fbe3e1f6744/ss_6285416c0e8375f39aa161fed7c77fbe3e1f6744.600x338.jpg?t=1796208543",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/6285416c0e8375f39aa161fed7c77fbe3e1f6744/ss_6285416c0e8375f39aa161fed7c77fbe3e1f6744.1920x1080.jpg?t=1796208543"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/63d43de84cab3c339068eb6e8d3fa7e0784a55ea/ss_63d43de84cab3c339068eb6e8d3fa7e0784a55ea.600x338.jpg?t=1796208543",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/63d43de84cab3c339068eb6e8d3fa7e0784a55ea/ss_63d43de84cab3c339068eb6e8d3fa7e0784a55ea.1920x1080.jpg?t=1796208543"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/cb16da93e5b230e6486fcfeac2797674f33d184d/ss_cb16da93e5b230e6486fcfeac2797674f33d184d.600x338.jpg?t=1796208543",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/cb16da93e5b230e6486fcfeac2797674f33d184d/ss_cb16da93e5b230e6486fcfeac2797674f33d184d.1920x1080.jpg?t=1796208543"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/aad2590613ae2e199a681d904f31413156d69e66/ss_aad2590613ae2e199a681d904f31413156d69e66.600x338.jpg?t=1796208543",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/aad2590613ae2e199a681d904f31413156d69e66/ss_aad2590613ae2e199a681d904f31413156d69e66.1920x1080.jpg?t=1796208543"
+        }
+      ],
+      "reviews": null,
+      "ko_summary": null,
+      "ko_reviews": []
     },
     "3558670": {
       "name": "툼 레이더: 레거시 오브 아틀란티스",
@@ -234,7 +1188,49 @@
         "final": 6980000,
         "discount_percent": 0,
         "final_formatted": "₩ 69,800"
-      }
+      },
+      "about": "라라 크로프트의 데뷔 어드벤처를 멋지게 재구상한 작품을 경험해 보세요. 놀라운 비주얼, 현대적인 게임플레이, 원작의 정신을 기리는 새로운 요소들을 즐기며 아틀란티스의 잃어버린 비밀을 밝혀보세요.",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [
+        "Crystal Dynamics",
+        "Flying Wild Hog"
+      ],
+      "publishers": [
+        "Amazon Game Studios"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/53ebb702379303bc89a71106d74650a8ce8c5411/ss_53ebb702379303bc89a71106d74650a8ce8c5411.600x338.jpg?t=1793725823",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/53ebb702379303bc89a71106d74650a8ce8c5411/ss_53ebb702379303bc89a71106d74650a8ce8c5411.1920x1080.jpg?t=1793725823"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/ed2cab36765386632d74491a6e53d4b461e185e3/ss_ed2cab36765386632d74491a6e53d4b461e185e3.600x338.jpg?t=1793725823",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/ed2cab36765386632d74491a6e53d4b461e185e3/ss_ed2cab36765386632d74491a6e53d4b461e185e3.1920x1080.jpg?t=1793725823"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/5403be801ad2b300abf174f3937c989fdb4007a5/ss_5403be801ad2b300abf174f3937c989fdb4007a5.600x338.jpg?t=1793725823",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/5403be801ad2b300abf174f3937c989fdb4007a5/ss_5403be801ad2b300abf174f3937c989fdb4007a5.1920x1080.jpg?t=1793725823"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/b9154d52d41a8676bab28f8e74a459532990734b/ss_b9154d52d41a8676bab28f8e74a459532990734b.600x338.jpg?t=1793725823",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/b9154d52d41a8676bab28f8e74a459532990734b/ss_b9154d52d41a8676bab28f8e74a459532990734b.1920x1080.jpg?t=1793725823"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d1f378b21c18d93cd08a4ab396c10fae7841a0fd/ss_d1f378b21c18d93cd08a4ab396c10fae7841a0fd.600x338.jpg?t=1793725823",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d1f378b21c18d93cd08a4ab396c10fae7841a0fd/ss_d1f378b21c18d93cd08a4ab396c10fae7841a0fd.1920x1080.jpg?t=1793725823"
+        }
+      ],
+      "reviews": null,
+      "ko_summary": null,
+      "ko_reviews": []
     },
     "3681610": {
       "name": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라",
@@ -250,7 +1246,93 @@
         "final": 6980000,
         "discount_percent": 0,
         "final_formatted": "₩ 69,800"
-      }
+      },
+      "about": "「드래곤 퀘스트」 시리즈에 등장하는 다양한 몬스터를 동료로 삼고 육성 및 배합하여 몬스터간의 박진감 넘치는 배틀을 즐기는 RPG입니다. 본 작품에서는 비앙카와 플로라라는 이름의 두 소녀가 몬스터와 마음으로 소통하는 「몬스터 마스터」가 되어 새로운 모험을 떠납니다.",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "developers": [
+        "Square Enix",
+        "TOSE CO., LTD."
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글",
+        "멀티",
+        "PvP",
+        "온라인 PvP",
+        "협동",
+        "온라인 협동"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/d40ce61bc3c8fc1d07ba4fb989a7993243073bcd/ss_d40ce61bc3c8fc1d07ba4fb989a7993243073bcd.600x338.jpg?t=1796383469",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/d40ce61bc3c8fc1d07ba4fb989a7993243073bcd/ss_d40ce61bc3c8fc1d07ba4fb989a7993243073bcd.1920x1080.jpg?t=1796383469"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/15b63df2e46b967ac466b4d9956113c203a61d6c/ss_15b63df2e46b967ac466b4d9956113c203a61d6c.600x338.jpg?t=1796383469",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/15b63df2e46b967ac466b4d9956113c203a61d6c/ss_15b63df2e46b967ac466b4d9956113c203a61d6c.1920x1080.jpg?t=1796383469"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5875d5b4b14c039770cc5b748d2e3e64969ce275/ss_5875d5b4b14c039770cc5b748d2e3e64969ce275.600x338.jpg?t=1796383469",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5875d5b4b14c039770cc5b748d2e3e64969ce275/ss_5875d5b4b14c039770cc5b748d2e3e64969ce275.1920x1080.jpg?t=1796383469"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/ac55429444a04a7f76eaa9586f3d2d25e4e7ca41/ss_ac55429444a04a7f76eaa9586f3d2d25e4e7ca41.600x338.jpg?t=1796383469",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/ac55429444a04a7f76eaa9586f3d2d25e4e7ca41/ss_ac55429444a04a7f76eaa9586f3d2d25e4e7ca41.1920x1080.jpg?t=1796383469"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/efc150303c695248b6f5a120ce58c46cac5ed6d9/ss_efc150303c695248b6f5a120ce58c46cac5ed6d9.600x338.jpg?t=1796383469",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/efc150303c695248b6f5a120ce58c46cac5ed6d9/ss_efc150303c695248b6f5a120ce58c46cac5ed6d9.1920x1080.jpg?t=1796383469"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/66074f0864b8f7d667aea58f265395f83290dac9/ss_66074f0864b8f7d667aea58f265395f83290dac9.600x338.jpg?t=1796383469",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/66074f0864b8f7d667aea58f265395f83290dac9/ss_66074f0864b8f7d667aea58f265395f83290dac9.1920x1080.jpg?t=1796383469"
+        }
+      ],
+      "reviews": {
+        "score": 6,
+        "label": "대체로 긍정적",
+        "total": 431,
+        "positive": 312,
+        "pct": 72
+      },
+      "ko_summary": {
+        "score": 0,
+        "label": "사용자 평가 6개",
+        "total": 6,
+        "positive": 5,
+        "pct": 83
+      },
+      "ko_reviews": [
+        {
+          "up": true,
+          "text": "드퀘몬 시리즈 지금까지 나온거 싹 다 해본 사람으로서 평가를 해보면 이번 작이 역대 드퀘몬 중에 제일 고점이라 생각합니다 그래픽 편의성 컨텐츠 (몬스터 마릿수는 제외) 뭐 하나 기존 시리즈랑 비교해서 꿀릴게 없고 훌륭해요 풀프라이스 + DLC로 꽤나 높은 가격이 발목을 잡지만 충분히 구매 할만한 가치가 있다 생각합니다 드퀘몬 재밌게 하셧던 분들은 꼭 사십쇼",
+          "hours": 11,
+          "helpful": 6,
+          "date": "2026-12-03"
+        },
+        {
+          "up": true,
+          "text": "수집육성 노가다 RPG를 좋아하다보니 메타 점수가 어쨋든 간에 개인적으로 올해 최고 기대작이고 아주 아주 재미있게 하고 있음.",
+          "hours": 55,
+          "helpful": 2,
+          "date": "2026-12-02"
+        },
+        {
+          "up": true,
+          "text": "늘 먹던 맛이지만 시스템적으로 많이 발전했다",
+          "hours": 15,
+          "helpful": 2,
+          "date": "2026-12-03"
+        }
+      ]
     },
     "3717070": {
       "name": "WWE 2K26",
@@ -266,7 +1348,92 @@
         "final": 2633000,
         "discount_percent": 67,
         "final_formatted": "₩ 26,330"
-      }
+      },
+      "about": "The show never stops in WWE 2K26! Step into CM Punk’s 2K Showcase, dominate with 400+ Superstars and Legends, and unleash chaos with all-new match types.",
+      "genres": [
+        "시뮬레이션",
+        "스포츠"
+      ],
+      "developers": [
+        "Visual Concepts"
+      ],
+      "publishers": [
+        "2K"
+      ],
+      "korean": "none",
+      "modes": [
+        "싱글",
+        "멀티",
+        "PvP",
+        "온라인 PvP",
+        "협동",
+        "온라인 협동",
+        "분할 화면"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/9f01df4c6ab22dcec63781977b0643db390727a8/ss_9f01df4c6ab22dcec63781977b0643db390727a8.600x338.jpg?t=1793220236",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/9f01df4c6ab22dcec63781977b0643db390727a8/ss_9f01df4c6ab22dcec63781977b0643db390727a8.1920x1080.jpg?t=1793220236"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/15c760f9c84f759fc704598463b42ef9e194b834/ss_15c760f9c84f759fc704598463b42ef9e194b834.600x338.jpg?t=1793220236",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/15c760f9c84f759fc704598463b42ef9e194b834/ss_15c760f9c84f759fc704598463b42ef9e194b834.1920x1080.jpg?t=1793220236"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/371b0997e82d438be8faceeb3c1ee14f5808ff91/ss_371b0997e82d438be8faceeb3c1ee14f5808ff91.600x338.jpg?t=1793220236",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/371b0997e82d438be8faceeb3c1ee14f5808ff91/ss_371b0997e82d438be8faceeb3c1ee14f5808ff91.1920x1080.jpg?t=1793220236"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/01e0fedb1d9b67082a1c1dc36d35bc4823183d6c/ss_01e0fedb1d9b67082a1c1dc36d35bc4823183d6c.600x338.jpg?t=1793220236",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/01e0fedb1d9b67082a1c1dc36d35bc4823183d6c/ss_01e0fedb1d9b67082a1c1dc36d35bc4823183d6c.1920x1080.jpg?t=1793220236"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/317cedbd606c31cebf13b3730d3fd0691c5fee34/ss_317cedbd606c31cebf13b3730d3fd0691c5fee34.600x338.jpg?t=1793220236",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/317cedbd606c31cebf13b3730d3fd0691c5fee34/ss_317cedbd606c31cebf13b3730d3fd0691c5fee34.1920x1080.jpg?t=1793220236"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/a0fe562710699e118b3d38a639b5490236cfe38b/ss_a0fe562710699e118b3d38a639b5490236cfe38b.600x338.jpg?t=1793220236",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/a0fe562710699e118b3d38a639b5490236cfe38b/ss_a0fe562710699e118b3d38a639b5490236cfe38b.1920x1080.jpg?t=1793220236"
+        }
+      ],
+      "reviews": {
+        "score": 5,
+        "label": "복합적",
+        "total": 3989,
+        "positive": 2285,
+        "pct": 57
+      },
+      "ko_summary": {
+        "score": 5,
+        "label": "복합적",
+        "total": 65,
+        "positive": 34,
+        "pct": 52
+      },
+      "ko_reviews": [
+        {
+          "up": false,
+          "text": "이 게임 시리즈 최대 적폐 5대장 1.유통기한 2년짜리 게임에 프리미엄 패스 아이디어 낸 새끼 2.올해금 프리였던 로스터를 깎고 깎아서 프리미엄 패스에 해금식으로 내놓을 생각 한 새끼 3.스태미너 떨어지면 리버스 못하게 만든 새끼 4.기존 로스터들 포트레잇 하나 못구해서 오피셜 로스터인데도 CAW처럼 보이게 만든 새끼 5.아일랜드 만든새끼 너희들은 모두 구조조정 당하고 이 업계에 발 들이지…",
+          "hours": 269,
+          "helpful": 24,
+          "date": "2026-03-12"
+        },
+        {
+          "up": false,
+          "text": "그동안 한국어가 없어도 wwe의 팬이라서, 좋아하는 선수들을 조작하고 싶어서 매년 발전이 없어도 꾸역꾸역 돈주고 사온 시리즈인데, 개같은 링사이드 패스 도입으로 가장 비싼 에디션을 사도 Dlc를 해금하기위해 또 다시 내 시간을 투자해야하는 엿같은 상황이다. 심지어 패스 경험치도 존나 찔끔찔끔 줌. 본인이 진성 wwe 팬이 아니라면, 혹여 팬이어도 이 그지같은 게임에 몇십시간이고 투자 할 수…",
+          "hours": 14,
+          "helpful": 19,
+          "date": "2026-03-09"
+        },
+        {
+          "up": false,
+          "text": "이번작은 CM펑크의 연대기를 담은 작품. 이라기보단 짤막짤막하게 경기 담겨져있다 점점 더 게임이 레슬링 시뮬레이션에 가까워지듯 상황 연출이 늘어난 것은 장점 (경기 시작부터 해머링 난타전,악수 신청 후 기습 등) 하지만 단점이 더 늘어났다 dlc를 거금주고 샀는데 그걸 강제 게임을 시켜서 해금까지 시켜야하는 전에는 없던 시스템을 집어넣었다 그렇다고 새로운 캐릭을 주냐도 아니고 기존에 할 수…",
+          "hours": 48,
+          "helpful": 16,
+          "date": "2026-03-21"
+        }
+      ]
     },
     "3734220": {
       "name": "Guns of Eschaton",
@@ -276,7 +1443,57 @@
       "release_date": "2026년 12월 8일",
       "coming_soon": true,
       "is_free": false,
-      "price": null
+      "price": null,
+      "about": "소울라이크 FPS와 함께 전설적인 빅토르 안토노프가 그려낸 서부의 아포칼립스 세계에 빠져 보세요. 이곳은 먼지와 피, 그리고 오컬트적 공포로 가득한 땅입니다. 적을 연구하고, 총알을 관리하고, 화약에서 기도에 이르기까지 자신만의 스타일을 만들어 보세요. 총잡이여, 혼자서든 다른 이들과 협동해서든, 서부로 나아가 이 땅을 위해 목숨을 바치세요.",
+      "genres": [
+        "액션",
+        "RPG"
+      ],
+      "developers": [
+        "Eschatology Entertainment"
+      ],
+      "publishers": [
+        "4Divinity"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글",
+        "멀티",
+        "PvP",
+        "온라인 PvP",
+        "협동",
+        "온라인 협동"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.600x338.jpg?t=1796388680",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.1920x1080.jpg?t=1796388680"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.600x338.jpg?t=1796388680",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.1920x1080.jpg?t=1796388680"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.600x338.jpg?t=1796388680",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.1920x1080.jpg?t=1796388680"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.600x338.jpg?t=1796388680",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.1920x1080.jpg?t=1796388680"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.600x338.jpg?t=1796388680",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.1920x1080.jpg?t=1796388680"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.600x338.jpg?t=1796388680",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.1920x1080.jpg?t=1796388680"
+        }
+      ],
+      "reviews": null,
+      "ko_summary": null,
+      "ko_reviews": []
     },
     "4084710": {
       "name": "Rayman Legends Retold",
@@ -292,7 +1509,91 @@
         "final": 4550000,
         "discount_percent": 0,
         "final_formatted": "₩ 45,500"
-      }
+      },
+      "about": "새로운 비주얼과 재구성된 스토리로 사랑을 받은 플랫포머를 대담하게 재해석한 작품을 경험하세요. 혼자 또는 최대 4인 소파 협동으로 플레이하고, 신비로운 새 영역을 탐험하며, 새로운 뮤지컬 스테이지를 즐기는 등 다양한 콘텐츠를 경험하세요!",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "캐주얼"
+      ],
+      "developers": [
+        "Ubisoft"
+      ],
+      "publishers": [
+        "Ubisoft"
+      ],
+      "korean": "none",
+      "modes": [
+        "싱글",
+        "멀티",
+        "PvP",
+        "협동",
+        "분할 화면"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/264e5b92dfa00b6fdc2cbe3b78be7297867d75c9/ss_264e5b92dfa00b6fdc2cbe3b78be7297867d75c9.600x338.jpg?t=1796401127",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/264e5b92dfa00b6fdc2cbe3b78be7297867d75c9/ss_264e5b92dfa00b6fdc2cbe3b78be7297867d75c9.1920x1080.jpg?t=1796401127"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/fcf18f466173f9ebbe67c7b91e6f6e1cc74b6ca5/ss_fcf18f466173f9ebbe67c7b91e6f6e1cc74b6ca5.600x338.jpg?t=1796401127",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/fcf18f466173f9ebbe67c7b91e6f6e1cc74b6ca5/ss_fcf18f466173f9ebbe67c7b91e6f6e1cc74b6ca5.1920x1080.jpg?t=1796401127"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/af5e4bf6fd3a3dffdc5f088f8946b7c1d0f4bfa7/ss_af5e4bf6fd3a3dffdc5f088f8946b7c1d0f4bfa7.600x338.jpg?t=1796401127",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/af5e4bf6fd3a3dffdc5f088f8946b7c1d0f4bfa7/ss_af5e4bf6fd3a3dffdc5f088f8946b7c1d0f4bfa7.1920x1080.jpg?t=1796401127"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/59207dd46ebaa9a4f2f0781831e4508b30962526/ss_59207dd46ebaa9a4f2f0781831e4508b30962526.600x338.jpg?t=1796401127",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/59207dd46ebaa9a4f2f0781831e4508b30962526/ss_59207dd46ebaa9a4f2f0781831e4508b30962526.1920x1080.jpg?t=1796401127"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/51a3a1dbd65b9dc51fbdfa91fb34477bcf0d60e2/ss_51a3a1dbd65b9dc51fbdfa91fb34477bcf0d60e2.600x338.jpg?t=1796401127",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/51a3a1dbd65b9dc51fbdfa91fb34477bcf0d60e2/ss_51a3a1dbd65b9dc51fbdfa91fb34477bcf0d60e2.1920x1080.jpg?t=1796401127"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/a3fd7362c9cb740c06a9bb29b9c486a5e051be32/ss_a3fd7362c9cb740c06a9bb29b9c486a5e051be32.600x338.jpg?t=1796401127",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/a3fd7362c9cb740c06a9bb29b9c486a5e051be32/ss_a3fd7362c9cb740c06a9bb29b9c486a5e051be32.1920x1080.jpg?t=1796401127"
+        }
+      ],
+      "reviews": {
+        "score": 8,
+        "label": "매우 긍정적",
+        "total": 1292,
+        "positive": 1090,
+        "pct": 84
+      },
+      "ko_summary": {
+        "score": 0,
+        "label": "사용자 평가 5개",
+        "total": 5,
+        "positive": 4,
+        "pct": 80
+      },
+      "ko_reviews": [
+        {
+          "up": true,
+          "text": "AI 활용해서 한글패치 만들었습니다. 컷신은 이번에 새로 추가된 거라고 들었는데, 스토리 비중은 적지만, 분량이 적다고 할 수는 없어서 한글패치 받아서 하시는 걸 추천드립니다. 뮤지컬 스테이지가 제일 재밌네요. 캐릭터 움직임이 약간 무겁고 초반 스테이지들은 디자인이 평범헀는데 중반부터 정말 재밌어집니다. 중간 중간 퍼즐 던전들도 재밌었습니다. 모든 수집 요소를 모은다거나 일부 시련의 동굴은…",
+          "hours": 13,
+          "helpful": 7,
+          "date": "2026-12-05"
+        },
+        {
+          "up": true,
+          "text": "일단 예전에 레이맨 레전드도 해봤는데 역시 이게임은 갓겜이 맞는거 같습니다 특히 음악맵이 진짜 장난 아님 퀄리티가 미쳤음 하나 아쉬운거는 한글이 지원안해서 한글패치 시급합니다",
+          "hours": 7,
+          "helpful": 0,
+          "date": "2026-12-03"
+        },
+        {
+          "up": false,
+          "text": "그래픽이 2D냐 3D냐는 그냥 호불호의 영역이라 생각해서 평가하지 않으려 했는데, 3D로 바뀌면서 일부 구간의 가시성이 미묘하게 구려져서 불호 게임 시작할때 처음엔 컷신에서 먹통되고 옵션창에서 튕기고(정작 이후엔 잘 돌아가긴 함) 때가 어느 땐데 60프레임 고정에 엔비디아 리플렉스도 지원 안하고 추정컨데 개극혐인 프레임 보간 기능 켜야만 리플렉스가 작동하는걸로 보임 플랫포머가 은근히 반속과…",
+          "hours": 1,
+          "helpful": 1,
+          "date": "2026-12-03"
+        }
+      ]
     },
     "4200960": {
       "name": "Thief: The Dark Project Remastered",
@@ -308,7 +1609,74 @@
         "final": 3500000,
         "discount_percent": 0,
         "final_formatted": "₩ 35,000"
-      }
+      },
+      "about": "그림자에 몸을 맡기세요. Nightdive Studios에서 리마스터링한 클래식 게임에서 대도 Garrett이 되어 도시의 그늘을 다시 한번 지배하세요. 신뢰는 사치이고, 훔친 비밀마다 대가가 붙는 세상에서 눈에 띄지 않게 다니면서 남의 주머니를 털고, 재치를 발휘해 살아남는 겁니다.",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [
+        "Nightdive Studios",
+        "Looking Glass Studios"
+      ],
+      "publishers": [
+        "Atari",
+        "Eidos Interactive"
+      ],
+      "korean": "none",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": 86,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/fadb7495cbc2ab667cf14a7476bbc0d8dbbe47c5/ss_fadb7495cbc2ab667cf14a7476bbc0d8dbbe47c5.600x338.jpg?t=1796347648",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/fadb7495cbc2ab667cf14a7476bbc0d8dbbe47c5/ss_fadb7495cbc2ab667cf14a7476bbc0d8dbbe47c5.1920x1080.jpg?t=1796347648"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/1049de42eb337058134f1ab5447e72e48c0e7108/ss_1049de42eb337058134f1ab5447e72e48c0e7108.600x338.jpg?t=1796347648",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/1049de42eb337058134f1ab5447e72e48c0e7108/ss_1049de42eb337058134f1ab5447e72e48c0e7108.1920x1080.jpg?t=1796347648"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/8a4b23fbb0bb93bb9cc3164d2bf953edc390a9a9/ss_8a4b23fbb0bb93bb9cc3164d2bf953edc390a9a9.600x338.jpg?t=1796347648",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/8a4b23fbb0bb93bb9cc3164d2bf953edc390a9a9/ss_8a4b23fbb0bb93bb9cc3164d2bf953edc390a9a9.1920x1080.jpg?t=1796347648"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/fb913c6c396c139ee60c73033646a959a1cc43d2/ss_fb913c6c396c139ee60c73033646a959a1cc43d2.600x338.jpg?t=1796347648",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/fb913c6c396c139ee60c73033646a959a1cc43d2/ss_fb913c6c396c139ee60c73033646a959a1cc43d2.1920x1080.jpg?t=1796347648"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/3318318e39d565bcac2f32778e697e0a721dd661/ss_3318318e39d565bcac2f32778e697e0a721dd661.600x338.jpg?t=1796347648",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/3318318e39d565bcac2f32778e697e0a721dd661/ss_3318318e39d565bcac2f32778e697e0a721dd661.1920x1080.jpg?t=1796347648"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/2a0167130fbb95b65fb16ed0500b881a2da561cb/ss_2a0167130fbb95b65fb16ed0500b881a2da561cb.600x338.jpg?t=1796347648",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/2a0167130fbb95b65fb16ed0500b881a2da561cb/ss_2a0167130fbb95b65fb16ed0500b881a2da561cb.1920x1080.jpg?t=1796347648"
+        }
+      ],
+      "reviews": {
+        "score": 8,
+        "label": "매우 긍정적",
+        "total": 450,
+        "positive": 416,
+        "pct": 92
+      },
+      "ko_summary": {
+        "score": 0,
+        "label": "사용자 평가 1개",
+        "total": 1,
+        "positive": 1,
+        "pct": 100
+      },
+      "ko_reviews": [
+        {
+          "up": true,
+          "text": "후루룩 짭짭 후루룩 짭짭 너무 재밌어요 존나 고봉밥이에요 후루룩 짭짭 후루ㄹ루루루루루루룩 씨프 골드 (15개 미션)에 이어 4개의 외전격 미션까지 후루루구루구루구루국 한쿡인들의 입맛에 안 맞는지 사람들이 평가글을 잘 안올렸네요 존나 고보압ㅂ이에요 개꿀잼이에요 글룸우드때도 얘기했지만 그땐 치킨 사먹을 돈으로 그 겜 사라고 했죠? 근데 역시 원조엔 못비벼요, 그냥 글룸우드나 피자 사드실 돈으로…",
+          "hours": 6,
+          "helpful": 5,
+          "date": "2026-12-04"
+        }
+      ]
     },
     "4354570": {
       "name": "FINAL FANTASY VII REVELATION",
@@ -324,7 +1692,49 @@
         "final": 7980000,
         "discount_percent": 0,
         "final_formatted": "₩ 79,800"
-      }
+      },
+      "about": "별의 미래를 걸고 세피로스와의 최종 결전에...... 「FINAL FANTASY VII 리메이크 시리즈」 완결편. 비공정으로 하늘을 누비고 광활한 세계를 탐험하며, 동료들과 함께 한층 진화한 배틀에 도전하자. 미지의 여행은 이윽고 종착지에...... 모든 운명은 이곳으로 이어진다.",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "developers": [
+        "Square Enix"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.600x338.jpg?t=1796385643",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796385643"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/b45d7c95b3a0baa977ac85eb040cf060bae2158f/ss_b45d7c95b3a0baa977ac85eb040cf060bae2158f.600x338.jpg?t=1796385643",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/b45d7c95b3a0baa977ac85eb040cf060bae2158f/ss_b45d7c95b3a0baa977ac85eb040cf060bae2158f.1920x1080.jpg?t=1796385643"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e8b071864ef73eedcb686f1a7b42989e6ff50d72/ss_e8b071864ef73eedcb686f1a7b42989e6ff50d72.600x338.jpg?t=1796385643",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e8b071864ef73eedcb686f1a7b42989e6ff50d72/ss_e8b071864ef73eedcb686f1a7b42989e6ff50d72.1920x1080.jpg?t=1796385643"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/817f2d12a76bb86248bd5ae82dc3dade37707d09/ss_817f2d12a76bb86248bd5ae82dc3dade37707d09.600x338.jpg?t=1796385643",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/817f2d12a76bb86248bd5ae82dc3dade37707d09/ss_817f2d12a76bb86248bd5ae82dc3dade37707d09.1920x1080.jpg?t=1796385643"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/08ac266ff651e59f3af6021e46ce7391b60fdeae/ss_08ac266ff651e59f3af6021e46ce7391b60fdeae.600x338.jpg?t=1796385643",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/08ac266ff651e59f3af6021e46ce7391b60fdeae/ss_08ac266ff651e59f3af6021e46ce7391b60fdeae.1920x1080.jpg?t=1796385643"
+        }
+      ],
+      "reviews": null,
+      "ko_summary": null,
+      "ko_reviews": []
     },
     "4824610": {
       "name": "Resident Evil Veronica",
@@ -334,7 +1744,52 @@
       "release_date": "2027년",
       "coming_soon": true,
       "is_free": false,
-      "price": null
+      "price": null,
+      "about": "BIOHAZARD RE:Veronica는 2000년에 발매된 BIOHAZARD: Code Veronica의 리메이크 작품. 2027년, 광기와 음모, 사랑과 증오가 뒤섞인 서바이벌 호러의 새로운 악몽이 펼쳐진다.",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "publishers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "korean": "text",
+      "modes": [
+        "싱글"
+      ],
+      "metacritic": null,
+      "screenshots": [
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/5f574a15cb682397b7a03ff06a09969e65201c9d/ss_5f574a15cb682397b7a03ff06a09969e65201c9d.600x338.jpg?t=1780990195",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/5f574a15cb682397b7a03ff06a09969e65201c9d/ss_5f574a15cb682397b7a03ff06a09969e65201c9d.1920x1080.jpg?t=1780990195"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/a9caac1b58c088ee5ca7fcc41068fbe35d16e199/ss_a9caac1b58c088ee5ca7fcc41068fbe35d16e199.600x338.jpg?t=1780990195",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/a9caac1b58c088ee5ca7fcc41068fbe35d16e199/ss_a9caac1b58c088ee5ca7fcc41068fbe35d16e199.1920x1080.jpg?t=1780990195"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/1bbd0659e0318713e518a80db33dc7190d192947/ss_1bbd0659e0318713e518a80db33dc7190d192947.600x338.jpg?t=1780990195",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/1bbd0659e0318713e518a80db33dc7190d192947/ss_1bbd0659e0318713e518a80db33dc7190d192947.1920x1080.jpg?t=1780990195"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/3ab23ddf1330d9ffb2697a0fae666ad8684e889c/ss_3ab23ddf1330d9ffb2697a0fae666ad8684e889c.600x338.jpg?t=1780990195",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/3ab23ddf1330d9ffb2697a0fae666ad8684e889c/ss_3ab23ddf1330d9ffb2697a0fae666ad8684e889c.1920x1080.jpg?t=1780990195"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/480b4ad8a1aebc2dfbe656711344cc08d45226bd/ss_480b4ad8a1aebc2dfbe656711344cc08d45226bd.600x338.jpg?t=1780990195",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/480b4ad8a1aebc2dfbe656711344cc08d45226bd/ss_480b4ad8a1aebc2dfbe656711344cc08d45226bd.1920x1080.jpg?t=1780990195"
+        },
+        {
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/223fa1c550ecb0037d8b3b562603c9e2e0168484/ss_223fa1c550ecb0037d8b3b562603c9e2e0168484.600x338.jpg?t=1780990195",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/223fa1c550ecb0037d8b3b562603c9e2e0168484/ss_223fa1c550ecb0037d8b3b562603c9e2e0168484.1920x1080.jpg?t=1780990195"
+        }
+      ],
+      "reviews": null,
+      "ko_summary": null,
+      "ko_reviews": []
     }
   }
 }
