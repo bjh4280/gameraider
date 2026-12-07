@@ -1,4 +1,340 @@
 {
-  "updated": null,
-  "apps": {}
+  "updated": "2026-12-07T06:25:22.985Z",
+  "cc": "kr",
+  "apps": {
+    "335670": {
+      "name": "LISA: The Painful",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/header.jpg?t=1756162720",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335670/capsule_231x87.jpg?t=1756162720",
+      "url": "https://store.steampowered.com/app/335670/",
+      "release_date": "2014년 12월 15일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 2855000,
+        "final": 2855000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 28,550"
+      }
+    },
+    "1018010": {
+      "name": "Castlevania Anniversary Collection",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/header.jpg?t=1734546103",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018010/capsule_231x87.jpg?t=1734546103",
+      "url": "https://store.steampowered.com/app/1018010/",
+      "release_date": "2019년 5월 16일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 2260000,
+        "final": 904000,
+        "discount_percent": 60,
+        "final_formatted": "₩ 9,040"
+      }
+    },
+    "1643320": {
+      "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9c8da5440ab033af46b9c7fecfd37166479d2ea6/header.jpg?t=1793009305",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/290a107e6d65baf58523dfce8bc1d8310a2ee938/capsule_231x87.jpg?t=1793009305",
+      "url": "https://store.steampowered.com/app/1643320/",
+      "release_date": "2024년 11월 20일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 6490000,
+        "final": 3894000,
+        "discount_percent": 40,
+        "final_formatted": "₩ 38,940"
+      }
+    },
+    "1927720": {
+      "name": "Monument Valley",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/45a4e828b5d2e3bd4068c68bae0a41c745a5e2dc/header.jpg?t=1762967584",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1927720/capsule_231x87.jpg?t=1762967584",
+      "url": "https://store.steampowered.com/app/1927720/",
+      "release_date": "2022년 7월 12일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 860000,
+        "final": 860000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 8,600"
+      }
+    },
+    "2144740": {
+      "name": "고스트러너 2 (Ghostrunner 2)",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/header_koreana.jpg?t=1793370527",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/capsule_231x87_koreana.jpg?t=1793370527",
+      "url": "https://store.steampowered.com/app/2144740/",
+      "release_date": "2023년 10월 26일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 4200000,
+        "final": 4200000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 42,000"
+      }
+    },
+    "2272360": {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796418993",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/58655009cee15d3af27c68a064a7a351853fea0b/capsule_231x87.jpg?t=1796418993",
+      "url": "https://store.steampowered.com/app/2272360/",
+      "release_date": "2026년 12월 3일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 6770000,
+        "final": 6770000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 67,700"
+      }
+    },
+    "2590240": {
+      "name": "메트로 2039",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/fe5d5b631195386d753121ae218ae4f00e115ea8/header_koreana.jpg?t=1792741532",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/67c65a15e02989e564dd36bdae4045ce36d306fa/capsule_231x87_koreana.jpg?t=1792741532",
+      "url": "https://store.steampowered.com/app/2590240/",
+      "release_date": "2027년 2월 4일",
+      "coming_soon": true,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 7900000,
+        "final": 7900000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 79,000"
+      }
+    },
+    "2769570": {
+      "name": "Fable",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/d2ffd7e15a91f3e5485601d3d876988ba3a859d7/header.jpg?t=1796070095",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/24f6ec304555c95bf5c1ee328ffa9caaea50a4f6/capsule_231x87.jpg?t=1796070095",
+      "url": "https://store.steampowered.com/app/2769570/",
+      "release_date": "2027년 2월 23일",
+      "coming_soon": true,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 7980000,
+        "final": 7980000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 79,800"
+      }
+    },
+    "2885870": {
+      "name": "Strange Antiquities",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/7ae4a67e90472e7324a7c32ad2ac1dad14bea103/header.jpg?t=1794848784",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/d21f711aacd73cf8aa99c7ec3c92f114afad8609/capsule_231x87.jpg?t=1794848784",
+      "url": "https://store.steampowered.com/app/2885870/",
+      "release_date": "2025년 9월 17일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 1950000,
+        "final": 1950000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 19,500"
+      }
+    },
+    "2916700": {
+      "name": "진격의거인３",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/329f4ee9ad4043d585ff4e390414b1b39fb1b7bb/header_koreana.jpg?t=1796086815",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/b30d7c1787c930c3eb673c7f70cb267d70039f36/capsule_231x87_koreana.jpg?t=1796086815",
+      "url": "https://store.steampowered.com/app/2916700/",
+      "release_date": "2026년 12월 9일",
+      "coming_soon": true,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 7980000,
+        "final": 7980000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 79,800"
+      }
+    },
+    "2963950": {
+      "name": "페르소나4 리바이벌",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg?t=1796608394",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/71faf50253545fb4aa12acb9a8006f900786b275/capsule_231x87.jpg?t=1796608394",
+      "url": "https://store.steampowered.com/app/2963950/",
+      "release_date": "2027년 2월 17일",
+      "coming_soon": true,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 7980000,
+        "final": 7980000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 79,800"
+      }
+    },
+    "3216600": {
+      "name": "KINGDOM HEARTS IV",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1788158325",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/f06abbdc80154020d646ac348fa2cce09059acc9/capsule_231x87.jpg?t=1788158325",
+      "url": "https://store.steampowered.com/app/3216600/",
+      "release_date": "2027년",
+      "coming_soon": true,
+      "is_free": false,
+      "price": null
+    },
+    "3240220": {
+      "name": "Grand Theft Auto V 인핸스드",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/a318bd9affe8eee32984b18794b273c256e9b2d6/capsule_231x87.jpg?t=1781187782",
+      "url": "https://store.steampowered.com/app/3240220/",
+      "release_date": "2025년 3월 4일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 5500000,
+        "final": 2420000,
+        "discount_percent": 56,
+        "final_formatted": "₩ 24,200"
+      }
+    },
+    "3384600": {
+      "name": "레이튼 교수와 증기의 신세계",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/8f69a6db79db0453dbd51dbca202edbac7a1279b/header_koreana.jpg?t=1796208543",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4c7276ebf540cc301db4ba150207e73abb591ecd/capsule_231x87_koreana.jpg?t=1796208543",
+      "url": "https://store.steampowered.com/app/3384600/",
+      "release_date": "2026년 12월 9일",
+      "coming_soon": true,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 8339000,
+        "final": 8339000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 83,390"
+      }
+    },
+    "3558670": {
+      "name": "툼 레이더: 레거시 오브 아틀란티스",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/66f4ab6153ef0cbdf791f84a2df3f01bf33dc282/header_koreana.jpg?t=1793725823",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/067796a9f8801889842ec81a35b823664a52ee40/capsule_231x87_koreana.jpg?t=1793725823",
+      "url": "https://store.steampowered.com/app/3558670/",
+      "release_date": "2027년 2월 12일",
+      "coming_soon": true,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 6980000,
+        "final": 6980000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 69,800"
+      }
+    },
+    "3681610": {
+      "name": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5efa9e62d38c12d3fbb0e3c52c6c89622d537bfc/header_koreana.jpg?t=1796383469",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/d4e0b7110c331964b1fd053aea15e9aef9ace65c/capsule_231x87_koreana.jpg?t=1796383469",
+      "url": "https://store.steampowered.com/app/3681610/",
+      "release_date": "2026년 12월 3일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 6980000,
+        "final": 6980000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 69,800"
+      }
+    },
+    "3717070": {
+      "name": "WWE 2K26",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/6e590c37107f7306ab9e42cc07d2aa92327625d1/header.jpg?t=1793220236",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/4cecfcf443b45ab80000959ef724d82ced333157/capsule_231x87.jpg?t=1793220236",
+      "url": "https://store.steampowered.com/app/3717070/",
+      "release_date": "2026년 3월 12일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 7980000,
+        "final": 2633000,
+        "discount_percent": 67,
+        "final_formatted": "₩ 26,330"
+      }
+    },
+    "3734220": {
+      "name": "Guns of Eschaton",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796388680",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/26d28f1c81b073f9ffc2e49779127b6438e07cd2/capsule_231x87.jpg?t=1796388680",
+      "url": "https://store.steampowered.com/app/3734220/",
+      "release_date": "2026년 12월 8일",
+      "coming_soon": true,
+      "is_free": false,
+      "price": null
+    },
+    "4084710": {
+      "name": "Rayman Legends Retold",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg?t=1796401127",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/d032925d422fcbd903a1ee7b6d2738d747c85c2f/capsule_231x87.jpg?t=1796401127",
+      "url": "https://store.steampowered.com/app/4084710/",
+      "release_date": "2026년 12월 3일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 4550000,
+        "final": 4550000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 45,500"
+      }
+    },
+    "4200960": {
+      "name": "Thief: The Dark Project Remastered",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1796347648",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/0ddd4c2678f015941a27165e56d46329add30d2c/capsule_231x87.jpg?t=1796347648",
+      "url": "https://store.steampowered.com/app/4200960/",
+      "release_date": "2026년 12월 3일",
+      "coming_soon": false,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 3500000,
+        "final": 3500000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 35,000"
+      }
+    },
+    "4354570": {
+      "name": "FINAL FANTASY VII REVELATION",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796385643",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/b881adcc158358729951620a75c804d213f41141/capsule_231x87.jpg?t=1796385643",
+      "url": "https://store.steampowered.com/app/4354570/",
+      "release_date": "2027년 4월 8일",
+      "coming_soon": true,
+      "is_free": false,
+      "price": {
+        "currency": "KRW",
+        "initial": 7980000,
+        "final": 7980000,
+        "discount_percent": 0,
+        "final_formatted": "₩ 79,800"
+      }
+    },
+    "4824610": {
+      "name": "Resident Evil Veronica",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/3afdad4f67d17d215a957c895ef391d64480d1dc/header_koreana.jpg?t=1780990195",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/a50bf725fe81ce793bc32f3dca30ae3f79d1dcad/capsule_231x87_koreana.jpg?t=1780990195",
+      "url": "https://store.steampowered.com/app/4824610/",
+      "release_date": "2027년",
+      "coming_soon": true,
+      "is_free": false,
+      "price": null
+    }
+  }
 }
