@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>게임레이더 세일·기대작</title>
+<meta name="description" content="스팀·에픽·PS 스토어 연말 세일 일정, 지금 할인 중인 게임, 이달 신작과 2027 기대작을 한눈에.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-occasion: a loud game-shop sale flyer, but the info stays clean
+   IDEA the printed weekend sale flyer of a game shop: price stickers, store calendar, release board
+   PICTURE the sale calendar up top; every game carries its official Steam capsule (or a drawn panel)
+   COLOUR white ground, ink, signal red #ff3b30 fields, cobalt #2747ff support, lemon #ffe14a stickers
+   TYPE Black Han Sans display + Noto Sans KR text
+   LAYOUT title band with countdown, calendar full width beneath; phone: stacked title, calendar, lists */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14110f);--ink:light-dark(#141414,#f4f1ec);--mute:light-dark(#5d5a56,#b3aca3);--line:light-dark(#e6e2dc,#2e2925);--card:light-dark(#ffffff,#1d1916);--red:#ff3b30;--redd:light-dark(#d62a20,#ff5a4f);--blue:light-dark(#2747ff,#7d8cff);--lemon:#ffe14a;--soft:light-dark(#f6f3ee,#1b1714)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,44px)}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.art{display:block;width:100%;height:100%}
+.pic{position:relative;overflow:hidden;background:#222}
+.pic img{display:block;width:100%;height:100%;object-fit:cover}
+.credit{position:absolute;left:8px;top:8px;font-size:11px;line-height:1;padding:4px 6px;border-radius:4px;background:rgba(0,0,0,.6);color:#fff;pointer-events:none}
+.loading{padding:40px 0;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--red);color:#fff}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:10px max(5vw,16px)}
+.logo{font-family:"Black Han Sans",sans-serif;font-size:24px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo svg{width:28px;height:28px}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto}
+.nav nav a{text-decoration:none;font-weight:700;font-size:15px;padding:8px 0}
+.nav nav a:hover{text-decoration:underline;text-underline-offset:4px}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="3"/><circle cx="16" cy="16" r="7" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M16 16 L27 7" stroke="#ffe14a" stroke-width="3.5" stroke-linecap="round"/><circle cx="16" cy="16" r="2.6" fill="#ffe14a"/></svg>게임레이더</a>
+  <nav aria-label="섹션"><a href="#calendar">세일 달력</a><a href="#deals">할인 중</a><a href="#december">이달 신작</a><a href="#upcoming">기대작</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--red);color:#fff;padding-top:clamp(22px,3vw,40px);padding-bottom:clamp(22px,3vw,36px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 40px;align-items:end}
+.hero h1{font-size:clamp(36px,5.4vw,60px)}
+.hero p{margin:12px 0 0;font-size:17px;max-width:36em;color:#fff}
+.cd{background:var(--lemon);color:#141414;border-radius:14px;padding:16px 20px;transform:rotate(-1.5deg);box-shadow:6px 6px 0 #141414}
+.cd b{display:block;font-size:15px}
+.cd .num{font-family:"Black Han Sans",sans-serif;font-size:clamp(34px,4.6vw,48px);line-height:1.1;font-variant-numeric:tabular-nums}
+.cd small{font-size:14px;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.cd{transform:none;justify-self:start}}
+</style>
+<section class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>이번 겨울, 어디서 얼마나 싸게 살까</h1>
+    <p>스팀·에픽·PS 스토어 연말 세일 일정과 지금 할인 중인 게임, 12월 신작, 기대작을 한 페이지에 모았습니다. 게임을 누르면 추천 이유가 열려요.</p>
+  </div>
+  <div class="cd" aria-live="polite">
+    <b id="cdLabel">스팀 겨울 세일 시작까지</b>
+    <div class="num" id="cdNum">--</div>
+    <small id="cdSub">한국 시간 12월 18일(금) 오전 3시 시작</small>
+  </div>
+</div></section>
+
+<style>
+.cal{background:var(--red);padding-top:0}
+.calbox{background:var(--card);color:var(--ink);border-radius:18px;padding:clamp(16px,2.4vw,28px)}
+.calhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;margin-bottom:14px}
+.calhead h2{font-size:clamp(24px,3vw,32px)}
+.calhead span{color:var(--mute);font-size:14px}
+.tl{position:relative;display:grid;grid-template-columns:9.5em minmax(0,1fr);row-gap:10px}
+.months{grid-column:2;position:relative;height:22px;font-size:13px;color:var(--mute);border-bottom:1px solid var(--line)}
+.months span{position:absolute;top:0;transform:translateX(-2px);white-space:nowrap}
+.lab{align-self:center;font-weight:700;font-size:15px;line-height:1.25}
+.lab small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.track{position:relative;height:46px;background:var(--soft);border-radius:8px}
+.bar{position:absolute;top:6px;bottom:6px;border-radius:6px;display:flex;align-items:center;padding:0 10px;color:#fff;font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden}
+.bar.st{background:#1b2838}.bar.ep{background:var(--blue)}.bar.ps{background:#0070d1}.bar.fr{background:var(--lemon);color:#141414}
+.today{position:absolute;top:22px;bottom:0;width:2px;background:var(--red);pointer-events:none}
+.today b{position:absolute;top:-22px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-size:12px;padding:1px 7px;border-radius:99px;white-space:nowrap}
+.calnote{margin:14px 0 0;font-size:14px;color:var(--mute)}
+@media(max-width:600px){.tl{grid-template-columns:minmax(0,1fr)}.months{grid-column:1}.lab{margin-top:6px}.today{display:none}}
+</style>
+<section class="band cal" id="calendar"><div class="wrap"><div class="calbox">
+  <div class="calhead"><h2>연말 세일 달력</h2><span>2026년 12월 1일 – 2027년 1월 10일 · 한국 시간 기준</span></div>
+  <div class="tl" id="tl"><p class="loading">불러오는 중…</p></div>
+  <p class="calnote">스팀 겨울 세일은 연중 가장 긴 18일 일정이고, 에픽은 스팀보다 일주일 먼저 시작해 사흘 늦게 끝납니다. 출시 30일 이내 신작은 스팀 세일 첫날부터 할인되지 않을 수 있어요.</p>
+</div></div></section>
+
+<style>
+.deals .top,.up .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 24px;margin-bottom:22px}
+.deals .top p,.up .top p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-weight:700;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px 16px}
+.tag{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:14px;display:flex;flex-direction:column;transition:transform .15s}
+.tag:hover{transform:translateY(-3px)}
+.tag .pic{aspect-ratio:460/215;border-radius:12px 12px 0 0;border-bottom:2px solid var(--ink)}
+.tag .body{padding:14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tag .store{font-size:13px;font-weight:700;color:var(--mute)}
+.tag h3{font-family:"Noto Sans KR",sans-serif;font-weight:900;font-size:18px;line-height:1.25}
+.stk{position:absolute;top:-12px;right:12px;z-index:2;width:62px;height:62px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:"Black Han Sans",sans-serif;font-size:20px;transform:rotate(8deg);box-shadow:3px 3px 0 #141414;pointer-events:none}
+.stk.free{background:var(--lemon);color:#141414;font-size:17px}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:auto}
+.price s{color:var(--mute);font-size:15px}
+.price b{font-family:"Black Han Sans",sans-serif;font-size:28px;font-weight:400;color:var(--redd)}
+.krw{font-size:13px;color:var(--mute)}
+.ends{font-size:13px;color:var(--mute);border-top:1px dashed var(--line);padding-top:8px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ends.soon .t{color:var(--redd);font-weight:700}
+.why{font-weight:700;color:var(--blue);white-space:nowrap}
+.hit{position:absolute;inset:0;z-index:1;background:transparent;border:0;border-radius:14px}
+.sample{font-size:13px;color:var(--mute);margin:16px 0 0}
+</style>
+<section class="band deals" id="deals"><div class="wrap">
+  <div class="top">
+    <div><h2>지금 담을 만한 할인</h2><p>스토어별 확정·예정 할인. 큰 가격은 미국 스토어 기준(USD)이고, Steam 판매작은 Steam 한국 현재가를 함께 보여 줘요.</p></div>
+    <div class="chips" role="group" aria-label="스토어 필터" id="dealChips"></div>
+  </div>
+  <div class="grid" id="dealGrid"><p class="loading">불러오는 중…</p></div>
+  <p class="sample">게임 이미지는 Steam 공식 스토어에서 실시간으로 불러오며, 저작권은 각 개발·배급사에 있습니다. Steam에 없는 콘솔 독점작은 새로 그린 일러스트로 표시합니다.</p>
+</div></section>
+
+<style>
+.dec{background:var(--soft)}
+.dec .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 48px;align-items:start}
+.dec .intro p{color:var(--mute);margin:10px 0 0}
+.spot{margin-top:20px;background:#141414;color:#fff;border-radius:16px;overflow:hidden;position:relative}
+.spot .pic{aspect-ratio:16/9}
+.spot .tx{padding:16px 20px 20px}
+.spot b{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:26px;display:block;line-height:1.15}
+.spot p{color:#d8d3cc;margin:8px 0 0;font-size:15px}
+.spot .why{color:var(--lemon)}
+.rel{list-style:none;margin:0;padding:0}
+.rel li{position:relative;display:grid;grid-template-columns:4.6em 112px minmax(0,1fr) auto;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.rel li:hover h3{text-decoration:underline;text-underline-offset:3px}
+.rel .d{font-family:"Black Han Sans",sans-serif;font-size:26px;line-height:1;white-space:nowrap}
+.rel .d small{font-family:"Noto Sans KR",sans-serif;font-size:13px;display:block;color:var(--mute);margin-top:4px}
+.rel .th{width:112px;aspect-ratio:460/215;border-radius:8px}
+.rel .th .credit{display:none}
+.rel h3{font-family:"Noto Sans KR",sans-serif;font-weight:700;font-size:17px;line-height:1.3}
+.rel p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+.st8{font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;white-space:nowrap;border:1.5px solid currentColor}
+.st8.out{color:var(--mute)}.st8.new{color:var(--redd)}
+.rel .hit{border-radius:8px}
+@media(max-width:760px){.dec .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.rel li{grid-template-columns:92px minmax(0,1fr)}.rel .d{grid-column:1/-1;font-size:20px}.rel .d small{display:inline;margin-left:6px}.rel .th{width:92px}.rel .st8{grid-column:2;justify-self:start}}
+</style>
+<section class="band dec" id="december"><div class="wrap cols">
+  <div class="intro">
+    <h2>12월 신작 & 최근 화제작</h2>
+    <p>GTA 6 출시 직후라 대형 퍼블리셔들은 12월을 비워 두는 분위기예요. 대신 전략·퍼즐·리메이크가 알차게 나옵니다.</p>
+    <div class="spot" id="spot"></div>
+  </div>
+  <ul class="rel" id="relList"></ul>
+</div></section>
+
+<style>
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.gm{border-radius:16px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .15s}
+.gm:hover{transform:translateY(-3px)}
+.gm.hot{background:var(--blue);color:#fff;border-color:transparent}
+.gm .pic{aspect-ratio:460/215}
+.gm .dday{position:absolute;left:12px;bottom:10px;font-family:"Black Han Sans",sans-serif;font-size:28px;line-height:1;color:#fff;background:rgba(0,0,0,.6);padding:6px 10px;border-radius:8px;white-space:nowrap;z-index:1}
+.gm .body{padding:14px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.gm .date{font-size:14px;font-weight:700;white-space:nowrap}
+.gm h3{font-family:"Noto Sans KR",sans-serif;font-weight:900;font-size:19px;line-height:1.25}
+.gm p{margin:0;font-size:15px}
+.gm .plat{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px;padding-right:52px}
+.gm .plat span{font-size:12.5px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--soft);color:var(--ink)}
+.gm.hot .plat span{background:rgba(255,255,255,.18);color:#fff}
+.gm .dev{font-size:13px;opacity:.75}
+.gm.hot .why{color:var(--lemon)}
+.gm .hit{border-radius:16px}
+.wish{position:absolute;right:12px;bottom:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:2px solid currentColor;background:var(--card);color:var(--ink);display:grid;place-items:center}
+.gm.hot .wish{background:var(--blue);color:#fff}
+.wish svg{width:20px;height:20px}
+.wish[aria-pressed=true]{background:var(--lemon)!important;color:#141414!important;border-color:var(--lemon)}
+.wcount{font-size:14px;color:var(--mute);margin:16px 0 0}
+</style>
+<section class="band up" id="upcoming"><div class="wrap">
+  <div class="top">
+    <div><h2>기대작 카운트다운</h2><p>2월 4일부터 23일 사이에만 대작 다섯 편이 몰려 있어요. 별을 눌러 찜해 두세요.</p></div>
+    <div class="chips" role="group" aria-label="플랫폼 필터" id="upChips"></div>
+  </div>
+  <div class="board" id="board"></div>
+  <p class="wcount" id="wcount"></p>
+</div></section>
+
+<style>
+.foot{background:#141414;color:#e9e4dd}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 48px}
+.foot h2{color:#fff;font-size:28px}
+.foot p{margin:10px 0 0;font-size:15px;color:#bdb6ad}
+.foot ul{margin:0;padding:0;list-style:none;columns:2;column-gap:28px;font-size:14px}
+.foot li{break-inside:avoid;padding:4px 0}
+.foot a{color:#fff;text-underline-offset:3px}
+@media(max-width:700px){.foot .wrap{grid-template-columns:minmax(0,1fr)}.foot ul{columns:1}}
+</style>
+<footer class="band foot"><div class="wrap">
+  <div><h2>게임레이더</h2><p id="footNote">세일 가격과 출시일은 바뀔 수 있으니 구매 전 스토어에서 한 번 더 확인하세요. 게임 이미지·이름은 각 권리자의 것이며, Steam 공식 스토어에서 정보 제공 목적으로만 불러옵니다. 이 사이트는 Valve와 무관합니다.</p></div>
+  <ul>
+    <li><a href="https://partner.steamgames.com/doc/marketing/upcoming_events">Steamworks 세일 일정</a></li>
+    <li><a href="https://www.digitalcitizen.life/epic-games-store-holiday-mystery-game-december-10-2026-holiday-sale/">에픽 홀리데이 세일 (Digital Citizen)</a></li>
+    <li><a href="https://games.gg/news/playstation-store-games-for-less-sale/">PS 스토어 Games for Less (GAMES.GG)</a></li>
+    <li><a href="https://www.g2a.com/news/features/gaming-entries/the-biggest-games-to-watch-in-2027/">2027 기대작 (G2A News)</a></li>
+    <li><a href="https://www.keengamer.com/articles/features/monthly-highlights/top-8-best-games-releasing-in-december-2026/">12월 신작 (KeenGamer)</a></li>
+    <li><a href="https://maketecheasier.com/gta-6-release-date-price-preload/">GTA 6 출시 정보</a></li>
+    <li><a href="https://store.steampowered.com/">Steam 스토어</a></li>
+  </ul>
+</div></footer>
+
+<style>
+dialog.md{border:0;padding:0;border-radius:20px;width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.35);overflow:auto}
+dialog.md::backdrop{background:rgba(20,17,15,.62)}
+.md .pic{aspect-ratio:460/215}
+.md .x{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:22px;line-height:1}
+.md .in{padding:clamp(18px,3vw,28px)}
+.md .meta{font-size:14px;color:var(--mute);font-weight:700}
+.md h3{font-size:clamp(26px,4vw,36px);margin:6px 0 14px}
+.md .lbl{font-weight:900;font-size:15px;margin:18px 0 6px}
+.md .reason{margin:0;font-size:16.5px}
+.md ul.pts{margin:8px 0 0;padding-left:1.2em}
+.md ul.pts li{margin:3px 0}
+.md .fit{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:14px;font-size:15px}
+.md .steam{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:15px}
+.md .steam a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;background:#1b2838;color:#fff;font-weight:700;text-decoration:none}
+</style>
+<dialog class="md" id="md" aria-labelledby="mdTitle">
+  <div class="pic" id="mdPic"></div>
+  <button class="x" id="mdX" aria-label="닫기">×</button>
+  <div class="in">
+    <div class="meta" id="mdMeta"></div>
+    <h3 id="mdTitle"></h3>
+    <div class="lbl">추천 이유</div>
+    <p class="reason" id="mdReason"></p>
+    <ul class="pts" id="mdPts"></ul>
+    <div class="fit" id="mdFit"></div>
+    <div class="steam" id="mdSteam"></div>
+  </div>
+</dialog>
+
+<script>
+{
+const KST=9*3600e3;
+const T=s=>Date.parse(s);
+const fmtK=t=>{const d=new Date(t+KST);return `${d.getUTCMonth()+1}월 ${d.getUTCDate()}일`};
+const WD='일월화수목금토';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- 일러스트 생성기 (원본 그림) ---------- */
+let uid=0;
+const rng=seed=>{let s=0;for(const c of seed)s=(s*31+c.charCodeAt(0))%2147483647;s=s||7;return()=>(s=s*16807%2147483647)/2147483647};
+const M={
+ skyline:(r,f)=>{let o='';for(let x=-10;x<400;){const w=18+r()*34,h=40+r()*120;o+=`<rect x="${x}" y="${225-h}" width="${w}" height="${h}" fill="${f}"/>`;for(let j=0;j<4;j++)o+=`<rect x="${x+4+r()*(w-10)}" y="${225-h+8+r()*(h-20)}" width="4" height="5" fill="#ffe9a8" opacity=".8"/>`;x+=w+2}return o},
+ tunnel:(r,f)=>{let o='';for(let i=0;i<6;i++){const s=1-i*.15;o+=`<path d="M${200-150*s} 225 V${200-120*s} A${150*s} ${130*s} 0 0 1 ${200+150*s} ${200-120*s} V225" fill="none" stroke="${f}" stroke-width="${14*s}" opacity="${1-i*.13}"/>`}return o+`<circle cx="200" cy="150" r="10" fill="#ffd27a"/><path d="M60 225 L190 160 L210 160 L340 225Z" fill="${f}" opacity=".6"/>`},
+ pyramid:(r,f)=>`<path d="M120 225 L230 70 L340 225Z" fill="${f}"/><path d="M230 70 L340 225 L270 225Z" fill="#000" opacity=".22"/><path d="M20 225 L80 150 L140 225Z" fill="${f}" opacity=".7"/><rect x="0" y="210" width="400" height="15" fill="${f}"/>`,
+ mountain:(r,f)=>`<path d="M-10 225 L90 90 L160 160 L240 60 L330 150 L410 100 L410 225Z" fill="${f}"/><path d="M240 60 L265 95 L250 92 L240 105 L228 92 L215 95Z" fill="#fff" opacity=".85"/><path d="M90 90 L108 115 L90 110 L74 115Z" fill="#fff" opacity=".8"/><path d="M200 225 L215 140 L225 140 L240 225Z" fill="#000" opacity=".3"/>`,
+ screen:(r,f)=>`<rect x="110" y="55" width="180" height="130" rx="14" fill="${f}"/><rect x="124" y="68" width="152" height="104" rx="6" fill="#ffe14a"/><path d="M124 120 Q200 80 276 120 V172 H124Z" fill="#000" opacity=".18"/><rect x="180" y="185" width="40" height="22" fill="${f}"/><rect x="0" y="207" width="400" height="18" fill="${f}" opacity=".7"/>`,
+ castle:(r,f)=>`<path d="M-10 225 Q100 170 200 195 T410 180 V225Z" fill="${f}" opacity=".6"/><rect x="150" y="100" width="100" height="110" fill="${f}"/><rect x="130" y="70" width="34" height="140" fill="${f}"/><rect x="236" y="70" width="34" height="140" fill="${f}"/><path d="M127 72 L147 40 L167 72Z M233 72 L253 40 L273 72Z" fill="${f}"/><path d="M186 210 V170 A14 14 0 0 1 214 170 V210Z" fill="#000" opacity=".35"/>`,
+ meteor:(r,f)=>`<circle cx="270" cy="70" r="40" fill="#ff7a3d"/><path d="M300 45 L400 -20 L410 20 L310 80Z" fill="#ffb36b" opacity=".6"/>`+M.skyline(r,f),
+ moon:(r,f)=>{let o=`<circle cx="290" cy="70" r="38" fill="#f3efe2"/>`;for(let i=0;i<14;i++){const x=i*30-10+r()*10,h=70+r()*70;o+=`<path d="M${x} 225 L${x+14} ${225-h} L${x+28} 225Z" fill="${f}"/>`}return o},
+ planet:(r,f)=>{let o='';for(let i=0;i<40;i++)o+=`<circle cx="${r()*400}" cy="${r()*225}" r="${r()*1.6+.3}" fill="#fff" opacity="${.4+r()*.6}"/>`;return o+`<circle cx="230" cy="125" r="62" fill="${f}"/><path d="M230 63 A62 62 0 0 1 230 187 A40 62 0 0 0 230 63Z" fill="#000" opacity=".25"/><ellipse cx="230" cy="125" rx="110" ry="20" fill="none" stroke="#ffe14a" stroke-width="5" transform="rotate(-14 230 125)"/>`},
+ mansion:(r,f)=>`<circle cx="80" cy="60" r="26" fill="#f3efe2"/><path d="M90 225 V120 L200 60 L310 120 V225Z" fill="${f}"/>`+[0,1,2,3].map(i=>`<rect x="${118+i*44}" y="135" width="20" height="30" fill="${i==2?'#ffd27a':'#000'}" opacity="${i==2?1:.35}"/>`).join('')+`<rect x="0" y="210" width="400" height="15" fill="${f}"/>`,
+ road:(r,f)=>`<path d="M-10 225 L170 110 L230 110 L410 225Z" fill="${f}"/>`+[0,1,2,3].map(i=>`<path d="M${197-i*4} ${120+i*28} h${6+i*8} l${2+i*2} ${16+i*4} h-${10+i*12}Z" fill="#fff" opacity=".85"/>`).join('')+`<path d="M0 110 H400" stroke="#fff" opacity=".4"/>`,
+ ring:(r,f)=>`<path d="M40 200 L360 200 L320 140 L80 140Z" fill="${f}"/>`+[0,1,2].map(i=>`<path d="M${70+i*4} ${125-i*18} H${330-i*4}" stroke="#fff" stroke-width="3" opacity=".9"/>`).join('')+`<rect x="60" y="80" width="10" height="120" fill="#fff"/><rect x="330" y="80" width="10" height="120" fill="#fff"/>`,
+ diamond:(r,f)=>`<path d="M-10 225 Q200 120 410 225Z" fill="${f}"/><path d="M200 125 L265 175 L200 222 L135 175Z" fill="#c98b4a"/><path d="M200 140 L248 175 L200 210 L152 175Z" fill="${f}"/><circle cx="300" cy="60" r="9" fill="#fff"/><path d="M300 60 q-40 -10 -80 30" stroke="#fff" stroke-dasharray="4 5" fill="none"/>`,
+ tower:(r,f)=>`<path d="M-10 225 Q120 190 220 205 T410 195 V225Z" fill="${f}" opacity=".7"/><path d="M250 225 L270 70 L290 225Z M262 120 H278 M258 160 H282" stroke="${f}" stroke-width="6" fill="${f}"/><circle cx="270" cy="66" r="5" fill="#ff5a4f"/><circle cx="90" cy="150" r="40" fill="#cfe86a" opacity=".25"/>`,
+ stairs:(r,f)=>{let o='';for(let i=0;i<6;i++)o+=`<path d="M${120+i*26} ${190-i*22} l26 -14 l26 14 l-26 14Z" fill="#fff" opacity=".9"/><path d="M${120+i*26} ${190-i*22} l26 14 v22 l-26 -14Z" fill="${f}"/><path d="M${146+i*26} ${204-i*22} l26 -14 v22 l-26 14Z" fill="${f}" opacity=".7"/>`;return o+`<circle cx="276" cy="58" r="6" fill="#fff"/><path d="M276 64 v12" stroke="#fff" stroke-width="4"/>`},
+ gift:(r,f)=>`<rect x="130" y="100" width="140" height="110" rx="8" fill="${f}"/><rect x="120" y="80" width="160" height="34" rx="6" fill="${f}"/><rect x="190" y="80" width="20" height="130" fill="#ffe14a"/><path d="M200 80 C170 40 140 70 200 80 C260 70 230 40 200 80" fill="none" stroke="#ffe14a" stroke-width="8"/><text x="200" y="175" font-size="44" font-family="Black Han Sans" fill="#fff" text-anchor="middle">?</text>`,
+ keyhole:(r,f)=>`<circle cx="200" cy="100" r="34" fill="${f}"/><path d="M180 120 L170 200 H230 L220 120Z" fill="${f}"/><circle cx="90" cy="90" r="14" fill="#ffd27a"/><path d="M90 104 v40" stroke="#efe6d2" stroke-width="10"/>`,
+ gears:(r,f)=>{const g=(cx,cy,R,n)=>{let p='';for(let i=0;i<n;i++){const a=i/n*Math.PI*2;p+=`<rect x="${cx-6}" y="${cy-R-10}" width="12" height="16" fill="${f}" transform="rotate(${a*180/Math.PI} ${cx} ${cy})"/>`}return p+`<circle cx="${cx}" cy="${cy}" r="${R}" fill="${f}"/><circle cx="${cx}" cy="${cy}" r="${R*.35}" fill="#fff" opacity=".3"/>`};return g(150,130,46,10)+g(245,95,30,8)+`<path d="M280 225 V160 h40 v-40 h20 v40 h40 V225Z" fill="${f}" opacity=".6"/><ellipse cx="300" cy="40" rx="30" ry="8" fill="#141414"/><rect x="282" y="10" width="36" height="30" fill="#141414"/>`},
+ wall:(r,f)=>{let o=`<rect x="0" y="120" width="400" height="105" fill="${f}"/>`;for(let y=130;y<225;y+=16)for(let x=(y/16%2)*20;x<400;x+=40)o+=`<rect x="${x}" y="${y}" width="36" height="12" fill="#000" opacity=".12"/>`;return o+`<path d="M250 120 C250 60 330 50 330 120Z" fill="#c96a4a"/><circle cx="276" cy="92" r="5" fill="#141414"/><circle cx="302" cy="92" r="5" fill="#141414"/>`},
+ blob:(r,f)=>`<path d="M-10 225 Q200 170 410 225Z" fill="#6bbf59" opacity=".7"/><path d="M150 205 Q150 120 200 95 Q250 120 250 205Z" fill="${f}"/><circle cx="185" cy="160" r="8" fill="#fff"/><circle cx="215" cy="160" r="8" fill="#fff"/><circle cx="186" cy="161" r="4" fill="#141414"/><circle cx="216" cy="161" r="4" fill="#141414"/><path d="M188 182 Q200 192 212 182" stroke="#141414" stroke-width="3" fill="none"/><path d="M60 205 Q60 160 85 150 Q110 160 110 205Z" fill="#ffb36b"/>`,
+ cross:(r,f)=>`<circle cx="200" cy="112" r="64" fill="none" stroke="${f}" stroke-width="8"/><path d="M200 30 V80 M200 144 V194 M118 112 H168 M232 112 H282" stroke="${f}" stroke-width="8"/><circle cx="200" cy="112" r="5" fill="#ff3b30"/>`,
+ shelf:(r,f)=>{let o='';for(let s=0;s<2;s++){o+=`<rect x="60" y="${110+s*70}" width="280" height="10" fill="${f}"/>`;for(let i=0;i<6;i++){const h=24+r()*28,w=18+r()*10,x=72+i*44;o+=`<path d="M${x} ${110+s*70} v-${h} q0 -8 ${w/2} -12 q${w/2} 4 ${w/2} 12 v${h}Z" fill="${['#7ec4b8','#c98bd6','#e8b04a','#8fb3ff'][(i+s)%4]}" opacity=".9"/>`}}return o},
+ blade:(r,f)=>M.skyline(r,f)+`<path d="M70 210 L330 30" stroke="#fff" stroke-width="5"/><path d="M70 210 L330 30" stroke="#ff3b30" stroke-width="14" opacity=".35"/>`,
+ hills:(r,f)=>`<circle cx="310" cy="60" r="30" fill="#ffe14a"/><path d="M-10 225 Q80 130 180 190 T410 160 V225Z" fill="${f}"/><path d="M-10 225 Q140 170 260 215 T410 200 V225Z" fill="#000" opacity=".2"/><circle cx="120" cy="150" r="10" fill="#ff7a3d"/><circle cx="120" cy="150" r="4" fill="#fff"/>`,
+ desert:(r,f)=>`<circle cx="200" cy="120" r="44" fill="#ff8a3d" opacity=".9"/><path d="M-10 160 H410 V225 H-10Z" fill="${f}"/><path d="M180 225 L198 160 H202 L220 225Z" fill="#000" opacity=".25"/>`,
+ army:(r,f)=>{let o=`<path d="M-10 225 Q200 180 410 225Z" fill="${f}" opacity=".6"/>`;for(let i=0;i<18;i++){const x=10+i*22+r()*6,h=50+r()*40;o+=`<path d="M${x} 225 V${225-h}" stroke="${f}" stroke-width="3"/><path d="M${x-4} ${229-h} L${x} ${215-h} L${x+4} ${229-h}Z" fill="${f}"/><rect x="${x-7}" y="${200-r()*10}" width="14" height="30" rx="4" fill="${f}"/>`}return o+`<rect x="170" y="60" width="60" height="80" rx="6" fill="${f}"/><circle cx="200" cy="90" r="12" fill="#ff3b30"/>`}
+};
+const art=(g)=>{const id='a'+(uid++);const r=rng(g.n);const [a,b,f]=g.c;
+ return `<svg class="art" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(g.n)} 일러스트"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="225" fill="url(#${id})"/>${(M[g.m]||M.hills)(r,f)}</svg>`};
+
+
+
+/* ---------- Steam 공식 이미지 ---------- */
+let STEAM={};
+const steamUrls=id=>{if(!id)return[];const s=STEAM[id];const u=[];
+ if(s&&s.header_image)u.push(s.header_image);
+ u.push(`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`,`https://cdn.akamai.steamstatic.com/steam/apps/${id}/header.jpg`);
+ return [...new Set(u)].filter(x=>/^https:\/\//.test(x))};
+const pic=(g,id)=>{const u=steamUrls(id);
+ if(!u.length)return art(g);
+ return `<img src="${esc(u[0])}" data-next="${esc(u.slice(1).join('|'))}" data-n="${esc(g.n)}" data-m="${esc(g.m)}" data-c="${esc(g.c.join('|'))}" alt="${esc(g.n)} 대표 이미지" loading="lazy" referrerpolicy="no-referrer"><span class="credit">Steam</span>`};
+document.addEventListener('error',e=>{const im=e.target;if(!(im instanceof HTMLImageElement)||!im.dataset.n)return;
+ const nx=(im.dataset.next||'').split('|').filter(Boolean);
+ if(nx.length){im.dataset.next=nx.slice(1).join('|');im.src=nx[0];return}
+ const box=im.parentElement;const g={n:im.dataset.n,m:im.dataset.m,c:im.dataset.c.split('|')};
+ im.remove();const cr=box.querySelector('.credit');if(cr)cr.remove();box.insertAdjacentHTML('afterbegin',art(g))},true);
+const krw=id=>{const p=STEAM[id]&&STEAM[id].price;if(!p||typeof p.final!=='number')return'';
+ const won=Math.round(p.final/100).toLocaleString('ko-KR');return `Steam 한국 ₩${won}${p.discount_percent?` (-${p.discount_percent}%)`:''}`};
+const storeUrl=id=>`https://store.steampowered.com/app/${id}/`;
+
+const boot=async()=>{
+ let D;
+ try{const [a,b]=await Promise.all([fetch('data/games.json',{cache:'no-cache'}),fetch('data/steam.json',{cache:'no-cache'}).catch(()=>null)]);
+  D=await a.json();if(b&&b.ok){const s=await b.json();STEAM=s.apps||{};if(s.updated)document.getElementById('footNote').insertAdjacentText('beforeend',` Steam 정보 갱신: ${new Date(s.updated).toLocaleString('ko-KR')}.`)}}
+ catch(err){document.getElementById('dealGrid').innerHTML='<p class="loading">데이터를 불러오지 못했어요. 로컬에서 열었다면 README의 "로컬에서 미리 보기"를 참고하세요.</p>';return}
+ const sales=D.sales.map(x=>({...x,a:T(x.a),b:T(x.b)}));
+ const deals=D.deals.map(x=>({...x,e:T(x.e),from:x.from?T(x.from):0}));
+
+ /* 세일 달력 */
+ const R0=Date.UTC(2026,10,30,15),R1=Date.UTC(2027,0,10,15);
+ const pct=t=>Math.max(0,Math.min(100,(t-R0)/(R1-R0)*100));
+ const tl=document.getElementById('tl');
+ const mk=[[R0,'12월 1일'],[Date.UTC(2026,11,7,15),'8일'],[Date.UTC(2026,11,14,15),'15일'],[Date.UTC(2026,11,21,15),'22일'],[Date.UTC(2026,11,28,15),'29일'],[Date.UTC(2027,0,4,15),'1월 5일']];
+ tl.innerHTML=`<div class="months" aria-hidden="true">${mk.map(([t,l])=>`<span style="left:${pct(t)}%">${l}</span>`).join('')}</div>`+sales.map(x=>{const l=pct(x.a),w=pct(x.b)-l;const lbl=`${fmtK(x.a)} – ${fmtK(x.b)}`;
+  return `<div class="lab">${esc(x.n)}<small>${esc(x.s)}</small></div><div class="track" role="img" aria-label="${esc(x.n+' '+x.s)}: ${lbl}"><div class="bar ${esc(x.c)}" style="left:${l}%;width:${w}%" title="${lbl}">${w>16?lbl:''}</div></div>`}).join('');
+ const now=Date.now();
+ if(now>R0&&now<R1){const t=document.createElement('div');t.className='today';t.innerHTML='<b>오늘</b>';tl.appendChild(t);
+  const place=()=>{const m=tl.querySelector('.months');t.style.left=(m.offsetLeft+m.offsetWidth*pct(Date.now())/100)+'px';t.style.top=(m.offsetTop+22)+'px'};
+  place();const roT=new ResizeObserver(place);roT.observe(tl)}
+
+ /* 카운트다운 */
+ const cdN=document.getElementById('cdNum'),cdL=document.getElementById('cdLabel'),cdS=document.getElementById('cdSub');
+ const st=sales[0];
+ const tick=()=>{const t=Date.now();let target,lab,sub;
+  if(t<st.a){target=st.a;lab='스팀 겨울 세일 시작까지';sub='한국 시간 12월 18일(금) 오전 3시 시작'}
+  else if(t<st.b){target=st.b;lab='스팀 겨울 세일 종료까지';sub='한국 시간 1월 5일(화) 오전 3시 종료'}
+  else{cdL.textContent='스팀 겨울 세일';cdN.textContent='종료';cdS.textContent='다음은 3월 봄 세일';return}
+  const s=Math.max(0,Math.floor((target-t)/1000));
+  cdL.textContent=lab;cdN.textContent=`${Math.floor(s/86400)}일 ${Math.floor(s%86400/3600)}시간 ${String(Math.floor(s%3600/60)).padStart(2,'0')}분`;cdS.textContent=sub};
+ tick();const cdTimer=setInterval(tick,30000);
+
+ /* 모달 */
+ const md=document.getElementById('md'),mdPic=document.getElementById('mdPic');
+ const open=(g,id,meta)=>{
+  mdPic.innerHTML=pic(g,id);
+  document.getElementById('mdMeta').textContent=meta;
+  document.getElementById('mdTitle').textContent=g.n;
+  document.getElementById('mdReason').textContent=g.r;
+  document.getElementById('mdPts').innerHTML=g.pts.map(p=>`<li>${esc(p)}</li>`).join('');
+  document.getElementById('mdFit').innerHTML=`<b>이런 분께 추천</b> · ${esc(g.fit)}`;
+  const k=id?krw(id):'';
+  document.getElementById('mdSteam').innerHTML=id?`<a href="${storeUrl(id)}" target="_blank" rel="noopener">Steam 스토어에서 보기 ↗</a>${k?`<span>${esc(k)}</span>`:''}`:'<span class="krw">Steam에서 판매하지 않는 게임이에요.</span>';
+  if(md.showModal)md.showModal();else md.setAttribute('open','')};
+ const close=()=>{md.close?md.close():md.removeAttribute('open')};
+ document.getElementById('mdX').addEventListener('click',close);
+ md.addEventListener('click',e=>{if(e.target===md)close()});
+
+ /* 할인 */
+ const usd=v=>'$'+v.toFixed(2);
+ let dealF='전체';
+ const dealChips=document.getElementById('dealChips'),dealGrid=document.getElementById('dealGrid');
+ const dOpts=['전체','PS 스토어','에픽','무료'];
+ const salePrice=x=>x.s===0?'무료':usd(x.s??Math.round(x.o*(100-x.d))/100);
+ const dealMeta=x=>`${x.st} · ${x.p==='PS'?'PS4/PS5':'PC'} · ${x.g} · ${x.s===0?'무료':`${x.d}% 할인 ${salePrice(x)}${x.o?` (정가 ${usd(x.o)})`:''}`} · ${fmtK(x.e)}까지`;
+ const drawDeals=()=>{
+  dealChips.innerHTML=dOpts.map(o=>`<button class="chip" aria-pressed="${o===dealF}" data-f="${o}">${o}</button>`).join('');
+  const t=Date.now();
+  const list=deals.map((x,i)=>({...x,i})).filter(x=>x.e>t).filter(x=>dealF==='전체'||(dealF==='무료'?x.s===0:dealF==='에픽'?x.st==='에픽':x.st===dealF));
+  dealGrid.innerHTML=list.length?list.map(x=>{
+   const free=x.s===0;const left=(x.e-t)/864e5;const pending=x.from&&x.from>t;
+   const when=pending?`${fmtK(x.from)} 시작 예정`:`${fmtK(x.e)}까지`+(left<4?` · ${Math.max(1,Math.ceil(left))}일 남음`:'');
+   const k=krw(x.appid);
+   return `<article class="tag"><div class="stk${free?' free':''}">${free?'FREE':'-'+x.d+'%'}</div><div class="pic">${pic(x,x.appid)}</div><div class="body"><div class="store">${esc(x.st)} · ${esc(x.g)}</div><h3>${esc(x.n)}</h3><div class="price">${x.o?`<s>${usd(x.o)}</s>`:''}<b>${salePrice(x)}${pending&&!free?'<span style="font-size:14px;font-family:Noto Sans KR"> 예정</span>':''}</b></div>${k?`<div class="krw">${esc(k)}</div>`:''}<div class="ends${left<4&&!pending?' soon':''}"><span class="t">${when}</span><span class="why">추천 이유 →</span></div></div><button class="hit" data-d="${x.i}" aria-label="${esc(x.n)} 추천 이유 보기"></button></article>`}).join(''):'<p>이 조건에 해당하는 진행 중 할인이 없어요.</p>';
+ };
+ dealChips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;dealF=b.dataset.f;drawDeals()});
+ dealGrid.addEventListener('click',e=>{const b=e.target.closest('.hit');if(!b)return;const x=deals[+b.dataset.d];open(x,x.appid,dealMeta(x))});
+ drawDeals();
+
+ /* 12월 신작 */
+ const today=new Date();const td=new Date(today.getFullYear(),today.getMonth(),today.getDate());
+ const sp=D.spot;const spot=document.getElementById('spot');
+ spot.innerHTML=`<div class="pic">${pic(sp,sp.appid)}</div><div class="tx"><b>${esc(sp.n)}</b><p>${esc(sp.meta)}. 일반판 79.99달러, PC 버전 일정은 아직 발표되지 않았습니다. <span class="why">추천 이유 →</span></p></div><button class="hit" aria-label="${esc(sp.n)} 추천 이유 보기"></button>`;
+ spot.querySelector('.hit').addEventListener('click',()=>open(sp,sp.appid,sp.meta));
+ const rels=D.releases;const relList=document.getElementById('relList');
+ relList.innerHTML=rels.map((r,i)=>{const dt=new Date(2026,r.m-1,r.d);const out=dt<=td;const g={n:r.n,m:r.mo,c:r.c};
+  return `<li><div class="d">${r.m}.${r.d}<small>${WD[dt.getDay()]}요일</small></div><div class="th pic">${pic(g,r.appid)}</div><div><h3>${esc(r.n)}</h3><p>${esc(r.p)} · ${esc(r.x)}</p></div><span class="st8 ${out?'out':'new'}">${out?'출시됨':'출시 예정'}</span><button class="hit" data-r="${i}" aria-label="${esc(r.n)} 추천 이유 보기"></button></li>`}).join('');
+ relList.addEventListener('click',e=>{const b=e.target.closest('.hit');if(!b)return;const r=rels[+b.dataset.r];open({...r,m:r.mo},r.appid,`2026년 ${r.m}월 ${r.d}일 출시 · ${r.p} · ${r.g}`)});
+
+ /* 기대작 */
+ const ups=D.upcoming;
+ let upF='전체',wl={};
+ try{wl=JSON.parse(localStorage.getItem('gr-wish')||'{}')||{}}catch(e){wl={}}
+ const upChips=document.getElementById('upChips'),board=document.getElementById('board'),wc=document.getElementById('wcount');
+ const uOpts=['전체','PS5','Xbox','Switch 2','PC','찜한 게임'];
+ const star='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z" fill="currentColor"/></svg>';
+ const upInfo=x=>{if(x.m){const dt=new Date(x.y,x.m-1,x.d);const n=Math.round((dt-td)/864e5);return{dd:n>0?`D-${n}`:n===0?'D-DAY':'출시',ds:`${x.y}. ${x.m}. ${x.d} (${WD[dt.getDay()]})`}}return{dd:String(x.y),ds:x.lbl}};
+ const drawUp=()=>{
+  upChips.innerHTML=uOpts.map(o=>`<button class="chip" aria-pressed="${o===upF}" data-f="${o}">${o}</button>`).join('');
+  const list=ups.map((x,i)=>({...x,i})).filter(x=>upF==='전체'||(upF==='찜한 게임'?wl[x.n]:x.p.includes(upF)));
+  board.innerHTML=list.length?list.map(x=>{const {dd,ds}=upInfo(x);const g={n:x.n,m:x.mo,c:x.c};
+   return `<article class="gm${x.hot?' hot':''}"><div class="pic">${pic(g,x.appid)}<span class="dday">${dd}</span></div><div class="body"><span class="date">${esc(ds)}</span><h3>${esc(x.n)}</h3><p>${esc(x.x)}</p><div class="dev">${esc(x.dev)} · <span class="why">추천 이유 →</span></div><div class="plat">${x.p.map(p=>`<span>${esc(p)}</span>`).join('')}</div></div><button class="hit" data-u="${x.i}" aria-label="${esc(x.n)} 추천 이유 보기"></button><button class="wish" aria-pressed="${!!wl[x.n]}" aria-label="${esc(x.n)} 찜하기" data-g="${esc(x.n)}">${star}</button></article>`}).join(''):'<p>아직 찜한 게임이 없어요. 카드의 별을 눌러 보세요.</p>';
+  const k=Object.keys(wl).filter(g=>wl[g]).length;wc.textContent=k?`찜한 게임 ${k}개 · 이 브라우저에 저장돼요.`:'찜 목록은 이 브라우저에만 저장됩니다.';
+ };
+ upChips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;upF=b.dataset.f;drawUp()});
+ board.addEventListener('click',e=>{
+  const w=e.target.closest('.wish');if(w){const g=w.dataset.g;if(wl[g])delete wl[g];else wl[g]=1;try{localStorage.setItem('gr-wish',JSON.stringify(wl))}catch(err){}drawUp();return}
+  const b=e.target.closest('.hit');if(!b)return;const x=ups[+b.dataset.u];const {dd,ds}=upInfo(x);open({...x,m:x.mo},x.appid,`${ds} · ${dd} · ${x.p.join(' · ')} · ${x.dev}`)});
+ drawUp();
+};
+boot();
+}
+</script>
+</body>
+</html>
