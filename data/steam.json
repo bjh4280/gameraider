@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:09:01.660Z",
+  "updated": "2026-12-08T07:11:26.626Z",
   "cc": "kr",
   "apps": {
     "335670": {
@@ -63,15 +63,15 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 15315,
-        "positive": 14608,
+        "total": 15316,
+        "positive": 14609,
         "pct": 95
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 269,
-        "positive": 244,
+        "total": 270,
+        "positive": 245,
         "pct": 91
       },
       "ko_reviews": [
@@ -161,8 +161,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2422,
-        "positive": 1983,
+        "total": 2423,
+        "positive": 1984,
         "pct": 82
       },
       "ko_summary": {
@@ -258,8 +258,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 146171,
-        "positive": 117485,
+        "total": 146219,
+        "positive": 117519,
         "pct": 80
       },
       "ko_summary": {
@@ -355,8 +355,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 9122,
-        "positive": 8953,
+        "total": 9124,
+        "positive": 8955,
         "pct": 98
       },
       "ko_summary": {
@@ -451,16 +451,16 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 11862,
-        "positive": 9453,
+        "total": 11861,
+        "positive": 9452,
         "pct": 80
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 157,
+        "total": 158,
         "positive": 124,
-        "pct": 79
+        "pct": 78
       },
       "ko_reviews": [
         {
@@ -488,8 +488,8 @@
     },
     "2272360": {
       "name": "Warhammer 40,000: Dawn of War IV",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796637319",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/58655009cee15d3af27c68a064a7a351853fea0b/capsule_231x87.jpg?t=1796637319",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796659705",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/58655009cee15d3af27c68a064a7a351853fea0b/capsule_231x87.jpg?t=1796659705",
       "url": "https://store.steampowered.com/app/2272360/",
       "release_date": "2026년 12월 3일",
       "coming_soon": false,
@@ -524,42 +524,42 @@
       "metacritic": null,
       "screenshots": [
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/19b41acb35fbb7365edd1f2d79517e60d3bcd1b3/ss_19b41acb35fbb7365edd1f2d79517e60d3bcd1b3.600x338.jpg?t=1796637319",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/19b41acb35fbb7365edd1f2d79517e60d3bcd1b3/ss_19b41acb35fbb7365edd1f2d79517e60d3bcd1b3.1920x1080.jpg?t=1796637319"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/19b41acb35fbb7365edd1f2d79517e60d3bcd1b3/ss_19b41acb35fbb7365edd1f2d79517e60d3bcd1b3.600x338.jpg?t=1796659705",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/19b41acb35fbb7365edd1f2d79517e60d3bcd1b3/ss_19b41acb35fbb7365edd1f2d79517e60d3bcd1b3.1920x1080.jpg?t=1796659705"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d/ss_8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d.600x338.jpg?t=1796637319",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d/ss_8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d.1920x1080.jpg?t=1796637319"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d/ss_8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d.600x338.jpg?t=1796659705",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d/ss_8a7ce8e8fcc0f34a7b484a36e09736aef5155d4d.1920x1080.jpg?t=1796659705"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/935069245797da032a0bd1e73a934fbfadd8c5d3/ss_935069245797da032a0bd1e73a934fbfadd8c5d3.600x338.jpg?t=1796637319",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/935069245797da032a0bd1e73a934fbfadd8c5d3/ss_935069245797da032a0bd1e73a934fbfadd8c5d3.1920x1080.jpg?t=1796637319"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/935069245797da032a0bd1e73a934fbfadd8c5d3/ss_935069245797da032a0bd1e73a934fbfadd8c5d3.600x338.jpg?t=1796659705",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/935069245797da032a0bd1e73a934fbfadd8c5d3/ss_935069245797da032a0bd1e73a934fbfadd8c5d3.1920x1080.jpg?t=1796659705"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d/ss_42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d.600x338.jpg?t=1796637319",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d/ss_42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d.1920x1080.jpg?t=1796637319"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d/ss_42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d.600x338.jpg?t=1796659705",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d/ss_42fe7fb19aa8766c0ec7874e3dc5d8120d833c6d.1920x1080.jpg?t=1796659705"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/cde5b1e03f763e0e6d4aeb3a30a7a092907444ba/ss_cde5b1e03f763e0e6d4aeb3a30a7a092907444ba.600x338.jpg?t=1796637319",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/cde5b1e03f763e0e6d4aeb3a30a7a092907444ba/ss_cde5b1e03f763e0e6d4aeb3a30a7a092907444ba.1920x1080.jpg?t=1796637319"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/cde5b1e03f763e0e6d4aeb3a30a7a092907444ba/ss_cde5b1e03f763e0e6d4aeb3a30a7a092907444ba.600x338.jpg?t=1796659705",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/cde5b1e03f763e0e6d4aeb3a30a7a092907444ba/ss_cde5b1e03f763e0e6d4aeb3a30a7a092907444ba.1920x1080.jpg?t=1796659705"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7/ss_dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7.600x338.jpg?t=1796637319",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7/ss_dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7.1920x1080.jpg?t=1796637319"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7/ss_dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7.600x338.jpg?t=1796659705",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7/ss_dcf65e1e40bc8fa2eded99fb7488df5eea34f9b7.1920x1080.jpg?t=1796659705"
         }
       ],
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 11863,
-        "positive": 9467,
-        "pct": 80
+        "total": 12641,
+        "positive": 10043,
+        "pct": 79
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 257,
-        "positive": 144,
+        "total": 266,
+        "positive": 150,
         "pct": 56
       },
       "ko_reviews": [
@@ -567,7 +567,7 @@
           "up": false,
           "text": "굉장히 캐주얼합니다. 플레이 내내 스타2나 컴오히와 자꾸 비교하게 됩니다. 해당 게임들을 해봤다면요. 요약하면 장점은 캐주얼함이고 단점이 그 씨발 캐주얼함입니다. 회사 내부에서 캐주얼 입김 존나 넣은 시발새끼가 하나 제일 윗선에 있을겁니다. 그새끼가 범인입니다. 1. 캠페인 특히 캠페인은 그냥 각 종족에 대한 체험의 연속으로 이루어진 짧은 구성입니다. 마치... '체험, 삶의 현장.(크순도…",
           "hours": 14,
-          "helpful": 132,
+          "helpful": 134,
           "date": "2026-12-03"
         },
         {
@@ -580,7 +580,7 @@
         {
           "up": false,
           "text": "10년만에 산 겜인데 요즘 개(발)새끼들은 초기 겜을 이따위로 내놓는게 용서가 안된다. 당연히 있어야할 게 없다. UI, 리플레이 기능 등, RTS라면 가장 필요한 유닛 수 최적화도 걍 좆박았다. 종족 자체 유닛 밸런스도 개좆박아서, 특정 빌드에 의존해야 운영을 할 수 있던가 하는 제약 조건이 너무 심해도 너무 심하다. 이게 6만까지 주고 살 만한가? 절 대 아 님 씨발새끼들아 게임 제대로…",
-          "hours": 15,
+          "hours": 16,
           "helpful": 20,
           "date": "2026-12-05"
         }
@@ -720,9 +720,9 @@
       "price": {
         "currency": "KRW",
         "initial": 1950000,
-        "final": 1950000,
-        "discount_percent": 0,
-        "final_formatted": "₩ 19,500"
+        "final": 1170000,
+        "discount_percent": 40,
+        "final_formatted": "₩ 11,700"
       },
       "about": "오컬트 골동품을 취급하는 상점의 관리인이 되어 보세요. 기묘한 사건과 어두운 미스터리로 가득한 음침한 마을인 언더미어를 탐험해 보세요. 신비한 유물을 찾아 감별하고 수집한 물건으로 마을 사람들의 기이한 문제를 해결해 주세요. 고양이를 쓰다듬는 것도 잊지 마시고요!",
       "genres": [
@@ -771,8 +771,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 3722,
-        "positive": 3538,
+        "total": 3724,
+        "positive": 3540,
         "pct": 95
       },
       "ko_summary": {
@@ -865,37 +865,37 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 126,
-        "positive": 99,
-        "pct": 79
+        "total": 336,
+        "positive": 252,
+        "pct": 75
       },
       "ko_summary": {
-        "score": 0,
-        "label": "사용자 평가 9개",
-        "total": 9,
-        "positive": 9,
+        "score": 7,
+        "label": "긍정적",
+        "total": 21,
+        "positive": 21,
         "pct": 100
       },
       "ko_reviews": [
         {
           "up": true,
-          "text": "조작타입 TPS 형식으로 바꿔야함. \"옵션-조작-조작 버튼 배치 -타입1(트리거 : 릴리스)\" (집중모드 데드존은 기본 10으로 고정.) 이렇게 설정하면 끝임. 전작은 무지성 무쌍 게임이었는데 이번작은 리바이 시뮬레이터로 장르 변환했음. [데모판 조작감 구린 이유.] 1.조작 타입 TPS로 방식으로 바꾸면 조작감 구린거 해결됨. 2.데모판에는 추가된 액션 조작법을 안 알려줌. 3. 위에 두…",
-          "hours": 5,
-          "helpful": 17,
+          "text": "조작타입 TPS 형식으로 바꿔야함. \"옵션-조작-조작 버튼 배치 -타입1(트리거 : 릴리스)\" (집중모드 데드존은 기본 10으로 고정.) 이렇게 설정하면 끝임. 전작은 무지성 무쌍 게임이었는데 이번작은 리바이 시뮬레이터로 장르 변환했음. 전작은 원작팬들에게 팔아먹으려는 흔한 무쌍겜 이였다면 이번작은 그냥 게임적 완성도가 높음. 아니 진격거로 \"TPS+오픈월드+몬헌+타르코프\" 를 만들었다고!…",
+          "hours": 13,
+          "helpful": 52,
           "date": "2026-12-07"
         },
         {
           "up": true,
-          "text": "자신이 진격의거인을 좋아한다. 인류에 심장을 바칠 준비가 된 자. 구매해라. 사라. 해라. 앞으로 진격해라!",
-          "hours": 10,
-          "helpful": 1,
+          "text": "간단요약 장점 1.전투 편의성이 많이 개선댐 2.커스터마이징이 전작에비해 엄청나게 발전함(이거솔직히 전작하면서 가장불편햇음) 3.전작처럼 맵전체를 돌아다니는 짜증나는짓이 많이줄음 4.전작에선 거리가 가까우면 공격이 막히는데 이번작은 그런개념이 없어짐 가깝든멀든 줘팰수있음 단점 1.가격이 너무비쌈 8만원값은아님 2.전작처럼 무쌍을 못함 3.전투 시스템이 너무 많이생김 신경쓰면서 해야할게 많아…",
+          "hours": 7,
+          "helpful": 5,
           "date": "2026-12-07"
         },
         {
           "up": true,
-          "text": "매우 만족 중 데모 해보고 실망감이 좀 컸지만 해보고 돈 안 아깝다는 생각 하는 중 데모를 초반 훈련 부분을 조금 있었으면 사람들이 실망하는 일도 없었을 것 같다고 생각 중",
-          "hours": 3,
-          "helpful": 0,
+          "text": "간단하게 요약 평가 스토리 이미 완결이 나온 시점이기에 진격의 거인 모든 스토리가 총집합 되어있음 근데 워낙 길다보니 초반부는 좀 빠르게 넘어간다 (그래도 보여줄건 다 보여줌) (약스포) 시작하자마자 나오는 내용이긴 한데 주인공 포지션이 전작은 조사병단 \"단원\" 이었지만 이번작은 조사병단 \"분대장\" 임 전작은 삼총사의 동기 (104기) 로써 메인 스토리를 따라가는 전개였고 이번작도 크게 다…",
+          "hours": 11,
+          "helpful": 2,
           "date": "2026-12-07"
         }
       ]
@@ -1023,10 +1023,10 @@
       "is_free": false,
       "price": {
         "currency": "KRW",
-        "initial": 5500000,
-        "final": 2420000,
-        "discount_percent": 56,
-        "final_formatted": "₩ 24,200"
+        "initial": 3679000,
+        "final": 1839000,
+        "discount_percent": 50,
+        "final_formatted": "₩ 18,390"
       },
       "about": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
       "genres": [
@@ -1079,15 +1079,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 259809,
-        "positive": 219931,
+        "total": 260011,
+        "positive": 220123,
         "pct": 85
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 4580,
-        "positive": 3864,
+        "total": 4582,
+        "positive": 3867,
         "pct": 84
       },
       "ko_reviews": [
@@ -1299,16 +1299,16 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 431,
-        "positive": 312,
-        "pct": 72
+        "total": 494,
+        "positive": 347,
+        "pct": 70
       },
       "ko_summary": {
         "score": 0,
-        "label": "사용자 평가 6개",
-        "total": 6,
+        "label": "사용자 평가 7개",
+        "total": 7,
         "positive": 5,
-        "pct": 83
+        "pct": 71
       },
       "ko_reviews": [
         {
@@ -1321,7 +1321,7 @@
         {
           "up": true,
           "text": "수집육성 노가다 RPG를 좋아하다보니 메타 점수가 어쨋든 간에 개인적으로 올해 최고 기대작이고 아주 아주 재미있게 하고 있음.",
-          "hours": 55,
+          "hours": 58,
           "helpful": 2,
           "date": "2026-12-02"
         },
@@ -1400,8 +1400,8 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 3989,
-        "positive": 2285,
+        "total": 3996,
+        "positive": 2287,
         "pct": 57
       },
       "ko_summary": {
@@ -1437,13 +1437,19 @@
     },
     "3734220": {
       "name": "Guns of Eschaton",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796388680",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/26d28f1c81b073f9ffc2e49779127b6438e07cd2/capsule_231x87.jpg?t=1796388680",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796687988",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/26d28f1c81b073f9ffc2e49779127b6438e07cd2/capsule_231x87.jpg?t=1796687988",
       "url": "https://store.steampowered.com/app/3734220/",
-      "release_date": "2026년 12월 8일",
-      "coming_soon": true,
+      "release_date": "2026년 12월 7일",
+      "coming_soon": false,
       "is_free": false,
-      "price": null,
+      "price": {
+        "currency": "KRW",
+        "initial": 4350000,
+        "final": 3915000,
+        "discount_percent": 10,
+        "final_formatted": "₩ 39,150"
+      },
       "about": "소울라이크 FPS와 함께 전설적인 빅토르 안토노프가 그려낸 서부의 아포칼립스 세계에 빠져 보세요. 이곳은 먼지와 피, 그리고 오컬트적 공포로 가득한 땅입니다. 적을 연구하고, 총알을 관리하고, 화약에서 기도에 이르기까지 자신만의 스타일을 만들어 보세요. 총잡이여, 혼자서든 다른 이들과 협동해서든, 서부로 나아가 이 땅을 위해 목숨을 바치세요.",
       "genres": [
         "액션",
@@ -1467,31 +1473,37 @@
       "metacritic": null,
       "screenshots": [
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.600x338.jpg?t=1796388680",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.1920x1080.jpg?t=1796388680"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.600x338.jpg?t=1796687988",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.1920x1080.jpg?t=1796687988"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.600x338.jpg?t=1796388680",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.1920x1080.jpg?t=1796388680"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.600x338.jpg?t=1796687988",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.1920x1080.jpg?t=1796687988"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.600x338.jpg?t=1796388680",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.1920x1080.jpg?t=1796388680"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.600x338.jpg?t=1796687988",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.1920x1080.jpg?t=1796687988"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.600x338.jpg?t=1796388680",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.1920x1080.jpg?t=1796388680"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.600x338.jpg?t=1796687988",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.1920x1080.jpg?t=1796687988"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.600x338.jpg?t=1796388680",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.1920x1080.jpg?t=1796388680"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.600x338.jpg?t=1796687988",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.1920x1080.jpg?t=1796687988"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.600x338.jpg?t=1796388680",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.1920x1080.jpg?t=1796388680"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.600x338.jpg?t=1796687988",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.1920x1080.jpg?t=1796687988"
         }
       ],
-      "reviews": null,
+      "reviews": {
+        "score": 7,
+        "label": "긍정적",
+        "total": 29,
+        "positive": 25,
+        "pct": 86
+      },
       "ko_summary": null,
       "ko_reviews": []
     },
@@ -1560,9 +1572,9 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 1292,
-        "positive": 1090,
-        "pct": 84
+        "total": 1431,
+        "positive": 1216,
+        "pct": 85
       },
       "ko_summary": {
         "score": 0,
@@ -1576,7 +1588,7 @@
           "up": true,
           "text": "AI 활용해서 한글패치 만들었습니다. 컷신은 이번에 새로 추가된 거라고 들었는데, 스토리 비중은 적지만, 분량이 적다고 할 수는 없어서 한글패치 받아서 하시는 걸 추천드립니다. 뮤지컬 스테이지가 제일 재밌네요. 캐릭터 움직임이 약간 무겁고 초반 스테이지들은 디자인이 평범헀는데 중반부터 정말 재밌어집니다. 중간 중간 퍼즐 던전들도 재밌었습니다. 모든 수집 요소를 모은다거나 일부 시련의 동굴은…",
           "hours": 13,
-          "helpful": 7,
+          "helpful": 8,
           "date": "2026-12-05"
         },
         {
@@ -1657,8 +1669,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 450,
-        "positive": 416,
+        "total": 490,
+        "positive": 450,
         "pct": 92
       },
       "ko_summary": {
@@ -1672,7 +1684,7 @@
         {
           "up": true,
           "text": "후루룩 짭짭 후루룩 짭짭 너무 재밌어요 존나 고봉밥이에요 후루룩 짭짭 후루ㄹ루루루루루루룩 씨프 골드 (15개 미션)에 이어 4개의 외전격 미션까지 후루루구루구루구루국 한쿡인들의 입맛에 안 맞는지 사람들이 평가글을 잘 안올렸네요 존나 고보압ㅂ이에요 개꿀잼이에요 글룸우드때도 얘기했지만 그땐 치킨 사먹을 돈으로 그 겜 사라고 했죠? 근데 역시 원조엔 못비벼요, 그냥 글룸우드나 피자 사드실 돈으로…",
-          "hours": 6,
+          "hours": 10,
           "helpful": 5,
           "date": "2026-12-04"
         }
