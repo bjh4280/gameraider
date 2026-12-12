@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:58:19.178Z",
+  "updated": "2026-12-12T11:15:25.710Z",
   "cc": "kr",
   "apps": {
     "335670": {
@@ -63,8 +63,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 15318,
-        "positive": 14611,
+        "total": 15316,
+        "positive": 14609,
         "pct": 95
       },
       "ko_summary": {
@@ -258,8 +258,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 146371,
-        "positive": 117634,
+        "total": 146420,
+        "positive": 117669,
         "pct": 80
       },
       "ko_summary": {
@@ -355,8 +355,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 9141,
-        "positive": 8972,
+        "total": 9150,
+        "positive": 8981,
         "pct": 98
       },
       "ko_summary": {
@@ -451,16 +451,16 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 11866,
+        "total": 11869,
         "positive": 9458,
         "pct": 80
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 159,
+        "total": 160,
         "positive": 125,
-        "pct": 79
+        "pct": 78
       },
       "ko_reviews": [
         {
@@ -551,16 +551,16 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 14738,
-        "positive": 11617,
+        "total": 15212,
+        "positive": 11967,
         "pct": 79
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 305,
-        "positive": 170,
-        "pct": 56
+        "total": 312,
+        "positive": 172,
+        "pct": 55
       },
       "ko_reviews": [
         {
@@ -572,17 +572,17 @@
         },
         {
           "up": false,
+          "text": "10년만에 산 겜인데 요즘 개(발)새끼들은 초기 겜을 이따위로 내놓는게 용서가 안된다. 당연히 있어야할 게 없다. UI, 리플레이 기능 등, RTS라면 가장 필요한 유닛 수 최적화도 걍 좆박았다. 종족 자체 유닛 밸런스도 개좆박아서, 특정 빌드에 의존해야 운영을 할 수 있던가 하는 제약 조건이 너무 심해도 너무 심하다. 이게 6만까지 주고 살 만한가? 절 대 아 님 씨발새끼들아 게임 제대로…",
+          "hours": 28,
+          "helpful": 34,
+          "date": "2026-12-05"
+        },
+        {
+          "up": false,
           "text": "재미는 있는데... 게임이 덜만들어졌는데? 한국어 폰트깨지는건 그렇다 치는데 캐릭터가 움직이는데 모션이 없거나 자꾸 어디론가 가거나 조금 기다렸다가 업데이트 되면 하는게 나아보임",
           "hours": 25,
           "helpful": 28,
           "date": "2026-12-01"
-        },
-        {
-          "up": false,
-          "text": "10년만에 산 겜인데 요즘 개(발)새끼들은 초기 겜을 이따위로 내놓는게 용서가 안된다. 당연히 있어야할 게 없다. UI, 리플레이 기능 등, RTS라면 가장 필요한 유닛 수 최적화도 걍 좆박았다. 종족 자체 유닛 밸런스도 개좆박아서, 특정 빌드에 의존해야 운영을 할 수 있던가 하는 제약 조건이 너무 심해도 너무 심하다. 이게 6만까지 주고 살 만한가? 절 대 아 님 씨발새끼들아 게임 제대로…",
-          "hours": 25,
-          "helpful": 29,
-          "date": "2026-12-05"
         }
       ]
     },
@@ -771,8 +771,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 3731,
-        "positive": 3547,
+        "total": 3734,
+        "positive": 3550,
         "pct": 95
       },
       "ko_summary": {
@@ -863,39 +863,39 @@
         }
       ],
       "reviews": {
-        "score": 6,
-        "label": "대체로 긍정적",
-        "total": 931,
-        "positive": 659,
-        "pct": 71
+        "score": 5,
+        "label": "복합적",
+        "total": 1126,
+        "positive": 780,
+        "pct": 69
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 49,
-        "positive": 38,
-        "pct": 78
+        "total": 58,
+        "positive": 41,
+        "pct": 71
       },
       "ko_reviews": [
         {
           "up": true,
           "text": "조작타입 TPS 형식으로 바꿔야함. '옵션-조작-조작버튼배치-타입1(앵커 조작방식 : 트리거 릴리스)' '옵션-액션-조작 모드: 익스퍼트- 조준모드:메뉴얼, 자동타겟주시(공격시) : 켜기, 자동타깃 주시전환 : 끄기' 특히 '조준모드:메뉴얼' 이거 해야 tps 조작됨. 이거 안하면 전작의 록온무쌍 부위 조작 강제임. 전작은 원작팬들에게 팔아먹으려는 흔한 \"무쌍겜\" 이였다면 이번작은 그냥 게…",
-          "hours": 41,
-          "helpful": 93,
+          "hours": 51,
+          "helpful": 100,
           "date": "2026-12-07"
         },
         {
           "up": false,
           "text": "정식출시 이후에도 여전한 긴로딩시간 패드인식도 안대고 각종버그 넘쳐남 피곤한 전투 재미없고 시간만 잡아먹는 인연퀘 2보다 많은 부분이 발전햇지만 더불편해지고 개씹노가다 게임인데 한판한판이 전작이랑 다르게 너무 피곤해짐 당장은 추천줄 이유가 없음 8만원내고 하시려는 흑우분들이 없길바랄뿐임 지금은 사지마시길",
           "hours": 12,
-          "helpful": 11,
+          "helpful": 12,
           "date": "2026-12-07"
         },
         {
           "up": false,
-          "text": "로딩 너무길음 벽외 조사시 게임이 멈추거나 팅기면 벽외조사때는 따로 세이브 기능이 없기때문에 처음부터 다시해야됨 그냥 좇같음",
-          "hours": 10,
-          "helpful": 4,
+          "text": "게임 자체는 괜찮음 로딩에서 모든걸 다 깍아먹음 게임 킬때 쉐이더 로딩 맵 이동할때 바 로딩 컷신 있으면 바 로딩 + 빙글빙글 로딩 10초에서 2분까지 걸리는데 2분걸리는건 게임 튕긴줄 알았는데 그냥 로딩이였음 게임은 진짜 공들여서 만든거 같은데 로딩때문에 다 불쾌해지니 그냥 화가남 + 26/12/11 게임자체가 안켜짐 키면 검은화면 10초 보이고 바로 CTD일어남 진짜 뭐 이따위냐",
+          "hours": 21,
+          "helpful": 6,
           "date": "2026-12-11"
         }
       ]
@@ -1079,15 +1079,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 261018,
-        "positive": 221033,
+        "total": 261398,
+        "positive": 221386,
         "pct": 85
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 4602,
-        "positive": 3887,
+        "total": 4612,
+        "positive": 3897,
         "pct": 84
       },
       "ko_reviews": [
@@ -1109,7 +1109,7 @@
           "up": true,
           "text": "처음 만난날부터 지금까지 수백 수천시간을 함께 보냈지... 내 인생 게임중 하나여서 너무 멋진 추억들은 안고 떠날 준비를 하고 있어... 13년간 여러가지로 수고했고 그리고 고마웠다. 꼭 잊지않고 다시 돌아올거라 약속은 못할거 같아...그래도 가끔은 돌아와보도록 노력해볼께... 이제 곧 바이스시티로 떠날거고 거기서도 환상적인 추억들을 만들겠지...그래도 13년간 정들었던 로스산토스는 정말…",
           "hours": 69,
-          "helpful": 71,
+          "helpful": 72,
           "date": "2026-11-16"
         }
       ]
@@ -1173,22 +1173,29 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 257,
-        "positive": 184,
-        "pct": 72
+        "total": 329,
+        "positive": 235,
+        "pct": 71
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 55,
-        "positive": 51,
-        "pct": 93
+        "total": 73,
+        "positive": 61,
+        "pct": 84
       },
       "ko_reviews": [
         {
           "up": true,
+          "text": "\"선생님! 저희 게임의 스팀 평가가 지금 '긍정적'이에요! 지금까지의 리뷰는 총 480개고, 그중 456개가 긍정적이에요. 리뷰가 500개 이상이고 긍정 비율이 95% 이상이면 조만간 '매우 긍정적'이 된다고 들었어요. 앞으로 딱 20개의 리뷰가 더 필요한데... 부정 리뷰가 없었으면 좋겠어요.\" \"후후, 그건 조금 걱정되는구나 루크.\" 「20개의 리뷰 중, '매우 긍정적' 조건에 허용되는…",
+          "hours": 10,
+          "helpful": 51,
+          "date": "2026-12-10"
+        },
+        {
+          "up": true,
           "text": "하수들은 이 게임에 기대를 해서 실망한다 기대조차 하지 않으면 재밌게 플레이 할 수 있다 고수의 플레이",
-          "hours": 18,
+          "hours": 19,
           "helpful": 31,
           "date": "2026-12-09"
         },
@@ -1198,20 +1205,13 @@
           "hours": 8,
           "helpful": 28,
           "date": "2026-12-09"
-        },
-        {
-          "up": true,
-          "text": "\"교수님! 저희 게임의 스팀 평가가 지금 '긍정적'이에요! 지금까지의 리뷰는 총 480개고, 그중 456개가 긍정적이에요. 리뷰가 500개 이상이고 긍정 비율이 95% 이상이면 조만간 '매우 긍정적'이 된다고 들었어요. 앞으로 딱 20개의 리뷰가 더 필요한데... 부정 리뷰가 없었으면 좋겠어요.\" \"후후, 그건 조금 걱정되는구나 루크.\" 「20개의 리뷰 중, '매우 긍정적' 조건에 허용되는…",
-          "hours": 10,
-          "helpful": 26,
-          "date": "2026-12-10"
         }
       ]
     },
     "3558670": {
       "name": "툼 레이더: 레거시 오브 아틀란티스",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/66f4ab6153ef0cbdf791f84a2df3f01bf33dc282/header_koreana.jpg?t=1796957654",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/067796a9f8801889842ec81a35b823664a52ee40/capsule_231x87_koreana.jpg?t=1796957654",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/66f4ab6153ef0cbdf791f84a2df3f01bf33dc282/header_koreana.jpg?t=1797006732",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/067796a9f8801889842ec81a35b823664a52ee40/capsule_231x87_koreana.jpg?t=1797006732",
       "url": "https://store.steampowered.com/app/3558670/",
       "release_date": "2027년 2월 12일",
       "coming_soon": true,
@@ -1242,24 +1242,24 @@
       "metacritic": null,
       "screenshots": [
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/53ebb702379303bc89a71106d74650a8ce8c5411/ss_53ebb702379303bc89a71106d74650a8ce8c5411.600x338.jpg?t=1796957654",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/53ebb702379303bc89a71106d74650a8ce8c5411/ss_53ebb702379303bc89a71106d74650a8ce8c5411.1920x1080.jpg?t=1796957654"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/53ebb702379303bc89a71106d74650a8ce8c5411/ss_53ebb702379303bc89a71106d74650a8ce8c5411.600x338.jpg?t=1797006732",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/53ebb702379303bc89a71106d74650a8ce8c5411/ss_53ebb702379303bc89a71106d74650a8ce8c5411.1920x1080.jpg?t=1797006732"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/ed2cab36765386632d74491a6e53d4b461e185e3/ss_ed2cab36765386632d74491a6e53d4b461e185e3.600x338.jpg?t=1796957654",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/ed2cab36765386632d74491a6e53d4b461e185e3/ss_ed2cab36765386632d74491a6e53d4b461e185e3.1920x1080.jpg?t=1796957654"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/ed2cab36765386632d74491a6e53d4b461e185e3/ss_ed2cab36765386632d74491a6e53d4b461e185e3.600x338.jpg?t=1797006732",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/ed2cab36765386632d74491a6e53d4b461e185e3/ss_ed2cab36765386632d74491a6e53d4b461e185e3.1920x1080.jpg?t=1797006732"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/5403be801ad2b300abf174f3937c989fdb4007a5/ss_5403be801ad2b300abf174f3937c989fdb4007a5.600x338.jpg?t=1796957654",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/5403be801ad2b300abf174f3937c989fdb4007a5/ss_5403be801ad2b300abf174f3937c989fdb4007a5.1920x1080.jpg?t=1796957654"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/5403be801ad2b300abf174f3937c989fdb4007a5/ss_5403be801ad2b300abf174f3937c989fdb4007a5.600x338.jpg?t=1797006732",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/5403be801ad2b300abf174f3937c989fdb4007a5/ss_5403be801ad2b300abf174f3937c989fdb4007a5.1920x1080.jpg?t=1797006732"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/b9154d52d41a8676bab28f8e74a459532990734b/ss_b9154d52d41a8676bab28f8e74a459532990734b.600x338.jpg?t=1796957654",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/b9154d52d41a8676bab28f8e74a459532990734b/ss_b9154d52d41a8676bab28f8e74a459532990734b.1920x1080.jpg?t=1796957654"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/b9154d52d41a8676bab28f8e74a459532990734b/ss_b9154d52d41a8676bab28f8e74a459532990734b.600x338.jpg?t=1797006732",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/b9154d52d41a8676bab28f8e74a459532990734b/ss_b9154d52d41a8676bab28f8e74a459532990734b.1920x1080.jpg?t=1797006732"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d1f378b21c18d93cd08a4ab396c10fae7841a0fd/ss_d1f378b21c18d93cd08a4ab396c10fae7841a0fd.600x338.jpg?t=1796957654",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d1f378b21c18d93cd08a4ab396c10fae7841a0fd/ss_d1f378b21c18d93cd08a4ab396c10fae7841a0fd.1920x1080.jpg?t=1796957654"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d1f378b21c18d93cd08a4ab396c10fae7841a0fd/ss_d1f378b21c18d93cd08a4ab396c10fae7841a0fd.600x338.jpg?t=1797006732",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d1f378b21c18d93cd08a4ab396c10fae7841a0fd/ss_d1f378b21c18d93cd08a4ab396c10fae7841a0fd.1920x1080.jpg?t=1797006732"
         }
       ],
       "reviews": null,
@@ -1333,8 +1333,8 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 643,
-        "positive": 431,
+        "total": 674,
+        "positive": 451,
         "pct": 67
       },
       "ko_summary": {
@@ -1363,7 +1363,7 @@
           "up": false,
           "text": "스토리 유치원생 데려다가 써도 이것보단 더 잘쓸듯... 기승전결에서 기결만 있는 느낌 원작 케릭터를 데려왔으면 그걸 잘 이용해야 하는데 그런 부분은 하나도 없고 걍 오리지널 케릭터랑 다를게 없음 3는 피사로라는 케릭터를 잘 녹여냈는데 대체 4는 비앙카랑 플로라를 왜 넣었는지도 이해불가",
           "hours": 35,
-          "helpful": 0,
+          "helpful": 1,
           "date": "2026-12-11"
         }
       ]
@@ -1434,8 +1434,8 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 4019,
-        "positive": 2305,
+        "total": 4024,
+        "positive": 2308,
         "pct": 57
       },
       "ko_summary": {
@@ -1534,16 +1534,16 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 488,
-        "positive": 381,
-        "pct": 78
+        "total": 563,
+        "positive": 426,
+        "pct": 76
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 19,
-        "positive": 15,
-        "pct": 79
+        "total": 22,
+        "positive": 17,
+        "pct": 77
       },
       "ko_reviews": [
         {
@@ -1634,9 +1634,9 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 1722,
-        "positive": 1482,
-        "pct": 86
+        "total": 1786,
+        "positive": 1547,
+        "pct": 87
       },
       "ko_summary": {
         "score": 0,
@@ -1731,9 +1731,9 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 573,
-        "positive": 523,
-        "pct": 91
+        "total": 605,
+        "positive": 554,
+        "pct": 92
       },
       "ko_summary": {
         "score": 0,
