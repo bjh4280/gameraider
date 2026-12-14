@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:11:05.216Z",
+  "updated": "2026-12-14T09:35:31.161Z",
   "cc": "kr",
   "apps": {
     "335670": {
@@ -258,8 +258,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 146477,
-        "positive": 117717,
+        "total": 146541,
+        "positive": 117756,
         "pct": 80
       },
       "ko_summary": {
@@ -355,8 +355,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 9154,
-        "positive": 8985,
+        "total": 9159,
+        "positive": 8989,
         "pct": 98
       },
       "ko_summary": {
@@ -451,8 +451,8 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 11875,
-        "positive": 9465,
+        "total": 11877,
+        "positive": 9466,
         "pct": 80
       },
       "ko_summary": {
@@ -551,15 +551,15 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 15651,
-        "positive": 12275,
+        "total": 16141,
+        "positive": 12626,
         "pct": 78
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 316,
-        "positive": 173,
+        "total": 318,
+        "positive": 175,
         "pct": 55
       },
       "ko_reviews": [
@@ -771,8 +771,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 3739,
-        "positive": 3553,
+        "total": 3746,
+        "positive": 3560,
         "pct": 95
       },
       "ko_summary": {
@@ -865,22 +865,22 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 1277,
-        "positive": 852,
-        "pct": 67
+        "total": 1436,
+        "positive": 951,
+        "pct": 66
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 67,
-        "positive": 44,
-        "pct": 66
+        "total": 78,
+        "positive": 49,
+        "pct": 63
       },
       "ko_reviews": [
         {
           "up": true,
           "text": "조작타입 TPS 형식으로 바꿔야함. '옵션-조작-조작버튼배치-타입1(앵커 조작방식 : 트리거 릴리스)' '옵션-액션-조작 모드: 익스퍼트- 조준모드:메뉴얼, 자동타겟주시(공격시) : 켜기, 자동타깃 주시전환 : 끄기' 특히 '조준모드:메뉴얼' 이거 해야 tps 조작됨. 이거 안하면 전작의 록온무쌍 부위 조작 강제임. 전작은 원작팬들에게 팔아먹으려는 흔한 \"무쌍겜\" 이였다면 이번작은 그냥 게…",
-          "hours": 61,
+          "hours": 69,
           "helpful": 106,
           "date": "2026-12-07"
         },
@@ -894,7 +894,7 @@
         {
           "up": true,
           "text": "간단하게 요약 평가 스토리 이미 완결이 나온 시점이기에 진격의 거인 모든 스토리가 총집합 되어있음 근데 워낙 길다보니 초반부는 좀 빠르게 넘어간다 (그래도 보여줄건 다 보여줌) (약스포) 시작하자마자 나오는 내용이긴 한데 주인공 포지션이 전작은 조사병단 \"단원\" 이었지만 이번작은 조사병단 \"분대장\" 임 전작은 삼총사의 동기 (104기) 로써 메인 스토리를 따라가는 전개였고 이번작도 크게 다…",
-          "hours": 39,
+          "hours": 40,
           "helpful": 6,
           "date": "2026-12-07"
         }
@@ -1079,15 +1079,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 261775,
-        "positive": 221744,
+        "total": 262098,
+        "positive": 222045,
         "pct": 85
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 4619,
-        "positive": 3904,
+        "total": 4627,
+        "positive": 3913,
         "pct": 85
       },
       "ko_reviews": [
@@ -1109,7 +1109,7 @@
           "up": true,
           "text": "처음 만난날부터 지금까지 수백 수천시간을 함께 보냈지... 내 인생 게임중 하나여서 너무 멋진 추억들은 안고 떠날 준비를 하고 있어... 13년간 여러가지로 수고했고 그리고 고마웠다. 꼭 잊지않고 다시 돌아올거라 약속은 못할거 같아...그래도 가끔은 돌아와보도록 노력해볼께... 이제 곧 바이스시티로 떠날거고 거기서도 환상적인 추억들을 만들겠지...그래도 13년간 정들었던 로스산토스는 정말…",
           "hours": 69,
-          "helpful": 73,
+          "helpful": 74,
           "date": "2026-11-16"
         }
       ]
@@ -1173,29 +1173,29 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 387,
-        "positive": 273,
+        "total": 441,
+        "positive": 315,
         "pct": 71
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 85,
-        "positive": 67,
-        "pct": 79
+        "total": 104,
+        "positive": 80,
+        "pct": 77
       },
       "ko_reviews": [
         {
           "up": true,
           "text": "\"선생님! 저희 게임의 스팀 평가가 지금 '긍정적'이에요! 지금까지의 리뷰는 총 480개고, 그중 456개가 긍정적이에요. 리뷰가 500개 이상이고 긍정 비율이 95% 이상이면 조만간 '매우 긍정적'이 된다고 들었어요. 앞으로 딱 20개의 리뷰가 더 필요한데... 부정 리뷰가 없었으면 좋겠어요.\" \"후후, 그건 조금 걱정되는구나 루크.\" 「20개의 리뷰 중, '매우 긍정적' 조건에 허용되는…",
-          "hours": 10,
-          "helpful": 54,
+          "hours": 11,
+          "helpful": 56,
           "date": "2026-12-10"
         },
         {
           "up": true,
-          "text": "하수들은 이 게임에 기대를 해서 실망한다 기대조차 하지 않으면 재밌게 플레이 할 수 있다 고수의 플레이",
-          "hours": 19,
+          "text": "하수들은 이 게임에 기대를 해서 실망한다 기대조차 하지 않으면 재밌게 플레이 할 수 있다 고수의 플레이 + 왤케비싸냐는분들아 비싼건맞는데 레벨파이브는 수많은 ip를 보리차흰쌀밥마냥 말아먹은 비상장개하꼬회사라 어쩔수가없음 불쌍한놈들...기부한다 생각하고 사주셈",
+          "hours": 20,
           "helpful": 31,
           "date": "2026-12-09"
         },
@@ -1333,16 +1333,16 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 715,
-        "positive": 476,
-        "pct": 67
+        "total": 753,
+        "positive": 499,
+        "pct": 66
       },
       "ko_summary": {
-        "score": 6,
-        "label": "대체로 긍정적",
-        "total": 13,
-        "positive": 10,
-        "pct": 77
+        "score": 7,
+        "label": "긍정적",
+        "total": 15,
+        "positive": 12,
+        "pct": 80
       },
       "ko_reviews": [
         {
@@ -1355,7 +1355,7 @@
         {
           "up": true,
           "text": "수집육성 노가다 RPG를 좋아하다보니 메타 점수가 어쨋든 간에 개인적으로 올해 최고 기대작이고 아주 아주 재미있게 하고 있음.",
-          "hours": 84,
+          "hours": 87,
           "helpful": 2,
           "date": "2026-12-02"
         },
@@ -1434,8 +1434,8 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 4033,
-        "positive": 2313,
+        "total": 4038,
+        "positive": 2318,
         "pct": 57
       },
       "ko_summary": {
@@ -1534,8 +1534,8 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 623,
-        "positive": 467,
+        "total": 670,
+        "positive": 501,
         "pct": 75
       },
       "ko_summary": {
@@ -1634,9 +1634,9 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 1846,
-        "positive": 1598,
-        "pct": 87
+        "total": 1916,
+        "positive": 1656,
+        "pct": 86
       },
       "ko_summary": {
         "score": 0,
@@ -1731,8 +1731,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 621,
-        "positive": 570,
+        "total": 637,
+        "positive": 584,
         "pct": 92
       },
       "ko_summary": {
@@ -1754,8 +1754,8 @@
     },
     "4354570": {
       "name": "FINAL FANTASY VII REVELATION",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796963379",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/b881adcc158358729951620a75c804d213f41141/capsule_231x87.jpg?t=1796963379",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1797216353",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/b881adcc158358729951620a75c804d213f41141/capsule_231x87.jpg?t=1797216353",
       "url": "https://store.steampowered.com/app/4354570/",
       "release_date": "2027년 4월 8일",
       "coming_soon": true,
@@ -1786,24 +1786,24 @@
       "metacritic": null,
       "screenshots": [
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.600x338.jpg?t=1796963379",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1796963379"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.600x338.jpg?t=1797216353",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1797216353"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/b45d7c95b3a0baa977ac85eb040cf060bae2158f/ss_b45d7c95b3a0baa977ac85eb040cf060bae2158f.600x338.jpg?t=1796963379",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/b45d7c95b3a0baa977ac85eb040cf060bae2158f/ss_b45d7c95b3a0baa977ac85eb040cf060bae2158f.1920x1080.jpg?t=1796963379"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/b45d7c95b3a0baa977ac85eb040cf060bae2158f/ss_b45d7c95b3a0baa977ac85eb040cf060bae2158f.600x338.jpg?t=1797216353",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/b45d7c95b3a0baa977ac85eb040cf060bae2158f/ss_b45d7c95b3a0baa977ac85eb040cf060bae2158f.1920x1080.jpg?t=1797216353"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e8b071864ef73eedcb686f1a7b42989e6ff50d72/ss_e8b071864ef73eedcb686f1a7b42989e6ff50d72.600x338.jpg?t=1796963379",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e8b071864ef73eedcb686f1a7b42989e6ff50d72/ss_e8b071864ef73eedcb686f1a7b42989e6ff50d72.1920x1080.jpg?t=1796963379"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e8b071864ef73eedcb686f1a7b42989e6ff50d72/ss_e8b071864ef73eedcb686f1a7b42989e6ff50d72.600x338.jpg?t=1797216353",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e8b071864ef73eedcb686f1a7b42989e6ff50d72/ss_e8b071864ef73eedcb686f1a7b42989e6ff50d72.1920x1080.jpg?t=1797216353"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/817f2d12a76bb86248bd5ae82dc3dade37707d09/ss_817f2d12a76bb86248bd5ae82dc3dade37707d09.600x338.jpg?t=1796963379",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/817f2d12a76bb86248bd5ae82dc3dade37707d09/ss_817f2d12a76bb86248bd5ae82dc3dade37707d09.1920x1080.jpg?t=1796963379"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/817f2d12a76bb86248bd5ae82dc3dade37707d09/ss_817f2d12a76bb86248bd5ae82dc3dade37707d09.600x338.jpg?t=1797216353",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/817f2d12a76bb86248bd5ae82dc3dade37707d09/ss_817f2d12a76bb86248bd5ae82dc3dade37707d09.1920x1080.jpg?t=1797216353"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/08ac266ff651e59f3af6021e46ce7391b60fdeae/ss_08ac266ff651e59f3af6021e46ce7391b60fdeae.600x338.jpg?t=1796963379",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/08ac266ff651e59f3af6021e46ce7391b60fdeae/ss_08ac266ff651e59f3af6021e46ce7391b60fdeae.1920x1080.jpg?t=1796963379"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/08ac266ff651e59f3af6021e46ce7391b60fdeae/ss_08ac266ff651e59f3af6021e46ce7391b60fdeae.600x338.jpg?t=1797216353",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/08ac266ff651e59f3af6021e46ce7391b60fdeae/ss_08ac266ff651e59f3af6021e46ce7391b60fdeae.1920x1080.jpg?t=1797216353"
         }
       ],
       "reviews": null,
