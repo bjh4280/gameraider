@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:50:57.873Z",
+  "updated": "2026-12-18T00:46:05.915Z",
   "cc": "kr",
   "apps": {
     "335670": {
@@ -13,9 +13,9 @@
       "price": {
         "currency": "KRW",
         "initial": 2855000,
-        "final": 2855000,
-        "discount_percent": 0,
-        "final_formatted": "₩ 28,550"
+        "final": 1428000,
+        "discount_percent": 50,
+        "final_formatted": "₩ 14,280"
       },
       "about": "The miserable journey of a broken man...",
       "genres": [
@@ -109,9 +109,9 @@
       "price": {
         "currency": "KRW",
         "initial": 2260000,
-        "final": 2260000,
-        "discount_percent": 0,
-        "final_formatted": "₩ 22,600"
+        "final": 904000,
+        "discount_percent": 60,
+        "final_formatted": "₩ 9,040"
       },
       "about": "Konami's Castlevania Anniversary Collection traces the origins of the historic vampire franchise. Included is a unique eBook with details provided by developers, artists and others inspired by the Castlevania legacy which sheds a fresh light into the world of Castlevania.",
       "genres": [
@@ -161,8 +161,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2429,
-        "positive": 1989,
+        "total": 2430,
+        "positive": 1990,
         "pct": 82
       },
       "ko_summary": {
@@ -258,15 +258,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 146730,
-        "positive": 117911,
+        "total": 146774,
+        "positive": 117951,
         "pct": 80
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 1965,
-        "positive": 1227,
+        "total": 1967,
+        "positive": 1228,
         "pct": 62
       },
       "ko_reviews": [
@@ -355,8 +355,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 9173,
-        "positive": 9003,
+        "total": 9175,
+        "positive": 9005,
         "pct": 98
       },
       "ko_summary": {
@@ -400,10 +400,10 @@
       "is_free": false,
       "price": {
         "currency": "KRW",
-        "initial": 7160000,
-        "final": 1432000,
+        "initial": 4200000,
+        "final": 840000,
         "discount_percent": 80,
-        "final_formatted": "₩ 14,320"
+        "final_formatted": "₩ 8,400"
       },
       "about": "질주의 피가 흐른다. 고스트러너 2는 종말 이후의 사이버펑크 미래를 배경으로 하는 하드코어 FPP 슬래셔입니다. 궁극의 사이버 닌자가 되어 극강의 보스 전투, 향상된 스킬, 몰입감 넘치는 스토리, 새로운 게임 모드 및 매혹적인 신스웨이브 사운드 트랙을 즐겨보세요.",
       "genres": [
@@ -451,8 +451,8 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 11887,
-        "positive": 9473,
+        "total": 11890,
+        "positive": 9475,
         "pct": 80
       },
       "ko_summary": {
@@ -551,16 +551,16 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 16977,
-        "positive": 13178,
+        "total": 17255,
+        "positive": 13379,
         "pct": 78
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 327,
-        "positive": 178,
-        "pct": 54
+        "total": 331,
+        "positive": 182,
+        "pct": 55
       },
       "ko_reviews": [
         {
@@ -581,7 +581,7 @@
           "up": false,
           "text": "스포일러포함 문제점 정리 캠페인 - 유저들에게 미니어쳐를 팔아먹고 싶으니까 라이온 앨 좐슨좌 소환함 정작 1~3동안 같이해온 커맨더 유닛 다 죽어버림 레이븐 챕터가 창나고 모병행성 창남 결국은 다크엔젤 팩션을 팔아먹고싶은것이라고 밖에 안느껴짐 유저를 향한 존중이 안느껴짐 + 여태 플레이 해오던 팩션에 대한 존중을 창낸 기분임 쟁탈전 - 개싸움 해야하는데 옛날엔 손이 덜가던 전술 방식이 손이…",
           "hours": 22,
-          "helpful": 31,
+          "helpful": 32,
           "date": "2026-12-08"
         }
       ]
@@ -711,8 +711,8 @@
     },
     "2885870": {
       "name": "Strange Antiquities",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/7ae4a67e90472e7324a7c32ad2ac1dad14bea103/header.jpg?t=1794848784",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/d21f711aacd73cf8aa99c7ec3c92f114afad8609/capsule_231x87.jpg?t=1794848784",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/7ae4a67e90472e7324a7c32ad2ac1dad14bea103/header.jpg?t=1797512323",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/d21f711aacd73cf8aa99c7ec3c92f114afad8609/capsule_231x87.jpg?t=1797512323",
       "url": "https://store.steampowered.com/app/2885870/",
       "release_date": "2025년 9월 17일",
       "coming_soon": false,
@@ -744,42 +744,42 @@
       "metacritic": 81,
       "screenshots": [
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/97e01678e90e067e1442528b7b70b195f7e7ce6e/ss_97e01678e90e067e1442528b7b70b195f7e7ce6e.600x338.jpg?t=1794848784",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/97e01678e90e067e1442528b7b70b195f7e7ce6e/ss_97e01678e90e067e1442528b7b70b195f7e7ce6e.1920x1080.jpg?t=1794848784"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/97e01678e90e067e1442528b7b70b195f7e7ce6e/ss_97e01678e90e067e1442528b7b70b195f7e7ce6e.600x338.jpg?t=1797512323",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/97e01678e90e067e1442528b7b70b195f7e7ce6e/ss_97e01678e90e067e1442528b7b70b195f7e7ce6e.1920x1080.jpg?t=1797512323"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/0e89db18159274f4d70932d1d4e4e1d58b2b939f/ss_0e89db18159274f4d70932d1d4e4e1d58b2b939f.600x338.jpg?t=1794848784",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/0e89db18159274f4d70932d1d4e4e1d58b2b939f/ss_0e89db18159274f4d70932d1d4e4e1d58b2b939f.1920x1080.jpg?t=1794848784"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/0e89db18159274f4d70932d1d4e4e1d58b2b939f/ss_0e89db18159274f4d70932d1d4e4e1d58b2b939f.600x338.jpg?t=1797512323",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/0e89db18159274f4d70932d1d4e4e1d58b2b939f/ss_0e89db18159274f4d70932d1d4e4e1d58b2b939f.1920x1080.jpg?t=1797512323"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/f684bad67cfc690369e1fcbda76e4698e5f014c2/ss_f684bad67cfc690369e1fcbda76e4698e5f014c2.600x338.jpg?t=1794848784",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/f684bad67cfc690369e1fcbda76e4698e5f014c2/ss_f684bad67cfc690369e1fcbda76e4698e5f014c2.1920x1080.jpg?t=1794848784"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/f684bad67cfc690369e1fcbda76e4698e5f014c2/ss_f684bad67cfc690369e1fcbda76e4698e5f014c2.600x338.jpg?t=1797512323",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/f684bad67cfc690369e1fcbda76e4698e5f014c2/ss_f684bad67cfc690369e1fcbda76e4698e5f014c2.1920x1080.jpg?t=1797512323"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/8ffa1b93046d65532c6f379011d77fb7b23cf813/ss_8ffa1b93046d65532c6f379011d77fb7b23cf813.600x338.jpg?t=1794848784",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/8ffa1b93046d65532c6f379011d77fb7b23cf813/ss_8ffa1b93046d65532c6f379011d77fb7b23cf813.1920x1080.jpg?t=1794848784"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/8ffa1b93046d65532c6f379011d77fb7b23cf813/ss_8ffa1b93046d65532c6f379011d77fb7b23cf813.600x338.jpg?t=1797512323",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/8ffa1b93046d65532c6f379011d77fb7b23cf813/ss_8ffa1b93046d65532c6f379011d77fb7b23cf813.1920x1080.jpg?t=1797512323"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/41f384d200fdffeff3e4166e0deadb8aba1ffe66/ss_41f384d200fdffeff3e4166e0deadb8aba1ffe66.600x338.jpg?t=1794848784",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/41f384d200fdffeff3e4166e0deadb8aba1ffe66/ss_41f384d200fdffeff3e4166e0deadb8aba1ffe66.1920x1080.jpg?t=1794848784"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/41f384d200fdffeff3e4166e0deadb8aba1ffe66/ss_41f384d200fdffeff3e4166e0deadb8aba1ffe66.600x338.jpg?t=1797512323",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/41f384d200fdffeff3e4166e0deadb8aba1ffe66/ss_41f384d200fdffeff3e4166e0deadb8aba1ffe66.1920x1080.jpg?t=1797512323"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded/ss_54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded.600x338.jpg?t=1794848784",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded/ss_54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded.1920x1080.jpg?t=1794848784"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded/ss_54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded.600x338.jpg?t=1797512323",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885870/54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded/ss_54e96c25d0bb0dc93cd9d074bc6bbdb826a60ded.1920x1080.jpg?t=1797512323"
         }
       ],
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 3757,
-        "positive": 3570,
+        "total": 3762,
+        "positive": 3575,
         "pct": 95
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 88,
-        "positive": 74,
+        "total": 89,
+        "positive": 75,
         "pct": 84
       },
       "ko_reviews": [
@@ -865,16 +865,16 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 1645,
-        "positive": 1086,
-        "pct": 66
+        "total": 1711,
+        "positive": 1115,
+        "pct": 65
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 84,
+        "total": 88,
         "positive": 52,
-        "pct": 62
+        "pct": 59
       },
       "ko_reviews": [
         {
@@ -892,11 +892,11 @@
           "date": "2026-12-07"
         },
         {
-          "up": true,
-          "text": "간단하게 요약 평가 스토리 이미 완결이 나온 시점이기에 진격의 거인 모든 스토리가 총집합 되어있음 근데 워낙 길다보니 초반부는 좀 빠르게 넘어간다 (그래도 보여줄건 다 보여줌) (약스포) 시작하자마자 나오는 내용이긴 한데 주인공 포지션이 전작은 조사병단 \"단원\" 이었지만 이번작은 조사병단 \"분대장\" 임 전작은 삼총사의 동기 (104기) 로써 메인 스토리를 따라가는 전개였고 이번작도 크게 다…",
-          "hours": 40,
-          "helpful": 6,
-          "date": "2026-12-07"
+          "up": false,
+          "text": "부스트 슬라이드 공격이나, 대두거인 원거리 공격맞으면 100% 게임이 꺼짐. 쓰라고 만든 기술을 쓰기만 하면 게임터지니 강제 봉인이고. 체크포인트도 없어서 한참 진행하다 대두거인 원거리 맞고 게임 터지면 처음부터 또 다시..... 거기다 음악도 2편에 써먹은 음악 그대로 써먹어서 성의도 없음. 전투는 좀 디티일하게 바뀌긴했으나 그만큼 피돼지들만 쳐 나와서 재미도 떨어짐... 스토리는 2편처…",
+          "hours": 42,
+          "helpful": 11,
+          "date": "2026-12-12"
         }
       ]
     },
@@ -1079,15 +1079,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 262777,
-        "positive": 222690,
+        "total": 263020,
+        "positive": 222912,
         "pct": 85
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 4633,
-        "positive": 3919,
+        "total": 4636,
+        "positive": 3921,
         "pct": 85
       },
       "ko_reviews": [
@@ -1173,30 +1173,30 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 507,
-        "positive": 367,
+        "total": 520,
+        "positive": 376,
         "pct": 72
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 122,
+        "total": 124,
         "positive": 96,
-        "pct": 79
+        "pct": 77
       },
       "ko_reviews": [
         {
           "up": false,
           "text": "양심이 있으면 이 게임의 가격은 절대 8만원이면 안됨 하노이의 탑 재탕, 상하좌우 퍼즐 재탕 너무 많음 스토리 다 밀고도 남은 수수께끼 풀고 있는데도 아무리 생각해도 이 게임의 정가는 5만원임 할인해서 5만원이 되는 상술을 펼친다해도 이미 소문 다 났음 이걸 할 생각이면 최소한 5만원 밑으로 떨어지는 순간만 기다리셈",
           "hours": 37,
-          "helpful": 70,
+          "helpful": 81,
           "date": "2026-12-13"
         },
         {
           "up": true,
           "text": "\"선생님! 저희 게임의 스팀 평가가 지금 '긍정적'이에요! 지금까지의 리뷰는 총 480개고, 그중 456개가 긍정적이에요. 리뷰가 500개 이상이고 긍정 비율이 95% 이상이면 조만간 '매우 긍정적'이 된다고 들었어요. 앞으로 딱 20개의 리뷰가 더 필요한데... 부정 리뷰가 없었으면 좋겠어요.\" \"후후, 그건 조금 걱정되는구나 루크.\" 「20개의 리뷰 중, '매우 긍정적' 조건에 허용되는…",
           "hours": 15,
-          "helpful": 59,
+          "helpful": 60,
           "date": "2026-12-10"
         },
         {
@@ -1333,9 +1333,9 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 786,
-        "positive": 515,
-        "pct": 66
+        "total": 798,
+        "positive": 521,
+        "pct": 65
       },
       "ko_summary": {
         "score": 6,
@@ -1434,14 +1434,14 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 4047,
-        "positive": 2322,
+        "total": 4057,
+        "positive": 2326,
         "pct": 57
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 65,
+        "total": 66,
         "positive": 34,
         "pct": 52
       },
@@ -1534,16 +1534,16 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 777,
-        "positive": 577,
+        "total": 792,
+        "positive": 586,
         "pct": 74
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
         "total": 24,
-        "positive": 15,
-        "pct": 63
+        "positive": 14,
+        "pct": 58
       },
       "ko_reviews": [
         {
@@ -1634,8 +1634,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2006,
-        "positive": 1731,
+        "total": 2029,
+        "positive": 1752,
         "pct": 86
       },
       "ko_summary": {
@@ -1650,7 +1650,7 @@
           "up": true,
           "text": "AI 활용해서 한글패치 만들었습니다. 컷신은 이번에 새로 추가된 거라고 들었는데, 스토리 비중은 적지만, 분량이 적다고 할 수는 없어서 한글패치 받아서 하시는 걸 추천드립니다. 뮤지컬 스테이지가 제일 재밌네요. 캐릭터 움직임이 약간 무겁고 초반 스테이지들은 디자인이 평범헀는데 중반부터 정말 재밌어집니다. 중간 중간 퍼즐 던전들도 재밌었습니다. 모든 수집 요소를 모은다거나 일부 시련의 동굴은…",
           "hours": 13,
-          "helpful": 13,
+          "helpful": 14,
           "date": "2026-12-05"
         },
         {
@@ -1731,8 +1731,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 677,
-        "positive": 623,
+        "total": 685,
+        "positive": 631,
         "pct": 92
       },
       "ko_summary": {
