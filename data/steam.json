@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:40:23.616Z",
+  "updated": "2026-12-19T23:56:54.328Z",
   "cc": "kr",
   "apps": {
     "335670": {
@@ -63,8 +63,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 15322,
-        "positive": 14614,
+        "total": 15326,
+        "positive": 14616,
         "pct": 95
       },
       "ko_summary": {
@@ -258,8 +258,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 146822,
-        "positive": 118000,
+        "total": 146879,
+        "positive": 118045,
         "pct": 80
       },
       "ko_summary": {
@@ -355,15 +355,15 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 9182,
-        "positive": 9012,
+        "total": 9190,
+        "positive": 9020,
         "pct": 98
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 222,
-        "positive": 219,
+        "total": 223,
+        "positive": 220,
         "pct": 99
       },
       "ko_reviews": [
@@ -451,7 +451,7 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 11895,
+        "total": 11897,
         "positive": 9478,
         "pct": 80
       },
@@ -459,8 +459,8 @@
         "score": 6,
         "label": "대체로 긍정적",
         "total": 160,
-        "positive": 126,
-        "pct": 79
+        "positive": 125,
+        "pct": 78
       },
       "ko_reviews": [
         {
@@ -551,15 +551,15 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 17531,
-        "positive": 13564,
+        "total": 17824,
+        "positive": 13758,
         "pct": 77
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 337,
-        "positive": 186,
+        "total": 343,
+        "positive": 187,
         "pct": 55
       },
       "ko_reviews": [
@@ -771,8 +771,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 3769,
-        "positive": 3581,
+        "total": 3772,
+        "positive": 3584,
         "pct": 95
       },
       "ko_summary": {
@@ -865,16 +865,16 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 1765,
-        "positive": 1141,
-        "pct": 65
+        "total": 1829,
+        "positive": 1178,
+        "pct": 64
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 91,
-        "positive": 52,
-        "pct": 57
+        "total": 99,
+        "positive": 55,
+        "pct": 56
       },
       "ko_reviews": [
         {
@@ -887,8 +887,8 @@
         {
           "up": false,
           "text": "부스트 슬라이드 공격이나, 대두거인 원거리 공격맞으면 100% 게임이 꺼짐. 쓰라고 만든 기술을 쓰기만 하면 게임터지니 강제 봉인이고. 체크포인트도 없어서 한참 진행하다 대두거인 원거리 맞고 게임 터지면 처음부터 또 다시..... 거기다 음악도 2편에 써먹은 음악 그대로 써먹어서 성의도 없음. 전투는 좀 디티일하게 바뀌긴했으나 그만큼 피돼지들만 쳐 나와서 재미도 떨어짐... 스토리는 2편처…",
-          "hours": 45,
-          "helpful": 12,
+          "hours": 51,
+          "helpful": 13,
           "date": "2026-12-12"
         },
         {
@@ -1079,15 +1079,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 263313,
-        "positive": 223185,
+        "total": 263690,
+        "positive": 223541,
         "pct": 85
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 4637,
-        "positive": 3923,
+        "total": 4646,
+        "positive": 3932,
         "pct": 85
       },
       "ko_reviews": [
@@ -1173,23 +1173,23 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 540,
-        "positive": 388,
+        "total": 568,
+        "positive": 407,
         "pct": 72
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 130,
-        "positive": 99,
-        "pct": 76
+        "total": 142,
+        "positive": 106,
+        "pct": 75
       },
       "ko_reviews": [
         {
           "up": false,
           "text": "양심이 있으면 이 게임의 가격은 절대 8만원이면 안됨 하노이의 탑 재탕, 상하좌우 퍼즐 재탕 너무 많음 스토리 다 밀고도 남은 수수께끼 풀고 있는데도 아무리 생각해도 이 게임의 정가는 5만원임 할인해서 5만원이 되는 상술을 펼친다해도 이미 소문 다 났음 이걸 할 생각이면 최소한 5만원 밑으로 떨어지는 순간만 기다리셈",
           "hours": 37,
-          "helpful": 89,
+          "helpful": 103,
           "date": "2026-12-13"
         },
         {
@@ -1203,7 +1203,7 @@
           "up": true,
           "text": "하수들은 이 게임에 기대를 해서 실망한다 기대조차 하지 않으면 재밌게 플레이 할 수 있다 고수의 플레이 + 왤케비싸냐는분들아 비싼건맞는데 레벨파이브는 수많은 ip를 보리차흰쌀밥마냥 말아먹은 비상장개하꼬회사라 어쩔수가없음 불쌍한놈들...기부한다 생각하고 사주셈",
           "hours": 20,
-          "helpful": 37,
+          "helpful": 38,
           "date": "2026-12-09"
         }
       ]
@@ -1333,8 +1333,8 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 812,
-        "positive": 528,
+        "total": 826,
+        "positive": 535,
         "pct": 65
       },
       "ko_summary": {
@@ -1434,8 +1434,8 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 4063,
-        "positive": 2331,
+        "total": 4067,
+        "positive": 2333,
         "pct": 57
       },
       "ko_summary": {
@@ -1449,7 +1449,7 @@
         {
           "up": false,
           "text": "이 게임 시리즈 최대 적폐 5대장 1.유통기한 2년짜리 게임에 프리미엄 패스 아이디어 낸 새끼 2.올해금 프리였던 로스터를 깎고 깎아서 프리미엄 패스에 해금식으로 내놓을 생각 한 새끼 3.스태미너 떨어지면 리버스 못하게 만든 새끼 4.기존 로스터들 포트레잇 하나 못구해서 오피셜 로스터인데도 CAW처럼 보이게 만든 새끼 5.아일랜드 만든새끼 너희들은 모두 구조조정 당하고 이 업계에 발 들이지…",
-          "hours": 275,
+          "hours": 277,
           "helpful": 24,
           "date": "2026-03-12"
         },
@@ -1534,8 +1534,8 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 815,
-        "positive": 603,
+        "total": 845,
+        "positive": 626,
         "pct": 74
       },
       "ko_summary": {
@@ -1634,8 +1634,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2062,
-        "positive": 1784,
+        "total": 2095,
+        "positive": 1818,
         "pct": 87
       },
       "ko_summary": {
@@ -1701,7 +1701,7 @@
       "modes": [
         "싱글"
       ],
-      "metacritic": 85,
+      "metacritic": 84,
       "screenshots": [
         {
           "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/fadb7495cbc2ab667cf14a7476bbc0d8dbbe47c5/ss_fadb7495cbc2ab667cf14a7476bbc0d8dbbe47c5.600x338.jpg?t=1797452893",
@@ -1731,8 +1731,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 694,
-        "positive": 640,
+        "total": 702,
+        "positive": 648,
         "pct": 92
       },
       "ko_summary": {
