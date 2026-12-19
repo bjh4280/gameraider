@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:46:05.915Z",
+  "updated": "2026-12-19T00:40:23.616Z",
   "cc": "kr",
   "apps": {
     "335670": {
@@ -63,7 +63,7 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 15321,
+        "total": 15322,
         "positive": 14614,
         "pct": 95
       },
@@ -161,7 +161,7 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2430,
+        "total": 2431,
         "positive": 1990,
         "pct": 82
       },
@@ -258,8 +258,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 146774,
-        "positive": 117951,
+        "total": 146822,
+        "positive": 118000,
         "pct": 80
       },
       "ko_summary": {
@@ -355,8 +355,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 9175,
-        "positive": 9005,
+        "total": 9182,
+        "positive": 9012,
         "pct": 98
       },
       "ko_summary": {
@@ -451,15 +451,15 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 11890,
-        "positive": 9475,
+        "total": 11895,
+        "positive": 9478,
         "pct": 80
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 159,
-        "positive": 125,
+        "total": 160,
+        "positive": 126,
         "pct": 79
       },
       "ko_reviews": [
@@ -551,15 +551,15 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 17255,
-        "positive": 13379,
-        "pct": 78
+        "total": 17531,
+        "positive": 13564,
+        "pct": 77
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 331,
-        "positive": 182,
+        "total": 337,
+        "positive": 186,
         "pct": 55
       },
       "ko_reviews": [
@@ -771,8 +771,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 3762,
-        "positive": 3575,
+        "total": 3769,
+        "positive": 3581,
         "pct": 95
       },
       "ko_summary": {
@@ -865,16 +865,16 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 1711,
-        "positive": 1115,
+        "total": 1765,
+        "positive": 1141,
         "pct": 65
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 88,
+        "total": 91,
         "positive": 52,
-        "pct": 59
+        "pct": 57
       },
       "ko_reviews": [
         {
@@ -886,17 +886,17 @@
         },
         {
           "up": false,
+          "text": "부스트 슬라이드 공격이나, 대두거인 원거리 공격맞으면 100% 게임이 꺼짐. 쓰라고 만든 기술을 쓰기만 하면 게임터지니 강제 봉인이고. 체크포인트도 없어서 한참 진행하다 대두거인 원거리 맞고 게임 터지면 처음부터 또 다시..... 거기다 음악도 2편에 써먹은 음악 그대로 써먹어서 성의도 없음. 전투는 좀 디티일하게 바뀌긴했으나 그만큼 피돼지들만 쳐 나와서 재미도 떨어짐... 스토리는 2편처…",
+          "hours": 45,
+          "helpful": 12,
+          "date": "2026-12-12"
+        },
+        {
+          "up": false,
           "text": "정식출시 이후에도 여전한 긴로딩시간 패드인식도 안대고 각종버그 넘쳐남 피곤한 전투 재미없고 시간만 잡아먹는 인연퀘 2보다 많은 부분이 발전햇지만 더불편해지고 개씹노가다 게임인데 한판한판이 전작이랑 다르게 너무 피곤해짐 당장은 추천줄 이유가 없음 8만원내고 하시려는 흑우분들이 없길바랄뿐임 지금은 사지마시길",
           "hours": 12,
           "helpful": 13,
           "date": "2026-12-07"
-        },
-        {
-          "up": false,
-          "text": "부스트 슬라이드 공격이나, 대두거인 원거리 공격맞으면 100% 게임이 꺼짐. 쓰라고 만든 기술을 쓰기만 하면 게임터지니 강제 봉인이고. 체크포인트도 없어서 한참 진행하다 대두거인 원거리 맞고 게임 터지면 처음부터 또 다시..... 거기다 음악도 2편에 써먹은 음악 그대로 써먹어서 성의도 없음. 전투는 좀 디티일하게 바뀌긴했으나 그만큼 피돼지들만 쳐 나와서 재미도 떨어짐... 스토리는 2편처…",
-          "hours": 42,
-          "helpful": 11,
-          "date": "2026-12-12"
         }
       ]
     },
@@ -963,8 +963,8 @@
     },
     "3216600": {
       "name": "KINGDOM HEARTS IV",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1797323403",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/f06abbdc80154020d646ac348fa2cce09059acc9/capsule_231x87.jpg?t=1797323403",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1797636720",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/f06abbdc80154020d646ac348fa2cce09059acc9/capsule_231x87.jpg?t=1797636720",
       "url": "https://store.steampowered.com/app/3216600/",
       "release_date": "2027년",
       "coming_soon": true,
@@ -989,24 +989,24 @@
       "metacritic": null,
       "screenshots": [
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/349b1a66c53303705d2271c44c8c91644ad6be58/ss_349b1a66c53303705d2271c44c8c91644ad6be58.600x338.jpg?t=1797323403",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/349b1a66c53303705d2271c44c8c91644ad6be58/ss_349b1a66c53303705d2271c44c8c91644ad6be58.1920x1080.jpg?t=1797323403"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/349b1a66c53303705d2271c44c8c91644ad6be58/ss_349b1a66c53303705d2271c44c8c91644ad6be58.600x338.jpg?t=1797636720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/349b1a66c53303705d2271c44c8c91644ad6be58/ss_349b1a66c53303705d2271c44c8c91644ad6be58.1920x1080.jpg?t=1797636720"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/d77650ae452c636110b10e219d5a685708275684/ss_d77650ae452c636110b10e219d5a685708275684.600x338.jpg?t=1797323403",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/d77650ae452c636110b10e219d5a685708275684/ss_d77650ae452c636110b10e219d5a685708275684.1920x1080.jpg?t=1797323403"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/d77650ae452c636110b10e219d5a685708275684/ss_d77650ae452c636110b10e219d5a685708275684.600x338.jpg?t=1797636720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/d77650ae452c636110b10e219d5a685708275684/ss_d77650ae452c636110b10e219d5a685708275684.1920x1080.jpg?t=1797636720"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/adad9fcf84c5c994cce24b77f5d0fa81acc027e3/ss_adad9fcf84c5c994cce24b77f5d0fa81acc027e3.600x338.jpg?t=1797323403",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/adad9fcf84c5c994cce24b77f5d0fa81acc027e3/ss_adad9fcf84c5c994cce24b77f5d0fa81acc027e3.1920x1080.jpg?t=1797323403"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/adad9fcf84c5c994cce24b77f5d0fa81acc027e3/ss_adad9fcf84c5c994cce24b77f5d0fa81acc027e3.600x338.jpg?t=1797636720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/adad9fcf84c5c994cce24b77f5d0fa81acc027e3/ss_adad9fcf84c5c994cce24b77f5d0fa81acc027e3.1920x1080.jpg?t=1797636720"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/6df16611db7ccedf1b73a9d520f1109390f089a8/ss_6df16611db7ccedf1b73a9d520f1109390f089a8.600x338.jpg?t=1797323403",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/6df16611db7ccedf1b73a9d520f1109390f089a8/ss_6df16611db7ccedf1b73a9d520f1109390f089a8.1920x1080.jpg?t=1797323403"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/6df16611db7ccedf1b73a9d520f1109390f089a8/ss_6df16611db7ccedf1b73a9d520f1109390f089a8.600x338.jpg?t=1797636720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/6df16611db7ccedf1b73a9d520f1109390f089a8/ss_6df16611db7ccedf1b73a9d520f1109390f089a8.1920x1080.jpg?t=1797636720"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/bd3ddc36372c7698fbe33ca187c88f5d3cbc346c/ss_bd3ddc36372c7698fbe33ca187c88f5d3cbc346c.600x338.jpg?t=1797323403",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/bd3ddc36372c7698fbe33ca187c88f5d3cbc346c/ss_bd3ddc36372c7698fbe33ca187c88f5d3cbc346c.1920x1080.jpg?t=1797323403"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/bd3ddc36372c7698fbe33ca187c88f5d3cbc346c/ss_bd3ddc36372c7698fbe33ca187c88f5d3cbc346c.600x338.jpg?t=1797636720",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/bd3ddc36372c7698fbe33ca187c88f5d3cbc346c/ss_bd3ddc36372c7698fbe33ca187c88f5d3cbc346c.1920x1080.jpg?t=1797636720"
         }
       ],
       "reviews": null,
@@ -1079,15 +1079,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 263020,
-        "positive": 222912,
+        "total": 263313,
+        "positive": 223185,
         "pct": 85
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 4636,
-        "positive": 3921,
+        "total": 4637,
+        "positive": 3923,
         "pct": 85
       },
       "ko_reviews": [
@@ -1116,8 +1116,8 @@
     },
     "3384600": {
       "name": "레이튼 교수와 증기의 신세계",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/8f69a6db79db0453dbd51dbca202edbac7a1279b/header_koreana.jpg?t=1797405285",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4c7276ebf540cc301db4ba150207e73abb591ecd/capsule_231x87_koreana.jpg?t=1797405285",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/8f69a6db79db0453dbd51dbca202edbac7a1279b/header_koreana.jpg?t=1797579352",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4c7276ebf540cc301db4ba150207e73abb591ecd/capsule_231x87_koreana.jpg?t=1797579352",
       "url": "https://store.steampowered.com/app/3384600/",
       "release_date": "2026년 12월 9일",
       "coming_soon": false,
@@ -1146,50 +1146,50 @@
       "metacritic": null,
       "screenshots": [
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4d875cc9a5a5c3587df638025f5e235ba9043e06/ss_4d875cc9a5a5c3587df638025f5e235ba9043e06.600x338.jpg?t=1797405285",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4d875cc9a5a5c3587df638025f5e235ba9043e06/ss_4d875cc9a5a5c3587df638025f5e235ba9043e06.1920x1080.jpg?t=1797405285"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4d875cc9a5a5c3587df638025f5e235ba9043e06/ss_4d875cc9a5a5c3587df638025f5e235ba9043e06.600x338.jpg?t=1797579352",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4d875cc9a5a5c3587df638025f5e235ba9043e06/ss_4d875cc9a5a5c3587df638025f5e235ba9043e06.1920x1080.jpg?t=1797579352"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf/ss_7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf.600x338.jpg?t=1797405285",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf/ss_7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf.1920x1080.jpg?t=1797405285"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf/ss_7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf.600x338.jpg?t=1797579352",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf/ss_7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf.1920x1080.jpg?t=1797579352"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/6285416c0e8375f39aa161fed7c77fbe3e1f6744/ss_6285416c0e8375f39aa161fed7c77fbe3e1f6744.600x338.jpg?t=1797405285",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/6285416c0e8375f39aa161fed7c77fbe3e1f6744/ss_6285416c0e8375f39aa161fed7c77fbe3e1f6744.1920x1080.jpg?t=1797405285"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/6285416c0e8375f39aa161fed7c77fbe3e1f6744/ss_6285416c0e8375f39aa161fed7c77fbe3e1f6744.600x338.jpg?t=1797579352",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/6285416c0e8375f39aa161fed7c77fbe3e1f6744/ss_6285416c0e8375f39aa161fed7c77fbe3e1f6744.1920x1080.jpg?t=1797579352"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/63d43de84cab3c339068eb6e8d3fa7e0784a55ea/ss_63d43de84cab3c339068eb6e8d3fa7e0784a55ea.600x338.jpg?t=1797405285",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/63d43de84cab3c339068eb6e8d3fa7e0784a55ea/ss_63d43de84cab3c339068eb6e8d3fa7e0784a55ea.1920x1080.jpg?t=1797405285"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/63d43de84cab3c339068eb6e8d3fa7e0784a55ea/ss_63d43de84cab3c339068eb6e8d3fa7e0784a55ea.600x338.jpg?t=1797579352",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/63d43de84cab3c339068eb6e8d3fa7e0784a55ea/ss_63d43de84cab3c339068eb6e8d3fa7e0784a55ea.1920x1080.jpg?t=1797579352"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/cb16da93e5b230e6486fcfeac2797674f33d184d/ss_cb16da93e5b230e6486fcfeac2797674f33d184d.600x338.jpg?t=1797405285",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/cb16da93e5b230e6486fcfeac2797674f33d184d/ss_cb16da93e5b230e6486fcfeac2797674f33d184d.1920x1080.jpg?t=1797405285"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/cb16da93e5b230e6486fcfeac2797674f33d184d/ss_cb16da93e5b230e6486fcfeac2797674f33d184d.600x338.jpg?t=1797579352",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/cb16da93e5b230e6486fcfeac2797674f33d184d/ss_cb16da93e5b230e6486fcfeac2797674f33d184d.1920x1080.jpg?t=1797579352"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/aad2590613ae2e199a681d904f31413156d69e66/ss_aad2590613ae2e199a681d904f31413156d69e66.600x338.jpg?t=1797405285",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/aad2590613ae2e199a681d904f31413156d69e66/ss_aad2590613ae2e199a681d904f31413156d69e66.1920x1080.jpg?t=1797405285"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/aad2590613ae2e199a681d904f31413156d69e66/ss_aad2590613ae2e199a681d904f31413156d69e66.600x338.jpg?t=1797579352",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/aad2590613ae2e199a681d904f31413156d69e66/ss_aad2590613ae2e199a681d904f31413156d69e66.1920x1080.jpg?t=1797579352"
         }
       ],
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 520,
-        "positive": 376,
+        "total": 540,
+        "positive": 388,
         "pct": 72
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 124,
-        "positive": 96,
-        "pct": 77
+        "total": 130,
+        "positive": 99,
+        "pct": 76
       },
       "ko_reviews": [
         {
           "up": false,
           "text": "양심이 있으면 이 게임의 가격은 절대 8만원이면 안됨 하노이의 탑 재탕, 상하좌우 퍼즐 재탕 너무 많음 스토리 다 밀고도 남은 수수께끼 풀고 있는데도 아무리 생각해도 이 게임의 정가는 5만원임 할인해서 5만원이 되는 상술을 펼친다해도 이미 소문 다 났음 이걸 할 생각이면 최소한 5만원 밑으로 떨어지는 순간만 기다리셈",
           "hours": 37,
-          "helpful": 81,
+          "helpful": 89,
           "date": "2026-12-13"
         },
         {
@@ -1333,8 +1333,8 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 798,
-        "positive": 521,
+        "total": 812,
+        "positive": 528,
         "pct": 65
       },
       "ko_summary": {
@@ -1434,8 +1434,8 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 4057,
-        "positive": 2326,
+        "total": 4063,
+        "positive": 2331,
         "pct": 57
       },
       "ko_summary": {
@@ -1449,7 +1449,7 @@
         {
           "up": false,
           "text": "이 게임 시리즈 최대 적폐 5대장 1.유통기한 2년짜리 게임에 프리미엄 패스 아이디어 낸 새끼 2.올해금 프리였던 로스터를 깎고 깎아서 프리미엄 패스에 해금식으로 내놓을 생각 한 새끼 3.스태미너 떨어지면 리버스 못하게 만든 새끼 4.기존 로스터들 포트레잇 하나 못구해서 오피셜 로스터인데도 CAW처럼 보이게 만든 새끼 5.아일랜드 만든새끼 너희들은 모두 구조조정 당하고 이 업계에 발 들이지…",
-          "hours": 274,
+          "hours": 275,
           "helpful": 24,
           "date": "2026-03-12"
         },
@@ -1534,8 +1534,8 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 792,
-        "positive": 586,
+        "total": 815,
+        "positive": 603,
         "pct": 74
       },
       "ko_summary": {
@@ -1634,9 +1634,9 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2029,
-        "positive": 1752,
-        "pct": 86
+        "total": 2062,
+        "positive": 1784,
+        "pct": 87
       },
       "ko_summary": {
         "score": 0,
@@ -1731,8 +1731,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 685,
-        "positive": 631,
+        "total": 694,
+        "positive": 640,
         "pct": 92
       },
       "ko_summary": {
