@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:56:54.328Z",
+  "updated": "2026-12-21T00:29:39.668Z",
   "cc": "kr",
   "apps": {
     "335670": {
@@ -63,8 +63,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 15326,
-        "positive": 14616,
+        "total": 15329,
+        "positive": 14619,
         "pct": 95
       },
       "ko_summary": {
@@ -161,8 +161,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2431,
-        "positive": 1990,
+        "total": 2432,
+        "positive": 1991,
         "pct": 82
       },
       "ko_summary": {
@@ -258,15 +258,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 146879,
-        "positive": 118045,
+        "total": 146973,
+        "positive": 118107,
         "pct": 80
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 1967,
-        "positive": 1228,
+        "total": 1969,
+        "positive": 1229,
         "pct": 62
       },
       "ko_reviews": [
@@ -355,8 +355,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 9190,
-        "positive": 9020,
+        "total": 9198,
+        "positive": 9028,
         "pct": 98
       },
       "ko_summary": {
@@ -451,8 +451,8 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 11897,
-        "positive": 9478,
+        "total": 11902,
+        "positive": 9482,
         "pct": 80
       },
       "ko_summary": {
@@ -551,15 +551,15 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 17824,
-        "positive": 13758,
+        "total": 18071,
+        "positive": 13918,
         "pct": 77
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 343,
-        "positive": 187,
+        "total": 348,
+        "positive": 190,
         "pct": 55
       },
       "ko_reviews": [
@@ -567,7 +567,7 @@
           "up": false,
           "text": "굉장히 캐주얼합니다. 플레이 내내 스타2나 컴오히와 자꾸 비교하게 됩니다. 해당 게임들을 해봤다면요. 요약하면 장점은 캐주얼함이고 단점이 그 씨발 캐주얼함입니다. 회사 내부에서 캐주얼 입김 존나 넣은 시발새끼가 하나 제일 윗선에 있을겁니다. 그새끼가 범인입니다. 1. 캠페인 특히 캠페인은 그냥 각 종족에 대한 체험의 연속으로 이루어진 짧은 구성입니다. 마치... '체험, 삶의 현장.(크순도…",
           "hours": 14,
-          "helpful": 140,
+          "helpful": 141,
           "date": "2026-12-03"
         },
         {
@@ -769,10 +769,10 @@
         }
       ],
       "reviews": {
-        "score": 9,
-        "label": "압도적으로 긍정적",
-        "total": 3772,
-        "positive": 3584,
+        "score": 8,
+        "label": "매우 긍정적",
+        "total": 3780,
+        "positive": 3590,
         "pct": 95
       },
       "ko_summary": {
@@ -865,15 +865,15 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 1829,
-        "positive": 1178,
-        "pct": 64
+        "total": 1873,
+        "positive": 1213,
+        "pct": 65
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 99,
-        "positive": 55,
+        "total": 100,
+        "positive": 56,
         "pct": 56
       },
       "ko_reviews": [
@@ -887,7 +887,7 @@
         {
           "up": false,
           "text": "부스트 슬라이드 공격이나, 대두거인 원거리 공격맞으면 100% 게임이 꺼짐. 쓰라고 만든 기술을 쓰기만 하면 게임터지니 강제 봉인이고. 체크포인트도 없어서 한참 진행하다 대두거인 원거리 맞고 게임 터지면 처음부터 또 다시..... 거기다 음악도 2편에 써먹은 음악 그대로 써먹어서 성의도 없음. 전투는 좀 디티일하게 바뀌긴했으나 그만큼 피돼지들만 쳐 나와서 재미도 떨어짐... 스토리는 2편처…",
-          "hours": 51,
+          "hours": 52,
           "helpful": 13,
           "date": "2026-12-12"
         },
@@ -1079,15 +1079,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 263690,
-        "positive": 223541,
+        "total": 264042,
+        "positive": 223865,
         "pct": 85
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 4646,
-        "positive": 3932,
+        "total": 4652,
+        "positive": 3938,
         "pct": 85
       },
       "ko_reviews": [
@@ -1173,23 +1173,23 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 568,
-        "positive": 407,
-        "pct": 72
+        "total": 585,
+        "positive": 415,
+        "pct": 71
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 142,
-        "positive": 106,
-        "pct": 75
+        "total": 146,
+        "positive": 108,
+        "pct": 74
       },
       "ko_reviews": [
         {
           "up": false,
           "text": "양심이 있으면 이 게임의 가격은 절대 8만원이면 안됨 하노이의 탑 재탕, 상하좌우 퍼즐 재탕 너무 많음 스토리 다 밀고도 남은 수수께끼 풀고 있는데도 아무리 생각해도 이 게임의 정가는 5만원임 할인해서 5만원이 되는 상술을 펼친다해도 이미 소문 다 났음 이걸 할 생각이면 최소한 5만원 밑으로 떨어지는 순간만 기다리셈",
           "hours": 37,
-          "helpful": 103,
+          "helpful": 110,
           "date": "2026-12-13"
         },
         {
@@ -1333,16 +1333,16 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 826,
-        "positive": 535,
+        "total": 845,
+        "positive": 547,
         "pct": 65
       },
       "ko_summary": {
-        "score": 6,
-        "label": "대체로 긍정적",
-        "total": 14,
-        "positive": 11,
-        "pct": 79
+        "score": 7,
+        "label": "긍정적",
+        "total": 15,
+        "positive": 12,
+        "pct": 80
       },
       "ko_reviews": [
         {
@@ -1434,15 +1434,15 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 4067,
-        "positive": 2333,
+        "total": 4074,
+        "positive": 2335,
         "pct": 57
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 66,
-        "positive": 34,
+        "total": 67,
+        "positive": 35,
         "pct": 52
       },
       "ko_reviews": [
@@ -1534,16 +1534,16 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 845,
-        "positive": 626,
+        "total": 873,
+        "positive": 645,
         "pct": 74
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 24,
-        "positive": 14,
-        "pct": 58
+        "total": 27,
+        "positive": 15,
+        "pct": 56
       },
       "ko_reviews": [
         {
@@ -1634,8 +1634,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2095,
-        "positive": 1818,
+        "total": 2118,
+        "positive": 1837,
         "pct": 87
       },
       "ko_summary": {
@@ -1731,8 +1731,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 702,
-        "positive": 648,
+        "total": 713,
+        "positive": 657,
         "pct": 92
       },
       "ko_summary": {
