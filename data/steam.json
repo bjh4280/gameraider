@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:45:46.752Z",
+  "updated": "2026-12-23T01:29:37.583Z",
   "cc": "kr",
   "apps": {
     "335670": {
@@ -258,15 +258,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 147044,
-        "positive": 118159,
+        "total": 147100,
+        "positive": 118199,
         "pct": 80
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 1969,
-        "positive": 1229,
+        "total": 1971,
+        "positive": 1231,
         "pct": 62
       },
       "ko_reviews": [
@@ -355,8 +355,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 9205,
-        "positive": 9035,
+        "total": 9208,
+        "positive": 9038,
         "pct": 98
       },
       "ko_summary": {
@@ -451,8 +451,8 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 11905,
-        "positive": 9484,
+        "total": 11912,
+        "positive": 9491,
         "pct": 80
       },
       "ko_summary": {
@@ -551,15 +551,15 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 18267,
-        "positive": 14036,
+        "total": 18425,
+        "positive": 14148,
         "pct": 77
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 349,
-        "positive": 191,
+        "total": 351,
+        "positive": 193,
         "pct": 55
       },
       "ko_reviews": [
@@ -771,8 +771,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 3783,
-        "positive": 3592,
+        "total": 3785,
+        "positive": 3594,
         "pct": 95
       },
       "ko_summary": {
@@ -865,16 +865,16 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 1928,
-        "positive": 1247,
+        "total": 1976,
+        "positive": 1283,
         "pct": 65
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 101,
-        "positive": 56,
-        "pct": 55
+        "total": 106,
+        "positive": 60,
+        "pct": 57
       },
       "ko_reviews": [
         {
@@ -1079,15 +1079,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 264300,
-        "positive": 224099,
+        "total": 264547,
+        "positive": 224337,
         "pct": 85
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 4654,
-        "positive": 3941,
+        "total": 4655,
+        "positive": 3942,
         "pct": 85
       },
       "ko_reviews": [
@@ -1173,15 +1173,15 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 598,
-        "positive": 426,
+        "total": 614,
+        "positive": 436,
         "pct": 71
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 148,
-        "positive": 110,
+        "total": 152,
+        "positive": 113,
         "pct": 74
       },
       "ko_reviews": [
@@ -1195,7 +1195,7 @@
         {
           "up": true,
           "text": "\"선생님! 저희 게임의 스팀 평가가 지금 '긍정적'이에요! 지금까지의 리뷰는 총 480개고, 그중 456개가 긍정적이에요. 리뷰가 500개 이상이고 긍정 비율이 95% 이상이면 조만간 '매우 긍정적'이 된다고 들었어요. 앞으로 딱 20개의 리뷰가 더 필요한데... 부정 리뷰가 없었으면 좋겠어요.\" \"후후, 그건 조금 걱정되는구나 루크.\" 「20개의 리뷰 중, '매우 긍정적' 조건에 허용되는…",
-          "hours": 15,
+          "hours": 16,
           "helpful": 60,
           "date": "2026-12-10"
         },
@@ -1333,16 +1333,16 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 858,
-        "positive": 554,
+        "total": 867,
+        "positive": 560,
         "pct": 65
       },
       "ko_summary": {
         "score": 7,
         "label": "긍정적",
-        "total": 15,
-        "positive": 12,
-        "pct": 80
+        "total": 16,
+        "positive": 13,
+        "pct": 81
       },
       "ko_reviews": [
         {
@@ -1434,22 +1434,22 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 4080,
-        "positive": 2336,
+        "total": 4090,
+        "positive": 2342,
         "pct": 57
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 67,
+        "total": 68,
         "positive": 34,
-        "pct": 51
+        "pct": 50
       },
       "ko_reviews": [
         {
           "up": false,
           "text": "이 게임 시리즈 최대 적폐 5대장 1.유통기한 2년짜리 게임에 프리미엄 패스 아이디어 낸 새끼 2.올해금 프리였던 로스터를 깎고 깎아서 프리미엄 패스에 해금식으로 내놓을 생각 한 새끼 3.스태미너 떨어지면 리버스 못하게 만든 새끼 4.기존 로스터들 포트레잇 하나 못구해서 오피셜 로스터인데도 CAW처럼 보이게 만든 새끼 5.아일랜드 만든새끼 너희들은 모두 구조조정 당하고 이 업계에 발 들이지…",
-          "hours": 278,
+          "hours": 279,
           "helpful": 24,
           "date": "2026-03-12"
         },
@@ -1471,8 +1471,8 @@
     },
     "3734220": {
       "name": "Guns of Eschaton",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1797251678",
-      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/26d28f1c81b073f9ffc2e49779127b6438e07cd2/capsule_231x87.jpg?t=1797251678",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1797950496",
+      "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/26d28f1c81b073f9ffc2e49779127b6438e07cd2/capsule_231x87.jpg?t=1797950496",
       "url": "https://store.steampowered.com/app/3734220/",
       "release_date": "2026년 12월 7일",
       "coming_soon": false,
@@ -1507,43 +1507,43 @@
       "metacritic": null,
       "screenshots": [
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.600x338.jpg?t=1797251678",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.1920x1080.jpg?t=1797251678"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.600x338.jpg?t=1797950496",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.1920x1080.jpg?t=1797950496"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.600x338.jpg?t=1797251678",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.1920x1080.jpg?t=1797251678"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.600x338.jpg?t=1797950496",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.1920x1080.jpg?t=1797950496"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.600x338.jpg?t=1797251678",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.1920x1080.jpg?t=1797251678"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.600x338.jpg?t=1797950496",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.1920x1080.jpg?t=1797950496"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.600x338.jpg?t=1797251678",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.1920x1080.jpg?t=1797251678"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.600x338.jpg?t=1797950496",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.1920x1080.jpg?t=1797950496"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.600x338.jpg?t=1797251678",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.1920x1080.jpg?t=1797251678"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.600x338.jpg?t=1797950496",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.1920x1080.jpg?t=1797950496"
         },
         {
-          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.600x338.jpg?t=1797251678",
-          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.1920x1080.jpg?t=1797251678"
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.600x338.jpg?t=1797950496",
+          "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.1920x1080.jpg?t=1797950496"
         }
       ],
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 892,
-        "positive": 662,
+        "total": 919,
+        "positive": 683,
         "pct": 74
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
         "total": 28,
-        "positive": 15,
-        "pct": 54
+        "positive": 16,
+        "pct": 57
       },
       "ko_reviews": [
         {
@@ -1634,8 +1634,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2147,
-        "positive": 1866,
+        "total": 2171,
+        "positive": 1889,
         "pct": 87
       },
       "ko_summary": {
@@ -1731,8 +1731,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 720,
-        "positive": 663,
+        "total": 727,
+        "positive": 670,
         "pct": 92
       },
       "ko_summary": {
