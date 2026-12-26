@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:27:05.863Z",
+  "updated": "2026-12-26T01:19:13.266Z",
   "cc": "kr",
   "apps": {
     "335670": {
@@ -63,8 +63,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 15332,
-        "positive": 14622,
+        "total": 15336,
+        "positive": 14626,
         "pct": 95
       },
       "ko_summary": {
@@ -161,8 +161,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2435,
-        "positive": 1994,
+        "total": 2437,
+        "positive": 1995,
         "pct": 82
       },
       "ko_summary": {
@@ -258,15 +258,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 147230,
-        "positive": 118292,
+        "total": 147292,
+        "positive": 118331,
         "pct": 80
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 1971,
-        "positive": 1232,
+        "total": 1973,
+        "positive": 1234,
         "pct": 63
       },
       "ko_reviews": [
@@ -355,8 +355,8 @@
       "reviews": {
         "score": 9,
         "label": "압도적으로 긍정적",
-        "total": 9220,
-        "positive": 9050,
+        "total": 9221,
+        "positive": 9051,
         "pct": 98
       },
       "ko_summary": {
@@ -451,8 +451,8 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 11922,
-        "positive": 9495,
+        "total": 11925,
+        "positive": 9498,
         "pct": 80
       },
       "ko_summary": {
@@ -551,15 +551,15 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 18797,
-        "positive": 14380,
-        "pct": 77
+        "total": 18959,
+        "positive": 14480,
+        "pct": 76
       },
       "ko_summary": {
         "score": 5,
         "label": "복합적",
-        "total": 353,
-        "positive": 194,
+        "total": 355,
+        "positive": 195,
         "pct": 55
       },
       "ko_reviews": [
@@ -771,8 +771,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 3789,
-        "positive": 3597,
+        "total": 3793,
+        "positive": 3600,
         "pct": 95
       },
       "ko_summary": {
@@ -865,8 +865,8 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 2054,
-        "positive": 1333,
+        "total": 2096,
+        "positive": 1362,
         "pct": 65
       },
       "ko_summary": {
@@ -1079,15 +1079,15 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 265064,
-        "positive": 224829,
+        "total": 265306,
+        "positive": 225058,
         "pct": 85
       },
       "ko_summary": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 4658,
-        "positive": 3941,
+        "total": 4663,
+        "positive": 3946,
         "pct": 85
       },
       "ko_reviews": [
@@ -1173,16 +1173,16 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 637,
-        "positive": 453,
+        "total": 645,
+        "positive": 459,
         "pct": 71
       },
       "ko_summary": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 156,
-        "positive": 116,
-        "pct": 74
+        "total": 157,
+        "positive": 117,
+        "pct": 75
       },
       "ko_reviews": [
         {
@@ -1333,16 +1333,16 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 883,
-        "positive": 571,
+        "total": 891,
+        "positive": 577,
         "pct": 65
       },
       "ko_summary": {
         "score": 7,
         "label": "긍정적",
-        "total": 17,
-        "positive": 14,
-        "pct": 82
+        "total": 18,
+        "positive": 15,
+        "pct": 83
       },
       "ko_reviews": [
         {
@@ -1434,8 +1434,8 @@
       "reviews": {
         "score": 5,
         "label": "복합적",
-        "total": 4098,
-        "positive": 2351,
+        "total": 4102,
+        "positive": 2353,
         "pct": 57
       },
       "ko_summary": {
@@ -1534,8 +1534,8 @@
       "reviews": {
         "score": 6,
         "label": "대체로 긍정적",
-        "total": 947,
-        "positive": 703,
+        "total": 958,
+        "positive": 711,
         "pct": 74
       },
       "ko_summary": {
@@ -1634,8 +1634,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 2212,
-        "positive": 1922,
+        "total": 2234,
+        "positive": 1945,
         "pct": 87
       },
       "ko_summary": {
@@ -1650,7 +1650,7 @@
           "up": true,
           "text": "AI 활용해서 한글패치 만들었습니다. 컷신은 이번에 새로 추가된 거라고 들었는데, 스토리 비중은 적지만, 분량이 적다고 할 수는 없어서 한글패치 받아서 하시는 걸 추천드립니다. 뮤지컬 스테이지가 제일 재밌네요. 캐릭터 움직임이 약간 무겁고 초반 스테이지들은 디자인이 평범헀는데 중반부터 정말 재밌어집니다. 중간 중간 퍼즐 던전들도 재밌었습니다. 모든 수집 요소를 모은다거나 일부 시련의 동굴은…",
           "hours": 13,
-          "helpful": 14,
+          "helpful": 15,
           "date": "2026-12-05"
         },
         {
@@ -1731,8 +1731,8 @@
       "reviews": {
         "score": 8,
         "label": "매우 긍정적",
-        "total": 737,
-        "positive": 680,
+        "total": 743,
+        "positive": 686,
         "pct": 92
       },
       "ko_summary": {
